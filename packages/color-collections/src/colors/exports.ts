@@ -835,6 +835,7 @@ export const METRO_TEAL = ALL_COLORS["metro-teal"];
 export const METRO_TERRACOTTA = ALL_COLORS["metro-terracotta"];
 export const METRO_VIOLET = ALL_COLORS["metro-violet"];
 export const METRO_YELLOW = ALL_COLORS["metro-yellow"];
+export const AKRABAT_YELLOW = ALL_COLORS["akrabat-yellow"];
 export const MSDL1_LIGHTGREEN = ALL_COLORS["msdl1-lightgreen"];
 export const MSDL1_GREEN = ALL_COLORS["msdl1-green"];
 export const MSDL1_DARKGREEN = ALL_COLORS["msdl1-darkgreen"];

@@ -42,6 +42,7 @@ export default defineConfig({
             ".local",
             "freya",
             "gna",
+            // "freya.tail556e87.ts.net",
         ]
     }
   }
