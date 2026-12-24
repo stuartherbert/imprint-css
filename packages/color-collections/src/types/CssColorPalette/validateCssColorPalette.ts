@@ -45,7 +45,7 @@ export function validateCssColorPalette
 ): AppErrorOr<Partial<CssColorPalette>>
 {
     return validate(input)
-        .next((x) => validateObject(x))
+        .next((x) => validateObject(x, { path }))
         .next((x) => validateObjectContainsColors(x, { path }))
         .value();
 }
