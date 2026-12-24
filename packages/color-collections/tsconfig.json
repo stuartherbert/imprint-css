@@ -5,7 +5,7 @@
     "compilerOptions": {
         "rootDir": "src",
         "outDir": "./lib",                        /* Redirect output structure to the directory. */
-        "baseUrl": ".",
+        "types": [ "node", "mocha" ],
     },
     "include": [
         "src"
