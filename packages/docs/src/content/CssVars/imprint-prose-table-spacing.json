@@ -1,0 +1,24 @@
+{
+    "name": "--imprint-prose-table-spacing",
+    "description": "spacing between table cell contents and borders",
+    "type": "size",
+    "value": "1.5rem",
+    "resolvedValue": "1.5rem",
+    "order": 1,
+    "docsPage": "tables",
+    "usedOnPages": [
+        "tables/modern-table"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "table-modern"
+    ],
+    "setByClasses": [],
+    "usedByElements": [
+        "table"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

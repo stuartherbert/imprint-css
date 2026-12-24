@@ -1,0 +1,26 @@
+{
+    "name": "--imprint-pre-border-radius",
+    "description": "corner radius of code blocks",
+    "type": "size",
+    "value": "var(--imprint-block-mono-border-radius)",
+    "resolvedValue": "0.25rem",
+    "order": 11,
+    "docsPage": "modern-typography/preformatted-styles",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [
+        "imprint-block-mono-border-radius"
+    ],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-pre"
+    ],
+    "setByClasses": [],
+    "usedByElements": [
+        "pre"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

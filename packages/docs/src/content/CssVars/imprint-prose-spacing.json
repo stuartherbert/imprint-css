@@ -1,0 +1,32 @@
+{
+    "name": "--imprint-prose-spacing",
+    "description": "vertical whitespace between text elements",
+    "type": "size",
+    "value": "1em",
+    "resolvedValue": "1em",
+    "order": 1,
+    "docsPage": "modern-typography/text-flow",
+    "usedOnPages": [
+        "modern-typography/blockquotes",
+        "modern-typography/lists",
+        "modern-typography/text-flow",
+        "style-mods/block-styling",
+        "tables/grid-table"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-inner",
+        "imprint-ol",
+        "imprint-prose",
+        "imprint-ul",
+        "table-grid"
+    ],
+    "setByClasses": [],
+    "usedByElements": [
+        "blockquote"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

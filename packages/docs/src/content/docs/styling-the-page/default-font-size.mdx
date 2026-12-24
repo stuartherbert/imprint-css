@@ -9,25 +9,29 @@ next: styling-the-page/default-page-colors
 import BasicExample from "../../../components/CodeExamples/BasicExample.astro"
 import ExternalLink from "../../../components/ExternalLink.astro"
 import HighlightedPassage from "../../../components/HighlightedPassage.astro"
-import CssStylesTable from "../../../components/CssStylesTable.astro"
+import CssClassesSnippet from "../../../components/CssClassesSnippet.astro"
+import CssClassesTable from "../../../components/CssClassesTable.astro"
+import CssVarsSnippet from "../../../components/CssVarsSnippet.astro"
 import CssVarsTable from "../../../components/CssVarsTable.astro"
+import DeviceFontSizesTable from "../../../components/DeviceFontSizesTable.astro"
+import DeviceVarsSnippet from "../../../components/DeviceVarsSnippet.astro"
 import Callout from "../../../components/Callouts/Callout.astro"
 
 ## Quick Reference
 
 ### CSS Classes
 
-<CssStylesTable styleName="default-font-size" excMediaQueries={true} wrapNames={false}/>
+<CssClassesTable/>
 
 ### CSS Variables
 
 There are three main types of CSS variable used for the default font size CSS styles.
 
-* `--imprint-fontsize-root-base` holds the base value for `1rem`. The media queries above override its default value.
+* `--imprint-fontsize-root-base` holds the base value for `1rem`. The [media queries](#media-queries) override its default value.
 * `--imprint-fontsize-root-zoom` can be used to implement a font zoom control on your page.
-* `--imprint-fontsize-root-<screen-name>`, where `<screen-name>` is the name of one of Imprint CSS's [custom breakpoints](../sizing/screens), are used by the media queries above.
+* `--imprint-fontsize-root-<screen-name>`, where `<screen-name>` is the name of one of Imprint CSS's [custom breakpoints](../sizing/screens), are used by the media queries.
 
-<CssVarsTable styleName="default-font-size"/>
+<CssVarsTable/>
 
 ## What Problem Are We Solving Here?
 
@@ -47,9 +51,8 @@ Use the `imprint-fontsize-root` class to set the value of `1rem` for your HTML d
 
 <BasicExample>
 ```css
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@import "@imprintcss/tailwind-v4";
 
 html {
     @apply imprint-fontsize-root;
@@ -71,9 +74,8 @@ You can override the default values for any of the `imprint-fontsize-root-*` CSS
 
 <BasicExample>
 ```css
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@import "@imprintcss/tailwind-v4";
 
 :root {
     /* override font size for screen 'c-d' */
@@ -92,8 +94,22 @@ SOMETHING HERE
 
 ### Different Font Sizes For Different Screens & Devices
 
-Imprint CSS uses <ExternalLink name="Mozilla MDN Media Queries" text="CSS media queries"/> to set the value of `--imprint-fontsize-root-base` for each of the supported [screens and devices](../sizing/screens.mdx).
+Imprint CSS uses <ExternalLink name="Mozilla MDN Media Queries" text="CSS media queries"/> to set the value of `--imprint-fontsize-root-base` for each of the supported [screens and devices](../sizing/screens).
 
 This is used by `imprint-fontsize-root` to set the value of `1rem` for your HTML page.
 
-<CssStylesTable styleName="default-font-size" mediaQueriesOnly={true} excMediaQueries={false}/>
+<DeviceFontSizesTable/>
+
+## CSS Definitions
+
+### Classes
+
+<CssClassesSnippet/>
+
+### Variables
+
+<CssVarsSnippet/>
+
+### Media Queries
+
+<DeviceVarsSnippet/>

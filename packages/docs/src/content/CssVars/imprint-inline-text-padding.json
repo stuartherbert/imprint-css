@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-inline-text-padding",
+    "description": "padding around inline elements that have a background",
+    "type": "group",
+    "value": "0.1rem 0.2rem",
+    "resolvedValue": "0.1rem 0.2rem",
+    "order": 5,
+    "docsPage": "modern-typography/inline-styles",
+    "usedOnPages": [
+        "modern-typography/inline-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [
+        "mark"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

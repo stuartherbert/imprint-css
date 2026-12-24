@@ -1,0 +1,21 @@
+---
+
+// shows the definition of every CSS variable that this page covers, or that the styles on this page use, as a code snippet
+
+import { Code } from "astro:components";
+import { getCssVarsForPage } from "../helpers/getCssVarsForPage";
+import BasicExample from "./CodeExamples/BasicExample.astro";
+import PhixLight from "../../phix-light.json";
+
+const vars = await getCssVarsForPage(Astro.url);
+
+const definitions = vars.map(({ data }) => (
+    "    /* " + data.description + " */\n    " + data.name + ": " + data.value + ";"
+));
+const css = ":root {\n" + definitions.join("\n\n") + "\n}";
+
+---
+
+<BasicExample>
+    <Code code={css} lang="css" theme={PhixLight} wrap={true}/>
+</BasicExample>

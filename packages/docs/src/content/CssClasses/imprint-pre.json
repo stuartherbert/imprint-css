@@ -1,0 +1,34 @@
+{
+    "name": "imprint-pre",
+    "kind": "utility",
+    "description": "Styles a block as a code block.",
+    "order": 1,
+    "docsPage": "modern-typography/preformatted-styles",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-pre {\n    font-family: var(--imprint-font-monospace);\n    @apply imprint-block-bodycopy;\n    font-size: var(--imprint-inline-mono-size);\n    color: var(--imprint-semantic-pre-color);\n    background-color: var(--imprint-semantic-pre-background-color);\n    border: var(--imprint-code-border);\n    padding: var(--imprint-pre-padding);\n    border-radius: var(--imprint-pre-border-radius);\n    overflow-x: auto;\n    white-space: pre-wrap;\n    overflow-wrap: break-word;\n}",
+            "expandedCss": ".imprint-pre {\n    font-family: var(--imprint-font-monospace);\n    line-height: 1.375rem;\n    font-size: var(--imprint-inline-mono-size);\n    color: var(--imprint-semantic-pre-color);\n    background-color: var(--imprint-semantic-pre-background-color);\n    border: var(--imprint-code-border);\n    padding: var(--imprint-pre-padding);\n    border-radius: var(--imprint-pre-border-radius);\n    overflow-x: auto;\n    white-space: pre-wrap;\n    overflow-wrap: break-word;\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-code-border",
+        "imprint-font-monospace",
+        "imprint-inline-mono-size",
+        "imprint-pre-border-radius",
+        "imprint-pre-padding",
+        "imprint-semantic-pre-background-color",
+        "imprint-semantic-pre-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [
+        "imprint-block-family"
+    ],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": [
+        "bodycopy"
+    ]
+}

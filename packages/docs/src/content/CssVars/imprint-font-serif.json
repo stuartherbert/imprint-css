@@ -1,7 +1,22 @@
 {
     "name": "--imprint-font-serif",
-    "value": "ui-serif, serif",
-    "type": "font-family",
     "description": "serif fonts",
-    "valueDescription": ""
+    "type": "font-family",
+    "value": "ui-serif, serif",
+    "resolvedValue": "ui-serif, serif",
+    "order": 2,
+    "docsPage": "styling-the-page/font-faces",
+    "usedOnPages": [
+        "styling-the-page/font-faces"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-font-serif"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
 }

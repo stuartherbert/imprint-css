@@ -6,7 +6,9 @@ prev: styling-the-page/default-font-size
 ---
 
 import BasicExample from "../../../components/CodeExamples/BasicExample.astro"
-import CssStylesTable from "../../../components/CssStylesTable.astro"
+import CssClassesSnippet from "../../../components/CssClassesSnippet.astro"
+import CssClassesTable from "../../../components/CssClassesTable.astro"
+import CssVarsSnippet from "../../../components/CssVarsSnippet.astro"
 import CssVarsTable from "../../../components/CssVarsTable.astro"
 import InlineCssVarLink from "../../../components/InlineCssVarLink.astro";
 import InlineCssVarExplainedValue from "../../../components/InlineCssVarExplainedValue.astro";
@@ -15,11 +17,11 @@ import InlineCssVarExplainedValue from "../../../components/InlineCssVarExplaine
 
 ### CSS Classes
 
-<CssStylesTable styleName="imprint"/>
+<CssClassesTable/>
 
 ### CSS Variables
 
-<CssVarsTable styleName="imprint"/>
+<CssVarsTable/>
 
 ## Basic Usage
 
@@ -48,9 +50,8 @@ You can override the default colors by setting the CSS variables in your main CS
 
 <BasicExample>
 ```css
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@import "@imprintcss/tailwind-v4";
 
 :root {
     /** override default text color */
@@ -73,3 +74,13 @@ The default colors are an off-black (<InlineCssVarLink name="imprint-color"/>) o
 Some partially-sighted people cannot read content presented in a "dark mode" color scheme, even if that color scheme uses high-contrast colors. Light-colored text on dark backgrounds can cause eye-strain and headaches.
 
 Pure black on pure white is an extreme contrast (arguably _the_ extreme contrast for light mode themes), and that too can cause eye-strain over time. Using an off-black color helps to reduce that, making it less tiring to read long-form content.
+
+## CSS Definitions
+
+### Classes
+
+<CssClassesSnippet/>
+
+### Variables
+
+<CssVarsSnippet/>

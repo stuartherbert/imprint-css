@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-code-example-line-no-start",
+    "description": "starting line number for an embedded code example",
+    "type": "integer",
+    "value": "0",
+    "resolvedValue": "0",
+    "order": 1,
+    "docsPage": "modern-typography/syntax-highlighting",
+    "usedOnPages": [
+        "modern-typography/syntax-highlighting"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "--shiki-numbered"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

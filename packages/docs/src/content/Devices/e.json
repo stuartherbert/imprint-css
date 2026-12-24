@@ -1,0 +1,15 @@
+{
+    "name": "e",
+    "mediaQuery": "@media (min-width: 1281px)",
+    "screenWidth": "1281px and above",
+    "targetDevices": "large tablets (in landscape)",
+    "order": 13,
+    "docsPage": "sizing/screens",
+    "setsVars": [
+        {
+            "var": "imprint-fontsize-root-base",
+            "value": "var(--imprint-fontsize-root-e)",
+            "resolvedValue": "16px"
+        }
+    ]
+}

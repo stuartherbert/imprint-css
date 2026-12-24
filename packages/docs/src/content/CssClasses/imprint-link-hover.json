@@ -1,0 +1,25 @@
+{
+    "name": "imprint-link-hover",
+    "kind": "style",
+    "description": "Always shows a link as if the pointer is over it.",
+    "order": 3,
+    "docsPage": "modern-typography/links",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-link:hover,\n.imprint-link-hover {\n    color: var(--imprint-semantic-link-hover-color);\n    background-color: var(--imprint-semantic-link-hover-background-color);\n    border-bottom: 2px solid var(--imprint-semantic-link-hover-border-color);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-semantic-link-hover-background-color",
+        "imprint-semantic-link-hover-border-color",
+        "imprint-semantic-link-hover-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

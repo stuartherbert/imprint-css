@@ -1,0 +1,42 @@
+{
+    "name": "--imprint-danger",
+    "kind": "semantic",
+    "description": "Adds red colors to the block.",
+    "order": 7,
+    "docsPage": "style-mods/context-styling",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ":where(.--imprint-primary, .--imprint-secondary, .--imprint-info, .--imprint-success, .--imprint-warning, .--imprint-danger, .--imprint-faded, .--imprint-disabled) {\n    --imprint-semantic-content-background-color: var(--imprint-background-color);\n    --imprint-semantic-border-outer-color: var(--imprint-semantic-heading-background-color);\n    --imprint-semantic-shaded-color: var(--imprint-semantic-content-color);\n    --imprint-semantic-stripe-background-color: var(--imprint-semantic-shaded-background-color);\n    --imprint-semantic-stripe-color: var(--imprint-semantic-shaded-color);\n}"
+        },
+        {
+            "css": ".--imprint-danger {\n    --imprint-semantic-content-color: var(--imprint-color);\n    --imprint-semantic-shaded-background-color: var(--color-imprint-shadedred);\n    --imprint-semantic-shaded-color: var(--imprint-color);\n    --imprint-semantic-heading-background-color: var(--color-imprint-red);\n    --imprint-semantic-heading-color: white;\n    --imprint-semantic-border-inner-color: var(--color-imprint-accentred);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-background-color",
+        "imprint-color",
+        "imprint-semantic-content-color",
+        "imprint-semantic-heading-background-color",
+        "imprint-semantic-shaded-background-color",
+        "imprint-semantic-shaded-color"
+    ],
+    "setsVars": [
+        "imprint-semantic-border-inner-color",
+        "imprint-semantic-border-outer-color",
+        "imprint-semantic-content-background-color",
+        "imprint-semantic-content-color",
+        "imprint-semantic-heading-background-color",
+        "imprint-semantic-heading-color",
+        "imprint-semantic-shaded-background-color",
+        "imprint-semantic-shaded-color",
+        "imprint-semantic-stripe-background-color",
+        "imprint-semantic-stripe-color"
+    ],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

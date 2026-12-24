@@ -1,0 +1,19 @@
+{
+    "name": "--imprint-ins-background-color",
+    "description": "background color for INS elements",
+    "type": "color",
+    "value": "var(--color-imprint-shadedgreen)",
+    "resolvedValue": "#f1fced",
+    "color": "imprint-shadedgreen",
+    "order": 2,
+    "docsPage": "modern-typography/inline-styles",
+    "usedOnPages": [],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

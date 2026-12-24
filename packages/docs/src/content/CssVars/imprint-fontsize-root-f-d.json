@@ -1,7 +1,22 @@
 {
     "name": "--imprint-fontsize-root-f-d",
-    "value": "16px",
-    "type": "size",
     "description": "default font size for screen f-d",
-    "valueDescription": "1rem on f-d"
+    "type": "size",
+    "value": "16px",
+    "resolvedValue": "16px",
+    "order": 20,
+    "docsPage": "styling-the-page/default-font-size",
+    "usedOnPages": [
+        "styling-the-page/default-font-size"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [
+        "f-d"
+    ],
+    "setByDevices": []
 }

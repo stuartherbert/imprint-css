@@ -1,0 +1,78 @@
+{
+    "name": "imprint-nestedSpacingTop-*",
+    "kind": "family",
+    "description": "Applies a type size's top margin, for when it is nested.",
+    "order": 7,
+    "docsPage": "sizing/type-sizes",
+    "examples": [],
+    "modifiers": [],
+    "rules": [],
+    "members": [
+        {
+            "name": "imprint-nestedSpacingTop-canon",
+            "css": ".imprint-nestedSpacingTop-canon {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-trafalga",
+            "css": ".imprint-nestedSpacingTop-trafalga {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-paragon",
+            "css": ".imprint-nestedSpacingTop-paragon {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-doublepica",
+            "css": ".imprint-nestedSpacingTop-doublepica {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-greatprimer",
+            "css": ".imprint-nestedSpacingTop-greatprimer {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-bodycopy",
+            "css": ".imprint-nestedSpacingTop-bodycopy {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-pica",
+            "css": ".imprint-nestedSpacingTop-pica {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-longprimer",
+            "css": ".imprint-nestedSpacingTop-longprimer {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-brevier",
+            "css": ".imprint-nestedSpacingTop-brevier {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-minion",
+            "css": ".imprint-nestedSpacingTop-minion {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-atlas",
+            "css": ".imprint-nestedSpacingTop-atlas {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-elephant",
+            "css": ".imprint-nestedSpacingTop-elephant {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-imperial",
+            "css": ".imprint-nestedSpacingTop-imperial {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-royal",
+            "css": ".imprint-nestedSpacingTop-royal {\n    margin-top: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-nestedSpacingTop-foolscap",
+            "css": ".imprint-nestedSpacingTop-foolscap {\n    margin-top: 2.5rem;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

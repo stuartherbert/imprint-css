@@ -1,0 +1,22 @@
+{
+    "name": "h2",
+    "description": "Uses the `trafalga` type size.",
+    "order": 2,
+    "docsPage": "modern-typography/headings",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) h2 {\n    @apply imprint-block-trafalga imprint-fontweight-trafalga;\n}",
+            "expandedCss": ":where(.imprint-modern) h2 {\n    font-size: 1.875rem;\n    line-height: 2.125rem;\n    font-weight: 700;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [
+        "imprint-block-family",
+        "imprint-fontweight-family"
+    ],
+    "usesTypeSizes": [
+        "trafalga"
+    ]
+}

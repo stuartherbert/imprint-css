@@ -1,7 +1,42 @@
 {
     "name": "--imprint-fontsize-root-base",
-    "value": "16px",
-    "type": "size",
     "description": "default font size for the whole HTML document",
-    "valueDescription": "1rem"
+    "type": "size",
+    "value": "16px",
+    "resolvedValue": "16px",
+    "order": 1,
+    "docsPage": "styling-the-page/default-font-size",
+    "usedOnPages": [
+        "styling-the-page/default-font-size"
+    ],
+    "usesVars": [],
+    "usedByVars": [
+        "imprint-fontsize-root"
+    ],
+    "usedByClasses": [
+        "imprint-fontsize-root"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": [
+        "a",
+        "a-t",
+        "a-d",
+        "b",
+        "b-t",
+        "b-d",
+        "c",
+        "c-t",
+        "c-d",
+        "d",
+        "d-t",
+        "d-d",
+        "e",
+        "e-t",
+        "e-d",
+        "f",
+        "f-d"
+    ]
 }

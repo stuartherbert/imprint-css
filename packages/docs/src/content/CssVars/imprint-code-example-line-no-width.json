@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-code-example-line-no-width",
+    "description": "width of the line number for an embedded code example",
+    "type": "size",
+    "value": "1rem",
+    "resolvedValue": "1rem",
+    "order": 2,
+    "docsPage": "modern-typography/syntax-highlighting",
+    "usedOnPages": [
+        "modern-typography/syntax-highlighting"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "--shiki-numbered"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

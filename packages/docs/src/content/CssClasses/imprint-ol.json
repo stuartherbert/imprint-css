@@ -1,0 +1,26 @@
+{
+    "name": "imprint-ol",
+    "kind": "utility",
+    "description": "Styles a list as a numbered list. Nested lists are numbered a, b, c, and then i, ii, iii.",
+    "order": 2,
+    "docsPage": "modern-typography/lists",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-ol {\n    list-style-type: decimal;\n    padding-left: var(--imprint-list-indent);\n\n    & li {\n        display: list-item;\n        list-style-position: outside;\n\n        & p + p {\n            margin-top: var(--imprint-prose-spacing);\n        }\n\n        & ol {\n            list-style-type: lower-alpha;\n\n            & ol {\n                list-style-type: lower-roman;\n            }\n        }\n    }\n\n    & li:has(p) {\n        margin-bottom: var(--imprint-prose-spacing);\n    }\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-list-indent",
+        "imprint-prose-spacing"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [
+        "ol"
+    ],
+    "usesTypeSizes": []
+}

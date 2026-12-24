@@ -1,42 +1,42 @@
 {
   "name": "imprintcss.com",
   "version": "1.0.0",
-  "description": "Docs website for the Imprint CSS Tailwind plugin",
+  "description": "Docs website for Imprint CSS",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "npm run update-colors && npx astro dev --force",
+    "dev": "npm run update-colors && npm run update-css && npx astro dev --force",
     "start": "npx astro dev --force",
-    "build": "npx astro build --force",
+    "build": "npm run check-css && npx astro build --force",
     "preview": "npx astro preview --force",
-    "css": "tailwind build -o tmp.css",
     "update-colors": "node bin/build-colors-collection.mjs",
-    "update-devices": "node bin/build-device-data.mjs",
-    "update-typography": "node bin/build-typography-data.mjs"
+    "update-css": "imprintcss-dev-tools write-collections ../tailwind-v4/src/css/index.css src/content",
+    "check-css": "imprintcss-dev-tools check-collections ../tailwind-v4/src/css/index.css src/content"
   },
   "author": "stuart@stuartherbert.com",
   "license": "ISC",
   "dependencies": {
-    "@astrojs/mdx": "^4.0.3",
-    "@astrojs/tailwind": "^5.1.4",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/mdx": "^8.2.0",
     "@imprintcss/color-collections": "file:../color-collections",
-    "@imprintcss/css-definitions": "file:../css-definitions",
-    "@imprintcss/tailwind-plugin": "file:../tailwind-plugin",
+    "@imprintcss/tailwind-v4": "file:../tailwind-v4",
     "@safelytyped/core-types": "^0.5.0",
     "@safelytyped/css-color": "^3.0.1",
     "@safelytyped/math-rounding": "^1.0.1",
-    "@tailwindcss/container-queries": "^0.1.1",
-    "astro": "^5.1.1",
+    "@tailwindcss/vite": "^4.3.3",
+    "astro": "^7.5.2",
     "heroicons": "^2.1.4",
     "natsort": "^2.0.3",
     "node-html-parser": "^6.1.13",
     "remark-sectionize": "^2.0.0",
     "rimraf": "^6.0.0",
-    "tailwindcss": "^3.3.6",
+    "sharp": "^0.35.4",
+    "tailwindcss": "^4.3.3",
     "ts-node": "^10.9",
     "typescript": "^5.0"
   },
   "devDependencies": {
+    "@imprintcss/dev-tools": "file:../dev-tools",
     "natsort-esm": "^1.0.0"
   }
 }

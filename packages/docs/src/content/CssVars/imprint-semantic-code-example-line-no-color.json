@@ -1,0 +1,21 @@
+{
+    "name": "--imprint-semantic-code-example-line-no-color",
+    "description": "text color for line numbers in code example blocks",
+    "type": "color",
+    "value": "var(--color-imprint-pigiron)",
+    "resolvedValue": "#404040",
+    "color": "imprint-pigiron",
+    "order": 29,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

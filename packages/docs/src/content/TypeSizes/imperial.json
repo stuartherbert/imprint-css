@@ -1,0 +1,35 @@
+{
+    "name": "imperial",
+    "purpose": "Larger contexts",
+    "order": 13,
+    "docsPage": "sizing/type-sizes",
+    "fontSize": "6rem",
+    "lineHeight": "6.5rem",
+    "fontWeight": "700",
+    "marginBottom": "1rem",
+    "nestedMarginTop": "2.5rem",
+    "themeVars": [
+        {
+            "name": "--text-imperial",
+            "value": "var(--spacing-96rpx)"
+        },
+        {
+            "name": "--text-imperial--line-height",
+            "value": "var(--spacing-104rpx)"
+        },
+        {
+            "name": "--font-weight-imperial",
+            "value": "700"
+        },
+        {
+            "name": "--imprint-margin-bottom-imperial",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--imprint-nested-margin-top-imperial",
+            "value": "var(--spacing-40rpx)"
+        }
+    ],
+    "usedByClasses": [],
+    "usedByElements": []
+}

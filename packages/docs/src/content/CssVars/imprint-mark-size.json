@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-mark-size",
+    "description": "text size for MARK elements",
+    "type": "size",
+    "value": "0.95em",
+    "resolvedValue": "0.95em",
+    "order": 4,
+    "docsPage": "modern-typography/inline-styles",
+    "usedOnPages": [
+        "modern-typography/inline-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [
+        "mark"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

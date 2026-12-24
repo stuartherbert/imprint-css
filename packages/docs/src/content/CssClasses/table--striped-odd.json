@@ -1,0 +1,24 @@
+{
+    "name": "table--striped-odd",
+    "kind": "style",
+    "description": "Gives every second table row a different background, starting with the first row.",
+    "order": 2,
+    "docsPage": "style-mods/data-styling",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": "table.table--striped-odd tbody tr:nth-child(odd) td,\n.table--striped-odd table tbody tr:nth-child(odd) td {\n    background-color: var(--imprint-semantic-stripe-background-color);\n    color: var(--imprint-semantic-stripe-color);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-semantic-stripe-background-color",
+        "imprint-semantic-stripe-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

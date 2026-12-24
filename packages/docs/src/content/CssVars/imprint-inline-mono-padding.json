@@ -1,0 +1,23 @@
+{
+    "name": "--imprint-inline-mono-padding",
+    "description": "padding around inline monospaced elements",
+    "type": "group",
+    "value": "0.1em 0.2em",
+    "resolvedValue": "0.1em 0.2em",
+    "order": 6,
+    "docsPage": "modern-typography/preformatted-styles",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [
+        "imprint-code-padding",
+        "imprint-samp-padding"
+    ],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

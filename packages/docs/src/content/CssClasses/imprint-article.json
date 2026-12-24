@@ -1,0 +1,22 @@
+{
+    "name": "imprint-article",
+    "kind": "utility",
+    "description": "Limits the width of an article to `--imprint-article-width`.",
+    "order": 1,
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-article {\n    max-width: var(--imprint-article-width);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-article-width"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

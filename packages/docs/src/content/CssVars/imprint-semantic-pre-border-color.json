@@ -1,0 +1,21 @@
+{
+    "name": "--imprint-semantic-pre-border-color",
+    "description": "border / outline color for pre elements",
+    "type": "color",
+    "value": "var(--color-imprint-valleyssun)",
+    "resolvedValue": "#ccc",
+    "color": "imprint-valleyssun",
+    "order": 26,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

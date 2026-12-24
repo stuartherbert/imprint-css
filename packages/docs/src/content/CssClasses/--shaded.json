@@ -1,0 +1,24 @@
+{
+    "name": "--shaded",
+    "kind": "style",
+    "description": "Gives a block the shaded background and text colors of its semantic class.",
+    "order": 6,
+    "docsPage": "style-mods/block-styling",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".--shaded {\n    background-color: var(--imprint-semantic-shaded-background-color);\n    color: var(--imprint-semantic-shaded-color);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-semantic-shaded-background-color",
+        "imprint-semantic-shaded-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

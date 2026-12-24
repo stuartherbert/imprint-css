@@ -1,0 +1,24 @@
+{
+    "name": "--imprint-samp-padding",
+    "description": "padding around SAMP elements",
+    "type": "group",
+    "value": "var(--imprint-inline-mono-padding)",
+    "resolvedValue": "0.1em 0.2em",
+    "order": 13,
+    "docsPage": "modern-typography/preformatted-styles",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [
+        "imprint-inline-mono-padding"
+    ],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [
+        "samp"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

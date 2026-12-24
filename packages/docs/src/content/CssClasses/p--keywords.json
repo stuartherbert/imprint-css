@@ -1,0 +1,22 @@
+{
+    "name": "p--keywords",
+    "kind": "style",
+    "description": "Styles a paragraph as a list of keywords, in italics.",
+    "order": 3,
+    "docsPage": "modern-typography/paragraph-styles",
+    "onlyInside": "imprint-modern",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) p.p--keywords {\n    font-style: italic;\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

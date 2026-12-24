@@ -1,0 +1,37 @@
+{
+    "name": "canon",
+    "purpose": "Hero or blog post title",
+    "order": 1,
+    "docsPage": "sizing/type-sizes",
+    "fontSize": "2.5rem",
+    "lineHeight": "2.75rem",
+    "fontWeight": "700",
+    "marginBottom": "1rem",
+    "nestedMarginTop": "2.5rem",
+    "themeVars": [
+        {
+            "name": "--text-canon",
+            "value": "var(--spacing-40rpx)"
+        },
+        {
+            "name": "--text-canon--line-height",
+            "value": "var(--spacing-44rpx)"
+        },
+        {
+            "name": "--font-weight-canon",
+            "value": "700"
+        },
+        {
+            "name": "--imprint-margin-bottom-canon",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--imprint-nested-margin-top-canon",
+            "value": "var(--spacing-40rpx)"
+        }
+    ],
+    "usedByClasses": [],
+    "usedByElements": [
+        "h1"
+    ]
+}

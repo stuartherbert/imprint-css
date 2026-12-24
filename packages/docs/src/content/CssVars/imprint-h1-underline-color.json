@@ -1,0 +1,25 @@
+{
+    "name": "--imprint-h1-underline-color",
+    "description": "color of the line below H1",
+    "type": "color",
+    "value": "var(--imprint-semantic-border-outer-color)",
+    "resolvedValue": "#222",
+    "color": "imprint-blackgold",
+    "order": 3,
+    "docsPage": "modern-typography/headings",
+    "usedOnPages": [
+        "modern-typography/headings"
+    ],
+    "usesVars": [
+        "imprint-semantic-border-outer-color"
+    ],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [
+        "h1"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

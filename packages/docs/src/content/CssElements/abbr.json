@@ -1,0 +1,16 @@
+{
+    "name": "abbr",
+    "description": "Adds a dashed line below the text.",
+    "order": 3,
+    "docsPage": "modern-typography/inline-styles",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) abbr,\n:where(.imprint-modern) abbr[title] {\n    text-decoration: none;\n    border-bottom: 1px dashed currentColor;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "usesTypeSizes": []
+}

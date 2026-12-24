@@ -1,0 +1,21 @@
+{
+    "name": "text-overflow-anywhere",
+    "kind": "utility",
+    "description": "Breaks long words anywhere, and allows for that when sizing the element.",
+    "order": 3,
+    "docsPage": "modern-typography/text-flow",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".text-overflow-anywhere {\n    overflow-wrap: anywhere;\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

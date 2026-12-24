@@ -34,7 +34,7 @@
 
 import { DEFAULT_DATA_PATH, HashMap, UnsupportedTypeError, recast, validate, validateObject, type AnyHashMap, type AppErrorOr, type TypeValidatorOptions } from "@safelytyped/core-types";
 import type { TailwindColorPaletteData } from "./TailwindColorPaletteData.type";
-import { isCssHexColorData } from "@safelytyped/css-color";
+import { isCssHexColorDefinition } from "@safelytyped/css-color";
 
 export function validateTailwindColorPaletteData
 (
@@ -59,7 +59,7 @@ function validateObjectContainsColors
 ): AppErrorOr<Partial<TailwindColorPaletteData>>
 {
     // all keys in this object must be acceptable color definitions
-    if (HashMap.every(input, (val) => isCssHexColorData(val))) {
+    if (HashMap.every(input, (val) => isCssHexColorDefinition(val))) {
         return recast<AnyHashMap, Partial<TailwindColorPaletteData>>(input);
     }
 

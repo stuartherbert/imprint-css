@@ -1,0 +1,34 @@
+{
+    "name": "--imprint-semantic-stripe-background-color",
+    "description": "background color for striped data blocks",
+    "type": "color",
+    "value": "var(--color-imprint-shadedgray)",
+    "resolvedValue": "#ededed",
+    "color": "imprint-shadedgray",
+    "order": 33,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "style-mods/data-styling"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "table--striped-even",
+        "table--striped-odd"
+    ],
+    "setByClasses": [
+        "--imprint-danger",
+        "--imprint-default",
+        "--imprint-disabled",
+        "--imprint-faded",
+        "--imprint-info",
+        "--imprint-primary",
+        "--imprint-secondary",
+        "--imprint-success",
+        "--imprint-warning"
+    ],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

@@ -1,7 +1,30 @@
 {
     "name": "--imprint-font-monospace",
-    "value": "Monaco, Menlo, Consolas, 'Andale Mono', 'Ubuntu Mono', ui-monospace, monospace",
-    "type": "font-family",
     "description": "monospaced fonts",
-    "valueDescription": ""
+    "type": "font-family",
+    "value": "Monaco, Menlo, Consolas, 'Andale Mono', 'Ubuntu Mono', ui-monospace, monospace",
+    "resolvedValue": "Monaco, Menlo, Consolas, 'Andale Mono', 'Ubuntu Mono', ui-monospace, monospace",
+    "order": 3,
+    "docsPage": "styling-the-page/font-faces",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles",
+        "styling-the-page/font-faces"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-code",
+        "imprint-font-monospace",
+        "imprint-pre"
+    ],
+    "setByClasses": [],
+    "usedByElements": [
+        "code",
+        "pre",
+        "samp",
+        "tt"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
 }

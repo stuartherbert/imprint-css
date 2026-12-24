@@ -1,0 +1,46 @@
+{
+    "name": "--imprint-semantic-heading-background-color",
+    "description": "background color for headings",
+    "type": "color",
+    "value": "var(--imprint-color)",
+    "resolvedValue": "#222",
+    "color": "imprint-blackgold",
+    "order": 7,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "style-mods/block-styling",
+        "style-mods/context-styling",
+        "tables/grid-table"
+    ],
+    "usesVars": [
+        "imprint-color"
+    ],
+    "usedByVars": [],
+    "usedByClasses": [
+        "--imprint-danger",
+        "--imprint-disabled",
+        "--imprint-faded",
+        "--imprint-info",
+        "--imprint-primary",
+        "--imprint-secondary",
+        "--imprint-success",
+        "--imprint-warning",
+        "imprint-alert",
+        "table-grid"
+    ],
+    "setByClasses": [
+        "--imprint-danger",
+        "--imprint-default",
+        "--imprint-disabled",
+        "--imprint-faded",
+        "--imprint-info",
+        "--imprint-primary",
+        "--imprint-secondary",
+        "--imprint-success",
+        "--imprint-warning"
+    ],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

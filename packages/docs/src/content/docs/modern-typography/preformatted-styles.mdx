@@ -7,6 +7,26 @@ next: modern-typography/syntax-highlighting
 ---
 
 import ExternalLink from "../../../components/ExternalLink.astro";
+import CssClassesSnippet from "../../../components/CssClassesSnippet.astro";
+import CssClassesTable from "../../../components/CssClassesTable.astro";
+import CssElementsSnippet from "../../../components/CssElementsSnippet.astro";
+import CssElementsTable from "../../../components/CssElementsTable.astro";
+import CssVarsSnippet from "../../../components/CssVarsSnippet.astro";
+import CssVarsTable from "../../../components/CssVarsTable.astro";
+
+## Quick Reference
+
+### HTML Elements
+
+<CssElementsTable/>
+
+### CSS Classes
+
+<CssClassesTable/>
+
+### CSS Variables
+
+<CssVarsTable/>
 
 ## Introduction
 
@@ -20,6 +40,16 @@ HTML Tag | Purpose
 `<pre>`  | for larger blocks of input
 
 We also support the deprecated `<tt>` tag, and treat it as an alias for the `<code>` tag.
+
+## List of Styled Tags
+
+Markup | Looks Like
+-------|-----------
+`<kbd>`  | Press <kbd>CTRL</kbd> + <kbd>C</kbd> to copy.
+`<code>` | Call the <code>exit()</code> function.
+`<samp>` | The output is <samp>/Users/stuart</samp>.
+`<pre>`  | <pre>This is a block of preformatted text.</pre>
+`<tt>`   | The screen shows <tt>Local Echo is on</tt>.
 
 ## Keyboard Input
 
@@ -63,8 +93,22 @@ In practice, `<samp>` is rarely used.
 
 Use a basic `<pre>` block whenever you have input and/or output to show.
 
-<pre class="!--imprint-primary">This is a &lt;pre&gt; block written directly in HTML.</pre>
+<pre class="--imprint-primary">This is a &lt;pre&gt; block written directly in HTML.</pre>
 
-`<pre>` blocks get the same background as [the basic panel](../components/panels.html#a-basic-panel) does.
+`<pre>` blocks get the same background as [the basic panel](../style-mods/block-styling#border-styling) does.
 
 If you use <code>```</code> code fences in Markdown / MDX files, these will always have syntax highlighting applied to them.
+
+## CSS Definitions
+
+### Elements
+
+<CssElementsSnippet/>
+
+### Classes
+
+<CssClassesSnippet/>
+
+### Variables
+
+<CssVarsSnippet/>

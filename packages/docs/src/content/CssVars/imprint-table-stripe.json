@@ -1,0 +1,19 @@
+{
+    "name": "--imprint-table-stripe",
+    "description": "backgroup color of striped elements",
+    "type": "color",
+    "value": "var(--color-imprint-shadedgray)",
+    "resolvedValue": "#ededed",
+    "color": "imprint-shadedgray",
+    "order": 2,
+    "docsPage": "tables",
+    "usedOnPages": [],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

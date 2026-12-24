@@ -1,0 +1,35 @@
+{
+    "name": "pica",
+    "purpose": "Index links, titles & headlines",
+    "order": 7,
+    "docsPage": "sizing/type-sizes",
+    "fontSize": "1rem",
+    "lineHeight": "1.25rem",
+    "fontWeight": "400",
+    "marginBottom": "1rem",
+    "nestedMarginTop": "2.5rem",
+    "themeVars": [
+        {
+            "name": "--text-pica",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--text-pica--line-height",
+            "value": "var(--spacing-20rpx)"
+        },
+        {
+            "name": "--font-weight-pica",
+            "value": "400"
+        },
+        {
+            "name": "--imprint-margin-bottom-pica",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--imprint-nested-margin-top-pica",
+            "value": "var(--spacing-40rpx)"
+        }
+    ],
+    "usedByClasses": [],
+    "usedByElements": []
+}

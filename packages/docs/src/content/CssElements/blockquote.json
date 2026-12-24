@@ -1,0 +1,24 @@
+{
+    "name": "blockquote",
+    "description": "Adds a line down the left side. Use a `footer` inside it for the attribution.",
+    "order": 1,
+    "docsPage": "modern-typography/blockquotes",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) blockquote {\n    background-color: var(--imprint-callout-background-color);\n    color: var(--color-imprint-castiron);\n    border-left: var(--imprint-callout-border-width) solid var(--imprint-semantic-border-outer-color);\n\n    &.--subtle {\n        --imprint-callout-border-width: 2px;\n    }\n\n    & > * {\n        @apply pl-4;\n    }\n\n    & > * + * {\n        margin-top: var(--imprint-prose-spacing);\n    }\n\n    & > footer {\n        @apply text-imprint-castiron font-bold;\n    }\n}",
+            "expandedCss": ":where(.imprint-modern) blockquote {\n    background-color: var(--imprint-callout-background-color);\n    color: var(--color-imprint-castiron);\n    border-left: var(--imprint-callout-border-width) solid var(--imprint-semantic-border-outer-color);\n\n    &.--subtle {\n        --imprint-callout-border-width: 2px;\n    }\n\n    & > * {\n        padding-left: 1rem;\n    }\n\n    & > * + * {\n        margin-top: var(--imprint-prose-spacing);\n    }\n\n    & > footer {\n        font-weight: 700;\n        color: var(--color-imprint-castiron);\n    }\n}"
+        }
+    ],
+    "usesVars": [
+        "imprint-callout-background-color",
+        "imprint-callout-border-width",
+        "imprint-prose-spacing",
+        "imprint-semantic-border-outer-color"
+    ],
+    "setsVars": [
+        "imprint-callout-border-width"
+    ],
+    "appliesClasses": [],
+    "usesTypeSizes": []
+}

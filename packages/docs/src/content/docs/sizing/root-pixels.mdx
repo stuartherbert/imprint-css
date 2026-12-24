@@ -21,17 +21,13 @@ import SizingUnitTable from "../../../components/SizingUnitTable.astro"
 Root pixels scale up and down when `1rem` is larger or smaller than `16px`.
 </Callout>
 
-Imprint CSS has `rpx` equivalents of `px` for `1px`-`40px`, and also all multiples of 2, 3 and 5, all the way up to `800rpx`.
+Imprint CSS has `rpx` equivalents of `px` for `1px`-`40px`, and also all multiples of 2, 3 and 5, all the way up to `1920rpx`.
 
 Here's the full list of `rpx` units.
 
-<SizingUnitTable unitType="relpixels"/>
+<SizingUnitTable unitType="rootPixels"/>
 
 ## What Problem Are We Solving Here?
-
-<div class="css-debug">
-This is a test of my sub-plugin.
-</div>
 
 <Callout icon="idea">
 [Imprint CSS sets `1rem` to different values on different devices](/styling-the-page/default-font-size) to improve readability.
@@ -161,85 +157,52 @@ Imprint CSS includes CSS to manage this text flow for you.
 
 ## Customising The Available Root Pixels In Tailwind CSS
 
-### Increasing Full Coverage
+### Adding More Sizes
 
-By default, Imprint CSS defines all `rpx` values between `1rpx` and `40rpx` inclusive. If you need to increase this, you can override it in your `tailwind.config.js` file:
+If you need a size that isn't in <a href="#root-pixels">the full list</a>, you can add it in your main CSS file. For example, this adds `41rpx`:
 
 <BasicExample>
-```js
-/** @type {import('tailwindcss').Config} */
+```css
+@import "tailwindcss";
+@import "@imprintcss/tailwind-v4";
 
-module.exports = {
-    plugins: [
-        require('@imprintcss/imprint-css')({
-            rootPixels: {
-                fullCoverage: 128,
-            }
-        }),
-    ],
-};
+@theme {
+    --spacing-41rpx: calc(41rem / 16);
+}
 ```
 </BasicExample>
 
-### Changing The Defined Series
+You can now use `w-41rpx`, `h-41rpx`, `p-41rpx`, `gap-41rpx`, and any other Tailwind CSS utility class that uses the spacing scale.
 
-<Callout icon="warning">
-If you override `rootPixels.series`, your new value replaces the default set of series.
+Always divide by `16`. That's what makes `16rpx` the same size as `1rem`.
 
-Make sure you include __all__ of the series of `rpx` units that you need.
-</Callout>
-
-By default, Imprint CSS defines all `rpx` units for multiples of 2, 3 and 5, all the way up to `800rpx`. If you want a different set of series, you can define this in your `tailwind.config.js` file:
+Font sizes and rounded corners have their own scales. If you need your new size for those too, add it to each one:
 
 <BasicExample>
-```js
-/** @type {import('tailwindcss').Config} */
-
-module.exports = {
-    plugins: [
-        require('@imprintcss/imprint-css')({
-            rootPixels: {
-                series: [3, 5, 7],
-            }
-        }),
-    ],
-};
+```css
+@theme {
+    --spacing-41rpx: calc(41rem / 16);
+    --text-41rpx: calc(41rem / 16);
+    --radius-41rpx: calc(41rem / 16);
+}
 ```
 </BasicExample>
 
-### Increasing The Range
-
-By default, the `rpx` units go up to `800rpx`. You can override this limit in your `tailwind.confg.css` file:
-
-<BasicExample>
-```js
-/** @type {import('tailwindcss').Config} */
-
-module.exports = {
-    plugins: [
-        require('@imprintcss/imprint-css')({
-            rootPixels: {
-                maxRootPixel: 1024,
-            }
-        }),
-    ],
-};
-```
-</BasicExample>
+Any sizes that you don't use are left out of your final CSS. They do appear in your editor's autocomplete list, though, so it's best to only add the sizes that you need.
 
 ## How Does This Work?
 
 ### Root Pixels Are Added To The Tailwind CSS Spacing Scale
 
-Imprint CSS publishes the `rpx` units to Tailwind CSS's spacing scale:
+Imprint CSS publishes the `rpx` units to Tailwind CSS's spacing scale, as theme variables:
 
-* `theme.extend.spacing`
+* `--spacing-*`
 
 Some Tailwind CSS utility classes have their own, separate spacing scales. Imprint CSS publishes the `rpx` units into these too, so that `rpx` sizes are available anywhere you want to use them:
 
-* `theme.extend.borderRadius`
-* `theme.extend.fontSize`
-* `theme.extend.lineHeight`
+* `--radius-*` (rounded corners)
+* `--text-*` (font sizes)
+* `--leading-*` (line heights)
 
 ## Discussion
 
@@ -253,20 +216,18 @@ You can mix and match both as much as you wish, and you will have zero technical
 
 <ExternalLink name="Tailwind CSS Default Spacing Scale" text="Tailwind CSS ships with a default spacing scale"/>. It is proportional, and uses `rem` units.
 
-However, it is not comprehensive:
+However, its numbers aren't pixels. Each step is `0.25rem`, so `w-10` is `40px` wide, and a `220px` sidebar is `w-55`.
 
-* it only includes a limited number of sizes to use
-* there are gaps in the sequence once you get above the equivalent of `16rem`
+That means developers have to translate values when converting a design from `px` to Tailwind's spacing scale. While it's not difficult to do, if you're not a full time frontend developer, it's something you have to keep referring back to every time, which slows down delivery.
 
-On top of that, developers have to translate values when converting a design from `px` to Tailwind's spacing scale. While it's not difficult to do, if you're not a full time frontend developer, it's something you have to keep referring back to every time, which slows down delivery.
+Root pixels address that:
 
-Root pixels address all of those concerns:
-
-* it includes a large number of sizes, all the way to `800px`, to support larger layouts
+* `220px` in your design is `220rpx` in your HTML
+* there's a large number of sizes, all the way to `1920px`, to support larger layouts
 * the sequence includes all sizes up to `40px` to support more detailed work
 * the sequence includes all multiples of 2, 3 and 5, which should cover all but the most pixel-perfect design scenarios
 
-and there's no translation or transform required. Make sure you're designing for a body font size of `16px` (the default for desktop browsers), and then replace `px` with `rpx` in your CSS.
+There's no translation or transform required. Make sure you're designing for a body font size of `16px` (the default for desktop browsers), and then replace `px` with `rpx` in your CSS.
 
 ### Why Not Use Root Pixels For Whitespace Too?
 

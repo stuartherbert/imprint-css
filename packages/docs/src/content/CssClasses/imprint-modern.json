@@ -1,0 +1,17 @@
+{
+    "name": "imprint-modern",
+    "kind": "style",
+    "description": "Turns on the modern typography, for every HTML element inside the element you add it to.",
+    "order": 1,
+    "docsPage": "modern-typography",
+    "examples": [],
+    "modifiers": [],
+    "rules": [],
+    "members": [],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

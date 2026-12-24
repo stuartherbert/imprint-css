@@ -1,0 +1,36 @@
+{
+    "name": "--imprint-semantic-border-inner-color",
+    "description": "inner border color for tables and featured blocks",
+    "type": "color",
+    "value": "var(--color-imprint-neutral)",
+    "resolvedValue": "#a8a8a8",
+    "color": "imprint-neutral",
+    "order": 32,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "tables/grid-table",
+        "tables/modern-table"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "table-grid",
+        "table-modern"
+    ],
+    "setByClasses": [
+        "--imprint-danger",
+        "--imprint-default",
+        "--imprint-faded",
+        "--imprint-info",
+        "--imprint-primary",
+        "--imprint-secondary",
+        "--imprint-success",
+        "--imprint-warning"
+    ],
+    "usedByElements": [
+        "table"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

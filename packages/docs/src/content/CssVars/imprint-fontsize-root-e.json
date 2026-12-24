@@ -1,7 +1,22 @@
 {
     "name": "--imprint-fontsize-root-e",
-    "value": "16px",
-    "type": "size",
     "description": "default font size for screen e",
-    "valueDescription": "1rem on e"
+    "type": "size",
+    "value": "16px",
+    "resolvedValue": "16px",
+    "order": 16,
+    "docsPage": "styling-the-page/default-font-size",
+    "usedOnPages": [
+        "styling-the-page/default-font-size"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [
+        "e"
+    ],
+    "setByDevices": []
 }

@@ -1,0 +1,30 @@
+---
+
+// lists the names and descriptions of some variables, classes or HTML elements, with links to their reference pages
+
+import { getEntries } from "astro:content";
+import InlineDescription from "../InlineDescription.astro";
+import ReferenceLink from "./ReferenceLink.astro";
+
+const { heading, references } = Astro.props;
+
+const entries = await getEntries(references);
+
+---
+
+<table class="table-modern">
+    <thead>
+        <tr>
+            <th>{heading}</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        {entries.map((entry) => (
+            <tr>
+                <td class="c:[&_code]:whitespace-nowrap"><ReferenceLink entry={entry}/></td>
+                <td><InlineDescription text={entry.data.description}/></td>
+            </tr>
+        ))}
+    </tbody>
+</table>

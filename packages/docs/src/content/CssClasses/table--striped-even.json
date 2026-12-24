@@ -1,0 +1,24 @@
+{
+    "name": "table--striped-even",
+    "kind": "style",
+    "description": "Gives every second table row a different background, starting with the second row.",
+    "order": 1,
+    "docsPage": "style-mods/data-styling",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": "table.table--striped-even tbody tr:nth-child(even) td,\n.table--striped-even table tbody tr:nth-child(even) td {\n    background-color: var(--imprint-semantic-stripe-background-color);\n    color: var(--imprint-semantic-stripe-color);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-semantic-stripe-background-color",
+        "imprint-semantic-stripe-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

@@ -1,0 +1,78 @@
+{
+    "name": "imprint-fontsize-*",
+    "kind": "family",
+    "description": "Applies a type size's font size.",
+    "order": 1,
+    "docsPage": "sizing/type-sizes",
+    "examples": [],
+    "modifiers": [],
+    "rules": [],
+    "members": [
+        {
+            "name": "imprint-fontsize-canon",
+            "css": ".imprint-fontsize-canon {\n    font-size: 2.5rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-trafalga",
+            "css": ".imprint-fontsize-trafalga {\n    font-size: 1.875rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-paragon",
+            "css": ".imprint-fontsize-paragon {\n    font-size: 1.625rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-doublepica",
+            "css": ".imprint-fontsize-doublepica {\n    font-size: 1.375rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-greatprimer",
+            "css": ".imprint-fontsize-greatprimer {\n    font-size: 1.125rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-bodycopy",
+            "css": ".imprint-fontsize-bodycopy {\n    font-size: 1rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-pica",
+            "css": ".imprint-fontsize-pica {\n    font-size: 1rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-longprimer",
+            "css": ".imprint-fontsize-longprimer {\n    font-size: 0.875rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-brevier",
+            "css": ".imprint-fontsize-brevier {\n    font-size: 0.8125rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-minion",
+            "css": ".imprint-fontsize-minion {\n    font-size: 0.75rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-atlas",
+            "css": ".imprint-fontsize-atlas {\n    font-size: 8.75rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-elephant",
+            "css": ".imprint-fontsize-elephant {\n    font-size: 7.25rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-imperial",
+            "css": ".imprint-fontsize-imperial {\n    font-size: 6rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-royal",
+            "css": ".imprint-fontsize-royal {\n    font-size: 4.75rem;\n}"
+        },
+        {
+            "name": "imprint-fontsize-foolscap",
+            "css": ".imprint-fontsize-foolscap {\n    font-size: 3.5rem;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

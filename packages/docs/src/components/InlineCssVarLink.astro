@@ -9,8 +9,13 @@ if (entry === undefined) {
     throw new Error("no such CSS var '" + name + "'found in collection 'CssVars'");
 }
 
+const { color, value } = entry.data;
+
+// the template is a single expression, as a line break between two would add a space to the sentence this is used in
+
 ---
 
-{entry.data.type === "color" && <a href={"/colors/" + entry.data.valueDescription}><var class="cssVar">{entry.data.valueDescription}</var></a>}
-{entry.data.type === "font-family" && <code>{entry.data.value}</code>}
-{entry.data.type === "size" && <code>{entry.data.value}</code>}
+{
+    color ? <a href={"/colors/" + color.id}><var class="cssVar">{color.id}</var></a>
+    : <code>{value}</code>
+}

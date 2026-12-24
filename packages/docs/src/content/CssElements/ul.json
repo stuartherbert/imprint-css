@@ -1,0 +1,19 @@
+{
+    "name": "ul",
+    "description": "Adds bullets and an indent. Lists inside a `nav` are left alone.",
+    "order": 1,
+    "docsPage": "modern-typography/lists",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) ul:not(nav ul) {\n    @apply imprint-ul;\n}",
+            "expandedCss": ":where(.imprint-modern) ul:not(nav ul) {\n    list-style-type: disc;\n    padding-left: var(--imprint-list-indent);\n\n    & li {\n        display: list-item;\n        list-style-position: outside;\n\n        & p + p {\n            margin-top: var(--imprint-prose-spacing);\n        }\n    }\n\n    & li:has(p) {\n        margin-bottom: var(--imprint-prose-spacing);\n    }\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [
+        "imprint-ul"
+    ],
+    "usesTypeSizes": []
+}

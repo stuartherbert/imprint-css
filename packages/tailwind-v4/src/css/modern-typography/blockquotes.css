@@ -1,0 +1,33 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    /**
+     * default styling for HTML blockquotes: a callout, with an optional
+     * `footer` for the attribution
+     *
+     * @elements blockquote
+     * @element blockquote Adds a line down the left side. Use a `footer` inside
+     * it for the attribution.
+     */
+    :where(.imprint-modern) blockquote {
+        background-color: var(--imprint-callout-background-color);
+        color: var(--color-imprint-castiron);
+        border-left: var(--imprint-callout-border-width) solid var(--imprint-semantic-border-outer-color);
+
+        &.--subtle {
+            --imprint-callout-border-width: 2px;
+        }
+
+        & > * {
+            @apply pl-4;
+        }
+
+        & > * + * {
+            margin-top: var(--imprint-prose-spacing);
+        }
+
+        & > footer {
+            @apply text-imprint-castiron font-bold;
+        }
+    }
+}

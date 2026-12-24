@@ -1,0 +1,28 @@
+{
+    "name": "--imprint-semantic-code-background-color",
+    "description": "background color for code elements",
+    "type": "color",
+    "value": "var(--color-imprint-shadedred)",
+    "resolvedValue": "#f9f2f4",
+    "color": "imprint-shadedred",
+    "order": 21,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-code"
+    ],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [
+        "code",
+        "tt"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

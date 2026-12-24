@@ -1,0 +1,60 @@
+{
+    "name": "--imprint-default",
+    "kind": "semantic",
+    "description": "the original colours; use it to undo a semantic class applied to a parent element",
+    "order": 1,
+    "docsPage": "style-mods/context-styling",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ":root,\n.--imprint-default {\n    --imprint-semantic-content-background-color: var(--imprint-background-color);\n    --imprint-semantic-content-color: var(--imprint-color);\n    --imprint-semantic-shaded-background-color: var(--color-imprint-shadedgray);\n    --imprint-semantic-shaded-background-midcolor: var(--color-imprint-lightshadedgray);\n    --imprint-semantic-shaded-background-lightcolor: var(--color-imprint-paleshadedgray);\n    --imprint-semantic-shaded-color: var(--imprint-color);\n    --imprint-semantic-heading-background-color: var(--imprint-color);\n    --imprint-semantic-heading-color: var(--imprint-background-color);\n    --imprint-semantic-link-color: var(--color-imprint-blue);\n    --imprint-semantic-link-background-color: inherit;\n    --imprint-semantic-link-border-color: var(--color-imprint-pigiron);\n    --imprint-semantic-link-visited-color: var(--color-imprint-activeblue);\n    --imprint-semantic-link-visited-background-color: inherit;\n    --imprint-semantic-link-visited-border-color: var(--imprint-semantic-link-visited-color);\n    --imprint-semantic-link-hover-color: var(--color-imprint-activered);\n    --imprint-semantic-link-hover-background-color: inherit;\n    --imprint-semantic-link-hover-border-color: var(--color-imprint-activered);\n    --imprint-semantic-link-active-color: var(--color-imprint-accentred);\n    --imprint-semantic-link-active-background-color: inherit;\n    --imprint-semantic-link-active-border-color: var(--color-imprint-accentred);\n    --imprint-semantic-code-background-color: var(--color-imprint-shadedred);\n    --imprint-semantic-code-color: var(--color-imprint-red);\n    --imprint-semantic-code-border-color: var(--color-imprint-valleyssun);\n    --imprint-semantic-pre-color: var(--color-imprint-blackgold);\n    --imprint-semantic-pre-background-color: var(--color-imprint-shadedgray);\n    --imprint-semantic-pre-border-color: var(--color-imprint-valleyssun);\n    --imprint-semantic-samp-color: inherit;\n    --imprint-semantic-samp-background-color: var(--color-imprint-shadedred);\n    --imprint-semantic-code-example-line-no-color: var(--color-imprint-pigiron);\n    --imprint-semantic-box-shadow-color: var(--color-imprint-tin);\n    --imprint-semantic-border-outer-color: var(--color-imprint-blackgold);\n    --imprint-semantic-border-inner-color: var(--color-imprint-neutral);\n    --imprint-semantic-stripe-background-color: var(--color-imprint-shadedgray);\n    --imprint-semantic-stripe-color: var(--color-imprint-blackgold);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-background-color",
+        "imprint-color",
+        "imprint-semantic-link-visited-color"
+    ],
+    "setsVars": [
+        "imprint-semantic-border-inner-color",
+        "imprint-semantic-border-outer-color",
+        "imprint-semantic-box-shadow-color",
+        "imprint-semantic-code-background-color",
+        "imprint-semantic-code-border-color",
+        "imprint-semantic-code-color",
+        "imprint-semantic-code-example-line-no-color",
+        "imprint-semantic-content-background-color",
+        "imprint-semantic-content-color",
+        "imprint-semantic-heading-background-color",
+        "imprint-semantic-heading-color",
+        "imprint-semantic-link-active-background-color",
+        "imprint-semantic-link-active-border-color",
+        "imprint-semantic-link-active-color",
+        "imprint-semantic-link-background-color",
+        "imprint-semantic-link-border-color",
+        "imprint-semantic-link-color",
+        "imprint-semantic-link-hover-background-color",
+        "imprint-semantic-link-hover-border-color",
+        "imprint-semantic-link-hover-color",
+        "imprint-semantic-link-visited-background-color",
+        "imprint-semantic-link-visited-border-color",
+        "imprint-semantic-link-visited-color",
+        "imprint-semantic-pre-background-color",
+        "imprint-semantic-pre-border-color",
+        "imprint-semantic-pre-color",
+        "imprint-semantic-samp-background-color",
+        "imprint-semantic-samp-color",
+        "imprint-semantic-shaded-background-color",
+        "imprint-semantic-shaded-background-lightcolor",
+        "imprint-semantic-shaded-background-midcolor",
+        "imprint-semantic-shaded-color",
+        "imprint-semantic-stripe-background-color",
+        "imprint-semantic-stripe-color"
+    ],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

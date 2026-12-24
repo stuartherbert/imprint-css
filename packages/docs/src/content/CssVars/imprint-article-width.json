@@ -1,0 +1,19 @@
+{
+    "name": "--imprint-article-width",
+    "description": "default max width for an article",
+    "type": "size",
+    "value": "100%",
+    "resolvedValue": "100%",
+    "order": 1,
+    "usedOnPages": [],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-article"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

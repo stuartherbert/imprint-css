@@ -1,0 +1,76 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    /**
+     * default styling for HTML links, outside of `nav` elements
+     *
+     * @elements links
+     * @element a Styles links, with different colors for links that are visited,
+     * hovered over, focused or clicked. Links inside a `nav` are left alone.
+     */
+    :where(.imprint-modern) a:not(nav a, [data-clipboard], [not-prose]) {
+        color: var(--imprint-semantic-link-color);
+        background-color: var(--imprint-semantic-link-background-color);
+        text-decoration: none;
+        font-weight: 500;
+        border-bottom: 1px solid var(--imprint-semantic-link-border-color);
+
+        &:visited {
+            color: var(--imprint-semantic-link-visited-color);
+            background-color: var(--imprint-semantic-link-visited-background-color);
+            text-decoration: none;
+            border-bottom: 1px solid var(--imprint-semantic-link-border-color);
+        }
+
+        &:hover {
+            color: var(--imprint-semantic-link-hover-color);
+            background-color: var(--imprint-semantic-link-hover-background-color);
+            border-bottom: 2px solid var(--imprint-semantic-link-hover-border-color);
+        }
+
+        &:active, &:focus {
+            color: var(--imprint-semantic-link-active-color);
+            background-color: var(--imprint-semantic-link-active-background-color);
+            border-bottom: 2px solid var(--imprint-semantic-link-active-border-color);
+        }
+    }
+}
+
+@layer components {
+    /**
+     * Styles any element as a link.
+     *
+     * @component link
+     * @class imprint-link-visited Always shows a link as if it has been visited.
+     * @class imprint-link-hover Always shows a link as if the pointer is over it.
+     * @class imprint-link-active Always shows a link as if it is being clicked.
+     * @example
+     * <a class="imprint-link" href="#">This is a link</a>
+     */
+    .imprint-link {
+        color: var(--imprint-semantic-link-color);
+        background-color: var(--imprint-semantic-link-background-color);
+        text-decoration: none;
+        font-weight: 500;
+        border-bottom: 1px solid var(--imprint-semantic-link-border-color);
+    }
+
+    .imprint-link:visited, .imprint-link-visited {
+        color: var(--imprint-semantic-link-visited-color);
+        background-color: var(--imprint-semantic-link-visited-background-color);
+        text-decoration: none;
+        border-bottom: 1px solid var(--imprint-semantic-link-border-color);
+    }
+
+    .imprint-link:hover, .imprint-link-hover {
+        color: var(--imprint-semantic-link-hover-color);
+        background-color: var(--imprint-semantic-link-hover-background-color);
+        border-bottom: 2px solid var(--imprint-semantic-link-hover-border-color);
+    }
+
+    .imprint-link:active, .imprint-link:focus, .imprint-link-active {
+        color: var(--imprint-semantic-link-active-color);
+        background-color: var(--imprint-semantic-link-active-background-color);
+        border-bottom: 2px solid var(--imprint-semantic-link-active-border-color);
+    }
+}

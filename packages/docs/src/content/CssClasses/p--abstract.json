@@ -1,0 +1,22 @@
+{
+    "name": "p--abstract",
+    "kind": "style",
+    "description": "Styles a paragraph as the abstract of a paper: in italics, with its first line indented.",
+    "order": 2,
+    "docsPage": "modern-typography/paragraph-styles",
+    "onlyInside": "imprint-modern",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) p.p--abstract {\n    text-indent: 2em;\n    font-style: italic;\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

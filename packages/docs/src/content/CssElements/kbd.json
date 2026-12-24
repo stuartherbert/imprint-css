@@ -1,0 +1,20 @@
+{
+    "name": "kbd",
+    "description": "Makes the text look like a key on a keyboard.",
+    "order": 1,
+    "docsPage": "modern-typography/preformatted-styles",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) kbd {\n    font-family: inherit;\n    font-size: var(--imprint-kbd-size);\n    padding: 1px 4px;\n    border: 1px solid;\n    border-radius: var(--imprint-inline-mono-border-radius);\n    background-color: var(--imprint-kbd-background-color);\n    box-shadow: 0 1px 1px rgb(0 0 0 / 0.20), inset 1px 0 2px rgb(0 0 0 / 0.20), inset -1px 0 2px rgb(0 0 0 / 0.20);\n}"
+        }
+    ],
+    "usesVars": [
+        "imprint-inline-mono-border-radius",
+        "imprint-kbd-background-color",
+        "imprint-kbd-size"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "usesTypeSizes": []
+}

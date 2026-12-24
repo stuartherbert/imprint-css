@@ -1,20 +1,13 @@
 ---
 
-import { getEntry } from "astro:content";
-import { extractVarsFromStyle } from "../helpers/extractVarsFromStyle";
+// lists every CSS variable that this page covers, or that the styles on this page use
+
+import { getCssVarsForPage } from "../helpers/getCssVarsForPage";
+import { getReferenceUrl } from "../helpers/getReferenceUrl";
+import InlineDescription from "./InlineDescription.astro";
 import InlineCssVarValue from "./InlineCssVarValue.astro";
 
-export interface Props {
-    styleName: string;
-    wrapNames?: boolean;
-}
-const { styleName, wrapNames = false } = Astro.props;
-
-const payload = await getEntry("CssStyles", styleName);
-
-const vars = await extractVarsFromStyle(payload.data);
-
-const varNameClasses = wrapNames ? "" : "d:!whitespace-nowrap";
+const vars = await getCssVarsForPage(Astro.url);
 
 ---
 
@@ -27,11 +20,11 @@ const varNameClasses = wrapNames ? "" : "d:!whitespace-nowrap";
         </tr>
     </thead>
     <tbody>
-        {vars.map((entry) => (
+        {vars.map((cssVar) => (
             <tr>
-                <td><span class="cssVarname"><code class={varNameClasses}>{entry.varName}</code></span></td>
-                <td>{entry.varValue.description}</td>
-                <td><InlineCssVarValue name={entry.varName.substring(2)} breakBetween={true}/></td>
+                <td><span class="cssVarname"><a href={getReferenceUrl(cssVar)}><code>{cssVar.data.name}</code></a></span></td>
+                <td><InlineDescription text={cssVar.data.description}/></td>
+                <td><InlineCssVarValue name={cssVar.id} breakBetween={true}/></td>
             </tr>
         ))}
     </tbody>
@@ -39,18 +32,18 @@ const varNameClasses = wrapNames ? "" : "d:!whitespace-nowrap";
 
 <table class="d:hidden table-modern">
     <tbody>
-        {vars.map((entry) => (
+        {vars.map((cssVar) => (
             <tr>
                 <th>Variable</th>
-                <td><span class="cssVarname"><code>{entry.varName}</code></span></td>
+                <td><span class="cssVarname"><a href={getReferenceUrl(cssVar)}><code>{cssVar.data.name}</code></a></span></td>
             </tr>
             <tr>
                 <th>Description</th>
-                <td>{entry.varValue.description}</td>
+                <td><InlineDescription text={cssVar.data.description}/></td>
             </tr>
             <tr class="last-row">
                 <th>Default Value</th>
-                <td><InlineCssVarValue name={entry.varName.substring(2)} breakBetween={true}/></td>
+                <td><InlineCssVarValue name={cssVar.id} breakBetween={true}/></td>
             </tr>
         ))}
     </tbody>

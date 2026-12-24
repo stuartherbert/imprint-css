@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en" class="imprint-fontsize-root">
+<head>
+    <meta charset="utf-8">
+    <title>Modern typography</title>
+    <link rel="stylesheet" href="../dist/fixtures.css">
+</head>
+
+<body class="imprint imprint-modern imprint-font-sans-serif imprint-prose p-4">
+    <section>
+        <h1>A canon heading</h1>
+        <h2>A trafalga heading</h2>
+        <h3>A doublepica heading</h3>
+        <h4>A greatprimer heading</h4>
+        <h5>A longprimer heading</h5>
+        <h6>A brevier heading</h6>
+    </section>
+
+    <section>
+        <h2>Prose, text and code</h2>
+        <article class="imprint-prose">
+            <h2>A heading in prose</h2>
+            <p>A paragraph with <a href="#">a link</a>, and <span class="imprint-link">a span styled as a link</span>.</p>
+            <p><span class="imprint-link-visited">visited</span>, <span class="imprint-link-hover">hover</span> and <span class="imprint-link-active">active</span> link styles.</p>
+            <p class="imprint-block-brevier"><code>ul</code>, with paragraphs</p>
+            <ul>
+                <li>A bullet point.</li>
+                <li><p>A bullet point with two paragraphs.</p><p>The second paragraph.</p></li>
+                <li>A bullet point after the paragraphs.</li>
+            </ul>
+            <p class="imprint-block-brevier"><code>ol</code>, with nested lists and paragraphs</p>
+            <ol>
+                <li>A numbered item.
+                    <ol>
+                        <li>A nested item.
+                            <ol>
+                                <li>A nested nested item.</li>
+                            </ol>
+                        </li>
+                    </ol>
+                </li>
+                <li><p>A numbered item with two paragraphs.</p><p>The second paragraph.</p></li>
+                <li>A numbered item after the paragraphs.</li>
+            </ol>
+            <p class="imprint-block-brevier"><code>ul</code> inside <code>nav</code>: no list or link styling</p>
+            <nav><ul><li><a href="#">A link in a nav list</a></li></ul></nav>
+            <p class="imprint-block-brevier"><code>dl</code></p>
+            <dl>
+                <dt>A term</dt>
+                <dd>Its definition.</dd>
+            </dl>
+            <section>
+                <h2>A heading in a section</h2>
+                <h3>A subheading in a section</h3>
+                <h4>A smaller subheading in a section</h4>
+                <p>A paragraph in a section.</p>
+            </section>
+            <p class="imprint-block-brevier"><code>--imprint-info --shaded</code></p>
+            <div class="--imprint-info --shaded">A shaded block.</div>
+            <p class="imprint-block-brevier"><code>--imprint-info --standout-md</code></p>
+            <div class="--imprint-info --standout-md">A block that stands out.</div>
+
+            <p class="p--leader">A leader paragraph.</p>
+            <p class="p--abstract">An abstract paragraph.</p>
+            <p class="p--keywords">keywords, in, a, paragraph</p>
+            <p><ins>inserted</ins> <del>deleted</del> <kbd>Ctrl</kbd> <mark>marked</mark> <abbr title="abbreviation">abbr</abbr> <time>10:00</time> <var>x</var></p>
+            <p class="imprint-block-brevier"><code>blockquote</code>, with a <code>footer</code></p>
+            <blockquote>
+                <p>A blockquote.</p>
+                <footer>An attribution</footer>
+            </blockquote>
+            <p class="imprint-block-brevier"><code>blockquote --subtle</code></p>
+            <blockquote class="--subtle"><p>A subtle blockquote.</p></blockquote>
+            <p>Inline <code>code</code>, <samp>sample output</samp>, <tt>teletype</tt>, <a href="#"><code>code in a link</code></a> and <span class="imprint-code">imprint-code</span>.</p>
+            <p class="imprint-block-brevier"><code>pre</code></p>
+            <pre>A preformatted block.</pre>
+            <p class="imprint-block-brevier"><code>pre</code> containing <code>code</code></p>
+            <pre><code>A code block.</code></pre>
+            <p class="imprint-block-brevier"><code>imprint-pre</code></p>
+            <div class="imprint-pre">An imprint-pre block.</div>
+            <p class="imprint-block-brevier"><code>--shiki-numbered</code>: line numbers for Shiki code blocks</p>
+            <div class="--shiki-numbered"><pre><code><span class="line">first line</span>
+    <span class="line">second line</span>
+    <span class="line"></span></code></pre></div>
+            <p class="imprint-block-brevier"><code>imprint-block</code></p>
+            <div class="imprint-block"><div class="imprint-inner"><p>A block.</p></div></div>
+            <p class="imprint-block-brevier"><code>imprint-block --subtle</code></p>
+            <div class="imprint-block --subtle"><div class="imprint-inner"><p>A subtle block.</p></div></div>
+            <p>A paragraph containing <span class="imprint-inline-greatprimer">imprint-inline-greatprimer</span>, which sets the font size and weight but not the line height.</p>
+            <p class="imprint-block-brevier"><code>text-overflow-anywhere</code>, in a box 200px wide</p>
+            <div class="imprint-block --subtle" style="width: 200px"><p class="imprint-inner text-overflow-anywhere">https://example.com/a/very/long/address/without/any/spaces/that/has/to/wrap</p></div>
+            <p class="imprint-spacing-canon"><code>imprint-spacing-canon</code>: the canon bottom margin</p>
+            <p class="imprint-nestedSpacingTop-canon"><code>imprint-nestedSpacingTop-canon</code>: the canon nested top margin</p>
+        </article>
+    </section>
+
+    <section>
+        <h2>Lists by class</h2>
+        <p class="imprint-block-brevier"><code>imprint-ul</code>, with nested lists and paragraphs</p>
+        <ul class="imprint-ul">
+            <li>An item.
+                <ul><li>A nested item.<ul><li>A nested nested item.</li></ul></li></ul>
+            </li>
+            <li><p>An item with two paragraphs.</p><p>The second paragraph.</p></li>
+            <li>An item after the paragraphs.</li>
+        </ul>
+        <p class="imprint-block-brevier"><code>imprint-ul</code> inside <code>nav</code></p>
+        <nav><ul class="imprint-ul"><li><a href="#">A link in a nav list</a></li></ul></nav>
+        <p class="imprint-block-brevier"><code>imprint-ol</code>, with nested lists and paragraphs</p>
+        <ol class="imprint-ol">
+            <li>An item.
+                <ol><li>A nested item.<ol><li>A nested nested item.</li></ol></li></ol>
+            </li>
+            <li><p>An item with two paragraphs.</p><p>The second paragraph.</p></li>
+            <li>An item after the paragraphs.</li>
+        </ol>
+        <p class="imprint-block-brevier"><code>imprint-ol</code> inside <code>nav</code></p>
+        <nav><ol class="imprint-ol"><li><a href="#">A link in a nav list</a></li></ol></nav>
+    </section>
+
+    <section>
+        <h2>Text overflow</h2>
+        <p class="imprint-block-brevier"><code>text-overflow-anywhere</code>, in a box 200px wide</p>
+        <div class="imprint-block --subtle overflow-hidden" style="width: 200px"><p class="imprint-inner text-overflow-anywhere">a-very-long-word/without/any/spaces/that/has/to/wrap/somewhere</p></div>
+        <p class="imprint-block-brevier"><code>text-overflow-breakword</code>, in a box 200px wide</p>
+        <div class="imprint-block --subtle overflow-hidden" style="width: 200px"><p class="imprint-inner text-overflow-breakword">a-very-long-word/without/any/spaces/that/has/to/wrap/somewhere</p></div>
+        <p class="imprint-block-brevier"><code>text-overflow-normal</code>, in a box 200px wide</p>
+        <div class="imprint-block --subtle overflow-hidden" style="width: 200px"><p class="imprint-inner text-overflow-normal">a-very-long-word/without/any/spaces/that/has/to/wrap/somewhere</p></div>
+    </section>
+
+    <section>
+        <h2>Elements inside other elements</h2>
+        <header><h1>A heading in a header</h1></header>
+        <p><a class="imprint-link" href="#">A link with imprint-link</a></p>
+        <ul><li><h5>A heading in a list item</h5></li></ul>
+        <blockquote><p>A blockquote.</p><p>With a second paragraph.</p></blockquote>
+        <div>
+            <h4>A heading in a div</h4>
+            <div class="imprint-panel --subtle">
+                <div class="imprint-inner"><p>A subtle panel in a div.</p></div>
+            </div>
+            <div class="--shaded">--shaded in a div</div>
+            <div class="--standout-md">--standout-md in a div</div>
+            <div class="imprint-inner"><div>imprint-inner in a div</div><aside class="imprint-prose"><p>An aside after it.</p></aside></div>
+        </div>
+        <div class="imprint-prose">
+            <section class="imprint-inner">
+                <h1>A top heading in a prose section</h1>
+                <aside>An aside in a section with imprint-inner</aside>
+                <h1>A second top heading</h1>
+            </section>
+        </div>
+    </section>
+</body>
+</html>

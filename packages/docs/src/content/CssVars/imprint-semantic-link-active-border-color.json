@@ -1,0 +1,28 @@
+{
+    "name": "--imprint-semantic-link-active-border-color",
+    "description": "border / underline color for HTML links when clicking on them",
+    "type": "color",
+    "value": "var(--color-imprint-accentred)",
+    "resolvedValue": "#bb0039",
+    "color": "imprint-accentred",
+    "order": 20,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/links"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-link",
+        "imprint-link-active"
+    ],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [
+        "a"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-block-mono-border-radius",
+    "description": "corner radius of the border around all monospaced elements",
+    "type": "size",
+    "value": "0.25rem",
+    "resolvedValue": "0.25rem",
+    "order": 3,
+    "docsPage": "modern-typography/preformatted-styles",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [
+        "imprint-pre-border-radius"
+    ],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

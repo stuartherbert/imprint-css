@@ -1,0 +1,147 @@
+---
+import { getCollection, getEntries, getEntry } from "astro:content";
+import { Code } from "astro:components";
+import BasicExample from "../../../components/CodeExamples/BasicExample.astro";
+import ReferenceTables from "../../../components/Reference/ReferenceTables.astro";
+import { buildHeadings } from "../../../helpers/buildHeadings";
+import PageLayout from "../../../layouts/page.astro";
+import PhixLight from "../../../../phix-light.json";
+
+export async function getStaticPaths() {
+    const cssVars = await getCollection("CssVars");
+
+    return cssVars.map((cssVar) => ({
+        params: { variable: cssVar.id },
+        props: { cssVar },
+    }));
+}
+
+const { cssVar } = Astro.props;
+const { data } = cssVar;
+
+const TYPE_NAMES = {
+    "color": "Color",
+    "font-family": "List of fonts",
+    "group": "Several values",
+    "integer": "Whole number",
+    "line-style": "Line style",
+    "size": "Size",
+};
+
+const docsPage = data.docsPage && await getEntry(data.docsPage);
+const devices = await getEntries(data.setByDevices);
+const deviceValues = devices.map((device) => ({
+    name: device.data.name,
+    mediaQuery: device.data.mediaQuery,
+    value: device.data.setsVars.find((setting) => setting.var.id === cssVar.id)?.resolvedValue,
+}));
+
+const usingDevices = await getEntries(data.usedByDevices);
+
+const isUsed = data.usedByVars.length > 0 || data.usedByClasses.length > 0 || data.usedByElements.length > 0 || usingDevices.length > 0;
+const isSet = data.setByClasses.length > 0 || data.setByElements.length > 0 || deviceValues.length > 0;
+
+const definition = ":root {\n    /* " + data.description + " */\n    " + data.name + ": " + data.value + ";\n}";
+
+const headings = buildHeadings({
+    "Quick Reference": true,
+    "CSS Definition": true,
+    "Based On": data.usesVars.length > 0,
+    "Used By": true,
+    "Changed By": isSet,
+});
+
+const frontmatter = {
+    title: data.name,
+    description: data.description,
+    navSection: "Reference",
+    sectionTitle: "CSS Variables Reference",
+};
+const breadcrumbs = [
+    { slug: "reference", title: "Reference" },
+    { slug: "reference/css-variables", title: "CSS Variables" },
+];
+
+---
+
+<PageLayout frontmatter={frontmatter} origin={{ collection: "CssVars", id: cssVar.id }} breadcrumbs={breadcrumbs} headings={headings}>
+    <section>
+        <h2 id="quick-reference">Quick Reference</h2>
+        <table class="table-modern">
+            <tbody>
+                <tr>
+                    <th>Type</th>
+                    <td>{TYPE_NAMES[data.type]}</td>
+                </tr>
+                <tr>
+                    <th>Default Value</th>
+                    <td><code>{data.resolvedValue}</code>{data.color && <span> (<a href={"/colors/" + data.color.id}>{data.color.id}</a>)</span>}</td>
+                </tr>
+                {docsPage && <tr>
+                    <th>Learn More</th>
+                    <td><a href={"/" + docsPage.id}>{docsPage.data.title}</a></td>
+                </tr>}
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2 id="css-definition">CSS Definition</h2>
+        <BasicExample>
+            <Code code={definition} lang="css" theme={PhixLight} wrap={true}/>
+        </BasicExample>
+    </section>
+
+    {data.usesVars.length > 0 && <section>
+        <h2 id="based-on">Based On</h2>
+        <p>The default value of <code>{data.name}</code> comes from:</p>
+        <ReferenceTables cssVars={data.usesVars}/>
+    </section>}
+
+    <section>
+        <h2 id="used-by">Used By</h2>
+        {!isUsed && <p>Nothing in Imprint CSS uses <code>{data.name}</code>.</p>}
+        {isUsed && <p>If you change <code>{data.name}</code>, these will change too:</p>}
+        <ReferenceTables cssVars={data.usedByVars} cssClasses={data.usedByClasses} cssElements={data.usedByElements}/>
+        {usingDevices.length > 0 && <table class="table-modern">
+            <thead>
+                <tr>
+                    <th>Breakpoint Prefix</th>
+                    <th>Media Query</th>
+                </tr>
+            </thead>
+            <tbody>
+                {usingDevices.map((device) => (
+                    <tr>
+                        <td><a href="/sizing/screens"><code>{device.data.name}</code></a></td>
+                        <td><code>{device.data.mediaQuery}</code></td>
+                    </tr>
+                ))}
+            </tbody>
+        </table>}
+    </section>
+
+    {isSet && <section>
+        <h2 id="changed-by">Changed By</h2>
+        <p>These give <code>{data.name}</code> a different value:</p>
+        <ReferenceTables cssClasses={data.setByClasses} cssElements={data.setByElements}/>
+        {deviceValues.length > 0 && <table class="table-modern">
+            <thead>
+                <tr>
+                    <th>Breakpoint Prefix</th>
+                    <th>Media Query</th>
+                    <th>Value</th>
+                </tr>
+            </thead>
+            <tbody>
+                {deviceValues.map((device) => (
+                    <tr>
+                        <td><a href="/sizing/screens"><code>{device.name}</code></a></td>
+                        <td><code>{device.mediaQuery}</code></td>
+                        <td><code>{device.value}</code></td>
+                    </tr>
+                ))}
+            </tbody>
+        </table>}
+    </section>}
+</PageLayout>

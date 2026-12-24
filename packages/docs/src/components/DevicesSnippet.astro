@@ -1,0 +1,21 @@
+---
+
+// shows the definition of every device group, as a code snippet
+
+import { getCollection } from "astro:content";
+import { Code } from "astro:components";
+import BasicExample from "./CodeExamples/BasicExample.astro";
+import PhixLight from "../../phix-light.json";
+
+const devices = await getCollection("Devices");
+devices.sort((a, b) => a.data.order - b.data.order);
+
+const css = devices.map(({ data }) => (
+    "/* " + data.targetDevices + " */\n@custom-variant " + data.name + " (" + data.mediaQuery + ");"
+)).join("\n\n");
+
+---
+
+<BasicExample>
+    <Code code={css} lang="css" theme={PhixLight} wrap={true}/>
+</BasicExample>

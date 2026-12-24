@@ -1,0 +1,62 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    :root {
+        /**
+         * vertical whitespace between text elements
+         *
+         * @type size
+         */
+        --imprint-prose-spacing: 1em;
+    }
+}
+
+@layer components {
+    /**
+     * Adds vertical whitespace between the text elements inside your block.
+     *
+     * @component prose
+     * @example
+     * <article class="imprint-prose">
+     *     <h2>This Is A Heading</h2>
+     *     <p>This is the first paragraph.</p>
+     *     <p>This is the second paragraph.</p>
+     * </article>
+     */
+    .imprint-prose > * + *, .imprint-prose section > * {
+        margin-top: var(--imprint-prose-spacing);
+    }
+
+    .imprint-prose > h2 {
+        margin-top: 1.5em;
+    }
+
+    .imprint-prose section > h2, .imprint-prose section > h3 {
+        margin-top: 1.25em;
+    }
+
+    .imprint-prose section > h4 {
+        margin-top: 1.5em;
+    }
+}
+
+/**
+ * Only breaks lines between words.
+ */
+@utility text-overflow-normal {
+    overflow-wrap: normal;
+}
+
+/**
+ * Breaks long words anywhere, and allows for that when sizing the element.
+ */
+@utility text-overflow-anywhere {
+    overflow-wrap: anywhere;
+}
+
+/**
+ * Breaks long words anywhere, only if they would otherwise overflow.
+ */
+@utility text-overflow-breakword {
+    overflow-wrap: break-word;
+}

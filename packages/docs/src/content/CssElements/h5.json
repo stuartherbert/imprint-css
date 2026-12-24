@@ -1,0 +1,22 @@
+{
+    "name": "h5",
+    "description": "Uses the `longprimer` type size.",
+    "order": 5,
+    "docsPage": "modern-typography/headings",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) h5 {\n    @apply imprint-block-longprimer imprint-fontweight-longprimer;\n}",
+            "expandedCss": ":where(.imprint-modern) h5 {\n    font-size: 0.875rem;\n    line-height: 1.125rem;\n    font-weight: 400;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [
+        "imprint-block-family",
+        "imprint-fontweight-family"
+    ],
+    "usesTypeSizes": [
+        "longprimer"
+    ]
+}

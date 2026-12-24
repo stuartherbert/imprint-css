@@ -37,6 +37,10 @@ export default {
             slug: 'colors',
         },
         {
+            name: 'Reference',
+            slug: 'reference',
+        },
+        {
             name: 'Contributing',
             slug: 'contributing'
         },
@@ -101,16 +105,16 @@ export default {
 
         "Smashing Magazine Everything About Color Contrast And Why You Should Rethink It": "https://www.smashingmagazine.com/2014/10/color-contrast-tips-and-tools-for-accessibility/",
 
-        "Tailwind CSS": "https://tailwindcss/",
-        "Tailwind CSS Default Spacing Scale": "https://tailwindcss.com/docs/customizing-spacing#default-spacing-scale",
+        "Tailwind CSS": "https://tailwindcss.com",
+        "Tailwind CSS Default Spacing Scale": "https://tailwindcss.com/docs/theme#default-theme-variable-reference",
         "Tailwind CSS Font Family": "https://tailwindcss.com/docs/font-family",
-        "Tailwind CSS Important Modifier": "https://tailwindcss.com/docs/configuration#important",
+        "Tailwind CSS Important Modifier": "https://tailwindcss.com/docs/styling-with-utility-classes#using-the-important-modifier",
         "Tailwind CSS Installation": "https://tailwindcss.com/docs/installation",
         "Tailwind CSS Responsive Design": "https://tailwindcss.com/docs/responsive-design",
-        "Tailwind CSS Screens": "https://tailwindcss.com/docs/screens",
-        "Tailwind CSS Utility-First": "https://tailwindcss.com/docs/utility-first",
+        "Tailwind CSS Screens": "https://tailwindcss.com/docs/responsive-design#using-custom-breakpoints",
+        "Tailwind CSS Utility-First": "https://tailwindcss.com/docs/styling-with-utility-classes",
 
-        "Tailwind CSS v3 MIT License": "hhttps://github.com/tailwindlabs/tailwindcss/blob/v3/LICENSE",
+        "Tailwind CSS v3 MIT License": "https://github.com/tailwindlabs/tailwindcss/blob/v3/LICENSE",
         "Tailwind CSS v3 Colors": "https://v3.tailwindcss.com/docs/customizing-colors",
 
         "UK Gov Color Contrast": "https://accessibility.blog.gov.uk/2016/06/17/colour-contrast-why-does-it-matter/",

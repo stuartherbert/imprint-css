@@ -1,0 +1,27 @@
+{
+    "name": "p--leader",
+    "kind": "style",
+    "description": "Makes an opening paragraph larger, to lead the reader into your content.",
+    "order": 1,
+    "docsPage": "modern-typography/paragraph-styles",
+    "onlyInside": "imprint-modern",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) p.p--leader {\n    @apply imprint-block-greatprimer text-imprint-castiron;\n}",
+            "expandedCss": ":where(.imprint-modern) p.p--leader {\n    font-size: 1.125rem;\n    line-height: 1.375rem;\n    color: var(--color-imprint-castiron);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [
+        "imprint-block-family"
+    ],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": [
+        "greatprimer"
+    ]
+}

@@ -2,7 +2,10 @@
 
 import { getCollection } from "astro:content";
 
-const devices = await getCollection("devices", ({ data }) => data.name.length === 1);
+const devices = await getCollection("Devices", ({ data }) => data.name.length === 1);
+
+// put the devices in the order they are written in the CSS
+devices.sort((a, b) => a.data.order - b.data.order);
 
 ---
 
@@ -12,13 +15,14 @@ const devices = await getCollection("devices", ({ data }) => data.name.length ==
             <th>Breakpoint Prefix</th>
             <th>Screen Width</th>
             <th>Media Query</th>
+        </tr>
     </thead>
     <tbody>
         {devices.map((entry) => (
             <tr>
                 <td><code>{entry.data.name}</code></td>
-                <td>{entry.data.breakpoint.screenWidth}</td>
-                <td><code>{entry.data.breakpoint.mediaQuery}</code></td>
+                <td>{entry.data.screenWidth}</td>
+                <td><code>{entry.data.mediaQuery}</code></td>
             </tr>
         ))}
     </tbody>

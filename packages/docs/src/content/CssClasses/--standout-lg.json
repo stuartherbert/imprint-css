@@ -1,0 +1,24 @@
+{
+    "name": "--standout-lg",
+    "kind": "style",
+    "description": "Adds a large drop shadow to a block.",
+    "order": 10,
+    "docsPage": "style-mods/block-styling",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".--standout-lg {\n    @apply shadow-lg shadow-(color:--imprint-semantic-box-shadow-color);\n}",
+            "expandedCss": ".--standout-lg {\n    box-shadow: 0 10px 15px -3px var(--imprint-semantic-box-shadow-color), 0 4px 6px -4px var(--imprint-semantic-box-shadow-color);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-semantic-box-shadow-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

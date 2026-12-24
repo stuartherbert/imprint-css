@@ -1,0 +1,17 @@
+{
+    "name": "var",
+    "description": "Makes the text semi-bold and italic.",
+    "order": 5,
+    "docsPage": "modern-typography/inline-styles",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) var {\n    @apply font-semibold;\n    font-style: italic;\n}",
+            "expandedCss": ":where(.imprint-modern) var {\n    font-weight: 600;\n    font-style: italic;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "usesTypeSizes": []
+}

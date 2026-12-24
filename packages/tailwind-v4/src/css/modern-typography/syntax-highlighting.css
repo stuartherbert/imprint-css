@@ -1,0 +1,44 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    :root {
+        /**
+         * starting line number for an embedded code example
+         *
+         * @type integer
+         */
+        --imprint-code-example-line-no-start: 0;
+
+        /**
+         * width of the line number for an embedded code example
+         *
+         * @type size
+         */
+        --imprint-code-example-line-no-width: 1rem;
+    }
+
+    /**
+     * adds line numbers to code blocks highlighted by Shiki
+     *
+     * @elements shiki-numbered
+     * @class --shiki-numbered Adds line numbers to every Shiki code block
+     * inside the element you add it to.
+     */
+    .--shiki-numbered pre > code {
+        counter-reset: code-example var(--imprint-code-example-line-no-start);
+        counter-increment: code-example 0;
+
+        & .line:last-child:empty {
+            display: none;
+        }
+
+        & .line::before {
+            content: counter(code-example);
+            counter-increment: code-example;
+            width: var(--imprint-code-example-line-no-width);
+            margin-right: 1.5rem;
+            display: inline-block;
+            text-align: right;
+        }
+    }
+}

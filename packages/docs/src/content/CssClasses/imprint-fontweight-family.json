@@ -1,0 +1,85 @@
+{
+    "name": "imprint-fontweight-*",
+    "kind": "family",
+    "description": "Applies a type size's font weight.",
+    "order": 3,
+    "docsPage": "sizing/type-sizes",
+    "examples": [],
+    "modifiers": [],
+    "rules": [],
+    "members": [
+        {
+            "name": "imprint-fontweight-canon",
+            "css": ".imprint-fontweight-canon {\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-fontweight-trafalga",
+            "css": ".imprint-fontweight-trafalga {\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-fontweight-paragon",
+            "css": ".imprint-fontweight-paragon {\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-fontweight-doublepica",
+            "css": ".imprint-fontweight-doublepica {\n    font-weight: 500;\n}"
+        },
+        {
+            "name": "imprint-fontweight-greatprimer",
+            "css": ".imprint-fontweight-greatprimer {\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-fontweight-bodycopy",
+            "css": ".imprint-fontweight-bodycopy {\n    font-weight: 400;\n}"
+        },
+        {
+            "name": "imprint-fontweight-pica",
+            "css": ".imprint-fontweight-pica {\n    font-weight: 400;\n}"
+        },
+        {
+            "name": "imprint-fontweight-longprimer",
+            "css": ".imprint-fontweight-longprimer {\n    font-weight: 400;\n}"
+        },
+        {
+            "name": "imprint-fontweight-brevier",
+            "css": ".imprint-fontweight-brevier {\n    font-weight: 400;\n}"
+        },
+        {
+            "name": "imprint-fontweight-minion",
+            "css": ".imprint-fontweight-minion {\n    font-weight: 400;\n}"
+        },
+        {
+            "name": "imprint-fontweight-atlas",
+            "css": ".imprint-fontweight-atlas {\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-fontweight-elephant",
+            "css": ".imprint-fontweight-elephant {\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-fontweight-imperial",
+            "css": ".imprint-fontweight-imperial {\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-fontweight-royal",
+            "css": ".imprint-fontweight-royal {\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-fontweight-foolscap",
+            "css": ".imprint-fontweight-foolscap {\n    font-weight: 700;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+    ],
+    "usesTypeSizes": []
+}

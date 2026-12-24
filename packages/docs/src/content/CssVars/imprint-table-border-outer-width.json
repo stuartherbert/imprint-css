@@ -1,0 +1,29 @@
+{
+    "name": "--imprint-table-border-outer-width",
+    "description": "width of outer border on tables",
+    "type": "size",
+    "value": "var(--imprint-border-outer-width)",
+    "resolvedValue": "2px",
+    "order": 3,
+    "docsPage": "tables",
+    "usedOnPages": [
+        "tables/grid-table",
+        "tables/modern-table"
+    ],
+    "usesVars": [
+        "imprint-border-outer-width"
+    ],
+    "usedByVars": [],
+    "usedByClasses": [
+        "last-row",
+        "table-grid",
+        "table-modern"
+    ],
+    "setByClasses": [],
+    "usedByElements": [
+        "table"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

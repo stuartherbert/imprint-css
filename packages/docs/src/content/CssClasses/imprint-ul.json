@@ -1,0 +1,26 @@
+{
+    "name": "imprint-ul",
+    "kind": "utility",
+    "description": "Styles a list as a bulleted list.",
+    "order": 1,
+    "docsPage": "modern-typography/lists",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-ul {\n    list-style-type: disc;\n    padding-left: var(--imprint-list-indent);\n\n    & li {\n        display: list-item;\n        list-style-position: outside;\n\n        & p + p {\n            margin-top: var(--imprint-prose-spacing);\n        }\n    }\n\n    & li:has(p) {\n        margin-bottom: var(--imprint-prose-spacing);\n    }\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-list-indent",
+        "imprint-prose-spacing"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [
+        "ul"
+    ],
+    "usesTypeSizes": []
+}

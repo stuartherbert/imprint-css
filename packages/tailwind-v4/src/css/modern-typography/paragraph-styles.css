@@ -1,0 +1,36 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    /**
+     * default styling for HTML paragraphs
+     *
+     * @elements paragraphs
+     * @element p Uses the `bodycopy` type size.
+     */
+    :where(.imprint-modern) p {
+        @apply imprint-block-bodycopy;
+    }
+
+    /**
+     * paragraph styles for introductions, abstracts and keyword lists
+     *
+     * @elements paragraph-styles
+     * @class p--leader Makes an opening paragraph larger, to lead the reader
+     * into your content.
+     * @class p--abstract Styles a paragraph as the abstract of a paper: in
+     * italics, with its first line indented.
+     * @class p--keywords Styles a paragraph as a list of keywords, in italics.
+     */
+    :where(.imprint-modern) p.p--leader {
+        @apply imprint-block-greatprimer text-imprint-castiron;
+    }
+
+    :where(.imprint-modern) p.p--abstract {
+        text-indent: 2em;
+        font-style: italic;
+    }
+
+    :where(.imprint-modern) p.p--keywords {
+        font-style: italic;
+    }
+}

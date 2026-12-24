@@ -1,0 +1,16 @@
+---
+
+// shows a description from the CSS, with any `text in backticks` as code
+
+export interface Props {
+    text: string;
+}
+
+const { text } = Astro.props;
+
+// splitting on backticks puts the code in every second part
+const parts = text.split("`").map((part, index) => ({ part, isCode: index % 2 === 1 }));
+
+---
+
+{parts.map(({ part, isCode }) => isCode ? <code>{part}</code> : part)}

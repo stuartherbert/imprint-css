@@ -1,0 +1,206 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+/* Type sizes are based on group D from https://www.bbc.co.uk/gel/features/typography */
+
+@theme {
+    /**
+     * @typography canon
+     * @purpose Hero or blog post title
+     */
+    --text-canon: var(--spacing-40rpx);
+    --text-canon--line-height: var(--spacing-44rpx);
+    --font-weight-canon: 700;
+    --imprint-margin-bottom-canon: var(--spacing-16rpx);
+    --imprint-nested-margin-top-canon: var(--spacing-40rpx);
+
+    /**
+     * @typography trafalga
+     * @purpose Article title or section header
+     */
+    --text-trafalga: var(--spacing-30rpx);
+    --text-trafalga--line-height: var(--spacing-34rpx);
+    --font-weight-trafalga: 700;
+    --imprint-margin-bottom-trafalga: var(--spacing-16rpx);
+    --imprint-nested-margin-top-trafalga: var(--spacing-40rpx);
+
+    /**
+     * @typography paragon
+     * @purpose Primary headline on indexes
+     */
+    --text-paragon: var(--spacing-26rpx);
+    --text-paragon--line-height: var(--spacing-30rpx);
+    --font-weight-paragon: 700;
+    --imprint-margin-bottom-paragon: var(--spacing-16rpx);
+    --imprint-nested-margin-top-paragon: var(--spacing-40rpx);
+
+    /**
+     * @typography doublepica
+     * @purpose Sub header
+     */
+    --text-doublepica: var(--spacing-22rpx);
+    --text-doublepica--line-height: var(--spacing-26rpx);
+    --font-weight-doublepica: 500;
+    --imprint-margin-bottom-doublepica: var(--spacing-16rpx);
+    --imprint-nested-margin-top-doublepica: var(--spacing-40rpx);
+
+    /**
+     * @typography greatprimer
+     * @purpose Headline title or subtitle
+     */
+    --text-greatprimer: var(--spacing-18rpx);
+    --text-greatprimer--line-height: var(--spacing-22rpx);
+    --font-weight-greatprimer: 700;
+    --imprint-margin-bottom-greatprimer: var(--spacing-16rpx);
+    --imprint-nested-margin-top-greatprimer: var(--spacing-40rpx);
+
+    /**
+     * @typography bodycopy
+     * @purpose Article body copy only
+     */
+    --text-bodycopy: var(--spacing-16rpx);
+    --text-bodycopy--line-height: var(--spacing-22rpx);
+    --font-weight-bodycopy: 400;
+    --imprint-margin-bottom-bodycopy: var(--spacing-16rpx);
+    --imprint-nested-margin-top-bodycopy: var(--spacing-40rpx);
+
+    /**
+     * @typography pica
+     * @purpose Index links, titles & headlines
+     */
+    --text-pica: var(--spacing-16rpx);
+    --text-pica--line-height: var(--spacing-20rpx);
+    --font-weight-pica: 400;
+    --imprint-margin-bottom-pica: var(--spacing-16rpx);
+    --imprint-nested-margin-top-pica: var(--spacing-40rpx);
+
+    /**
+     * @typography longprimer
+     * @purpose Index body copy & image captions
+     */
+    --text-longprimer: var(--spacing-14rpx);
+    --text-longprimer--line-height: var(--spacing-18rpx);
+    --font-weight-longprimer: 400;
+    --imprint-margin-bottom-longprimer: var(--spacing-16rpx);
+    --imprint-nested-margin-top-longprimer: var(--spacing-40rpx);
+
+    /**
+     * @typography brevier
+     * @purpose Time stamps and bylines
+     */
+    --text-brevier: var(--spacing-13rpx);
+    --text-brevier--line-height: var(--spacing-16rpx);
+    --font-weight-brevier: 400;
+    --imprint-margin-bottom-brevier: var(--spacing-16rpx);
+    --imprint-nested-margin-top-brevier: var(--spacing-40rpx);
+
+    /**
+     * @typography minion
+     * @purpose Small header capitals
+     */
+    --text-minion: var(--spacing-12rpx);
+    --text-minion--line-height: var(--spacing-16rpx);
+    --font-weight-minion: 400;
+    --imprint-margin-bottom-minion: var(--spacing-16rpx);
+    --imprint-nested-margin-top-minion: var(--spacing-40rpx);
+
+    /**
+     * @typography atlas
+     * @purpose Larger contexts
+     */
+    --text-atlas: var(--spacing-140rpx);
+    --text-atlas--line-height: var(--spacing-148rpx);
+    --font-weight-atlas: 700;
+    --imprint-margin-bottom-atlas: var(--spacing-16rpx);
+    --imprint-nested-margin-top-atlas: var(--spacing-40rpx);
+
+    /**
+     * @typography elephant
+     * @purpose Larger contexts
+     */
+    --text-elephant: var(--spacing-116rpx);
+    --text-elephant--line-height: var(--spacing-124rpx);
+    --font-weight-elephant: 700;
+    --imprint-margin-bottom-elephant: var(--spacing-16rpx);
+    --imprint-nested-margin-top-elephant: var(--spacing-40rpx);
+
+    /**
+     * @typography imperial
+     * @purpose Larger contexts
+     */
+    --text-imperial: var(--spacing-96rpx);
+    --text-imperial--line-height: var(--spacing-104rpx);
+    --font-weight-imperial: 700;
+    --imprint-margin-bottom-imperial: var(--spacing-16rpx);
+    --imprint-nested-margin-top-imperial: var(--spacing-40rpx);
+
+    /**
+     * @typography royal
+     * @purpose Larger contexts
+     */
+    --text-royal: var(--spacing-76rpx);
+    --text-royal--line-height: var(--spacing-84rpx);
+    --font-weight-royal: 700;
+    --imprint-margin-bottom-royal: var(--spacing-16rpx);
+    --imprint-nested-margin-top-royal: var(--spacing-40rpx);
+
+    /**
+     * @typography foolscap
+     * @purpose Larger contexts
+     */
+    --text-foolscap: var(--spacing-56rpx);
+    --text-foolscap--line-height: var(--spacing-60rpx);
+    --font-weight-foolscap: 700;
+    --imprint-margin-bottom-foolscap: var(--spacing-16rpx);
+    --imprint-nested-margin-top-foolscap: var(--spacing-40rpx);
+}
+
+/**
+ * Applies a type size's font size.
+ */
+@utility imprint-fontsize-* {
+    font-size: --value(--text-*);
+}
+
+/**
+ * Applies a type size's line height.
+ */
+@utility imprint-lineheight-* {
+    line-height: --value(--text-*--line-height);
+}
+
+/**
+ * Applies a type size's font weight.
+ */
+@utility imprint-fontweight-* {
+    font-weight: --value(--font-weight-*);
+}
+
+/**
+ * Applies a type size's font size and line height.
+ */
+@utility imprint-block-* {
+    font-size: --value(--text-*);
+    line-height: --value(--text-*--line-height);
+}
+
+/**
+ * Applies a type size's font size and font weight.
+ */
+@utility imprint-inline-* {
+    font-size: --value(--text-*);
+    font-weight: --value(--font-weight-*);
+}
+
+/**
+ * Applies a type size's bottom margin.
+ */
+@utility imprint-spacing-* {
+    margin-bottom: --value(--imprint-margin-bottom-*);
+}
+
+/**
+ * Applies a type size's top margin, for when it is nested.
+ */
+@utility imprint-nestedSpacingTop-* {
+    margin-top: --value(--imprint-nested-margin-top-*);
+}

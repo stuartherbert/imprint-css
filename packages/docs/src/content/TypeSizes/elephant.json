@@ -1,0 +1,35 @@
+{
+    "name": "elephant",
+    "purpose": "Larger contexts",
+    "order": 12,
+    "docsPage": "sizing/type-sizes",
+    "fontSize": "7.25rem",
+    "lineHeight": "7.75rem",
+    "fontWeight": "700",
+    "marginBottom": "1rem",
+    "nestedMarginTop": "2.5rem",
+    "themeVars": [
+        {
+            "name": "--text-elephant",
+            "value": "var(--spacing-116rpx)"
+        },
+        {
+            "name": "--text-elephant--line-height",
+            "value": "var(--spacing-124rpx)"
+        },
+        {
+            "name": "--font-weight-elephant",
+            "value": "700"
+        },
+        {
+            "name": "--imprint-margin-bottom-elephant",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--imprint-nested-margin-top-elephant",
+            "value": "var(--spacing-40rpx)"
+        }
+    ],
+    "usedByClasses": [],
+    "usedByElements": []
+}

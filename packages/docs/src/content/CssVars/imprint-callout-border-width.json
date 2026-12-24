@@ -1,0 +1,29 @@
+{
+    "name": "--imprint-callout-border-width",
+    "description": "default border width for the callout",
+    "type": "size",
+    "value": "4px",
+    "resolvedValue": "4px",
+    "order": 3,
+    "docsPage": "style-mods/block-styling",
+    "usedOnPages": [
+        "modern-typography/blockquotes",
+        "style-mods/block-styling"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-callout"
+    ],
+    "setByClasses": [
+        "imprint-callout"
+    ],
+    "usedByElements": [
+        "blockquote"
+    ],
+    "setByElements": [
+        "blockquote"
+    ],
+    "usedByDevices": [],
+    "setByDevices": []
+}

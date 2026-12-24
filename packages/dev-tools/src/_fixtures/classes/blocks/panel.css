@@ -1,0 +1,38 @@
+:root {
+    /**
+     * width of the panel border
+     *
+     * @type size
+     */
+    --imprint-panel-width: 3px;
+}
+
+@layer components {
+    /**
+     * adds a border
+     *
+     * @component panel
+     * @modifier --subtle uses a thinner border
+     * @example
+     * <div class="imprint-panel"></div>
+     */
+    .imprint-panel {
+        /* a comment */
+        @apply p-4 imprint-block-canon;
+        border: var(--imprint-panel-width) solid;
+    }
+
+    .imprint-panel.--subtle {
+        --imprint-panel-width: 1px;
+    }
+
+    /**
+     * drop shadows
+     *
+     * @elements shadows
+     * @class --shadow adds a drop shadow
+     */
+    .--shadow {
+        @apply shadow-sm shadow-(color:--imprint-panel-width);
+    }
+}

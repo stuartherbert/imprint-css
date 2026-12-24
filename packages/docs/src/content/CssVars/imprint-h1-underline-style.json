@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-h1-underline-style",
+    "description": "style of the line below H1",
+    "type": "line-style",
+    "value": "solid",
+    "resolvedValue": "solid",
+    "order": 2,
+    "docsPage": "modern-typography/headings",
+    "usedOnPages": [
+        "modern-typography/headings"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [
+        "h1"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

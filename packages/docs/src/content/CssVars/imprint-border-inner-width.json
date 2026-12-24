@@ -1,0 +1,26 @@
+{
+    "name": "--imprint-border-inner-width",
+    "description": "width of any inner borders on elements",
+    "type": "size",
+    "value": "1px",
+    "resolvedValue": "1px",
+    "order": 2,
+    "docsPage": "style-mods/block-styling",
+    "usedOnPages": [
+        "style-mods/block-styling",
+        "tables"
+    ],
+    "usesVars": [],
+    "usedByVars": [
+        "imprint-table-border-inner-width"
+    ],
+    "usedByClasses": [
+        "imprint-block",
+        "imprint-panel"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

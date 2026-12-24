@@ -1,0 +1,32 @@
+{
+    "name": "table-grid",
+    "kind": "style",
+    "description": "Styles a table, or every table inside an element, with borders around every cell.",
+    "order": 1,
+    "docsPage": "tables/grid-table",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": "table.table-grid,\n.table-grid table:not(:where(.table-unstyled, .table-grid .table-unstyled *)) {\n    border-collapse: collapse;\n    margin: 0;\n    margin-top: var(--imprint-prose-spacing);\n    width: 100%;\n    border: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n\n    thead {\n        border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n\n        th {\n            @apply p-2;\n            text-align: left;\n            vertical-align: bottom;\n            font-weight: bold;\n            border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);\n            border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-outer-color);\n            background-color: var(--imprint-semantic-heading-background-color);\n            color: var(--imprint-semantic-heading-color);\n        }\n    }\n\n    tbody {\n        th {\n            @apply p-2;\n            text-align: left;\n            vertical-align: top;\n            font-weight: bold;\n            border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);\n            border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-outer-color);\n        }\n\n        tr {\n            border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-outer-color);\n        }\n\n        tr.last-row {\n            border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n        }\n\n        td {\n            @apply p-2;\n            border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);\n            vertical-align: top;\n            background-color: var(--imprint-semantic-content-background-color);\n            color: var(--imprint-semantic-content-color);\n        }\n    }\n\n    tbody + tfoot {\n        border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n    }\n\n    tfoot td {\n        @apply p-2;\n        border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);\n        font-weight: bold;\n    }\n}",
+            "expandedCss": "table.table-grid,\n.table-grid table:not(:where(.table-unstyled, .table-grid .table-unstyled *)) {\n    border-collapse: collapse;\n    margin: 0;\n    margin-top: var(--imprint-prose-spacing);\n    width: 100%;\n    border: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n\n    thead {\n        border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n\n        th {\n            padding: 0.5rem;\n            text-align: left;\n            vertical-align: bottom;\n            font-weight: bold;\n            border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);\n            border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-outer-color);\n            background-color: var(--imprint-semantic-heading-background-color);\n            color: var(--imprint-semantic-heading-color);\n        }\n    }\n\n    tbody {\n        th {\n            padding: 0.5rem;\n            text-align: left;\n            vertical-align: top;\n            font-weight: bold;\n            border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);\n            border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-outer-color);\n        }\n\n        tr {\n            border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-outer-color);\n        }\n\n        tr.last-row {\n            border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n        }\n\n        td {\n            padding: 0.5rem;\n            border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);\n            vertical-align: top;\n            background-color: var(--imprint-semantic-content-background-color);\n            color: var(--imprint-semantic-content-color);\n        }\n    }\n\n    tbody + tfoot {\n        border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n    }\n\n    tfoot td {\n        padding: 0.5rem;\n        border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);\n        font-weight: bold;\n    }\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-prose-spacing",
+        "imprint-semantic-border-inner-color",
+        "imprint-semantic-border-outer-color",
+        "imprint-semantic-content-background-color",
+        "imprint-semantic-content-color",
+        "imprint-semantic-heading-background-color",
+        "imprint-semantic-heading-color",
+        "imprint-table-border-inner-width",
+        "imprint-table-border-outer-width"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

@@ -1,0 +1,40 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+/* Settings shared by every table style. No rule may style every table: `table-unstyled` relies on that. */
+
+@layer base {
+    :root {
+        /**
+         * spacing between table cell contents and borders
+         *
+         * @type size
+         */
+        --imprint-prose-table-spacing: 1.5rem;
+
+        /**
+         * backgroup color of striped elements
+         *
+         * @type color
+         */
+        --imprint-table-stripe: var(--color-imprint-shadedgray);
+
+        /**
+         * width of outer border on tables
+         *
+         * @type size
+         */
+        --imprint-table-border-outer-width: var(--imprint-border-outer-width);
+
+        /**
+         * width of inner borders on tables
+         *
+         * @type size
+         */
+        --imprint-table-border-inner-width: var(--imprint-border-inner-width);
+    }
+}
+
+/**
+ * @class last-row Marks the last row in a group of rows, with a thicker line
+ * below it. Add it to a `tr`.
+ */

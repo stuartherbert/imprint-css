@@ -1,0 +1,69 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    :root {
+        /**
+         * size of the line below H1
+         *
+         * @type size
+         */
+        --imprint-h1-underline-width: 1px;
+
+        /**
+         * style of the line below H1
+         *
+         * @type line-style
+         */
+        --imprint-h1-underline-style: solid;
+
+        /**
+         * color of the line below H1
+         *
+         * @type color
+         */
+        --imprint-h1-underline-color: var(--imprint-semantic-border-outer-color);
+    }
+}
+
+@layer components {
+    /**
+     * default styling for HTML headings
+     *
+     * @elements headings
+     * @element h1 Uses the `canon` type size. The first one also has a line below
+     * it.
+     * @element h2 Uses the `trafalga` type size.
+     * @element h3 Uses the `doublepica` type size.
+     * @element h4 Uses the `greatprimer` type size.
+     * @element h5 Uses the `longprimer` type size.
+     * @element h6 Uses the `brevier` type size.
+     */
+    :where(.imprint-modern) h1 {
+        @apply imprint-block-canon imprint-fontweight-canon;
+    }
+
+    :where(.imprint-modern) h1:nth-of-type(1) {
+        padding-bottom: var(--spacing-6rpx);
+        border-bottom: var(--imprint-h1-underline-width) var(--imprint-h1-underline-style) var(--imprint-h1-underline-color);
+    }
+
+    :where(.imprint-modern) h2 {
+        @apply imprint-block-trafalga imprint-fontweight-trafalga;
+    }
+
+    :where(.imprint-modern) h3 {
+        @apply imprint-block-doublepica imprint-fontweight-doublepica;
+    }
+
+    :where(.imprint-modern) h4 {
+        @apply imprint-block-greatprimer imprint-fontweight-greatprimer;
+    }
+
+    :where(.imprint-modern) h5 {
+        @apply imprint-block-longprimer imprint-fontweight-longprimer;
+    }
+
+    :where(.imprint-modern) h6 {
+        @apply imprint-block-brevier imprint-fontweight-brevier;
+    }
+}

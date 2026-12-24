@@ -1,0 +1,78 @@
+{
+    "name": "imprint-inline-*",
+    "kind": "family",
+    "description": "Applies a type size's font size and font weight.",
+    "order": 5,
+    "docsPage": "sizing/type-sizes",
+    "examples": [],
+    "modifiers": [],
+    "rules": [],
+    "members": [
+        {
+            "name": "imprint-inline-canon",
+            "css": ".imprint-inline-canon {\n    font-size: 2.5rem;\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-inline-trafalga",
+            "css": ".imprint-inline-trafalga {\n    font-size: 1.875rem;\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-inline-paragon",
+            "css": ".imprint-inline-paragon {\n    font-size: 1.625rem;\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-inline-doublepica",
+            "css": ".imprint-inline-doublepica {\n    font-size: 1.375rem;\n    font-weight: 500;\n}"
+        },
+        {
+            "name": "imprint-inline-greatprimer",
+            "css": ".imprint-inline-greatprimer {\n    font-size: 1.125rem;\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-inline-bodycopy",
+            "css": ".imprint-inline-bodycopy {\n    font-size: 1rem;\n    font-weight: 400;\n}"
+        },
+        {
+            "name": "imprint-inline-pica",
+            "css": ".imprint-inline-pica {\n    font-size: 1rem;\n    font-weight: 400;\n}"
+        },
+        {
+            "name": "imprint-inline-longprimer",
+            "css": ".imprint-inline-longprimer {\n    font-size: 0.875rem;\n    font-weight: 400;\n}"
+        },
+        {
+            "name": "imprint-inline-brevier",
+            "css": ".imprint-inline-brevier {\n    font-size: 0.8125rem;\n    font-weight: 400;\n}"
+        },
+        {
+            "name": "imprint-inline-minion",
+            "css": ".imprint-inline-minion {\n    font-size: 0.75rem;\n    font-weight: 400;\n}"
+        },
+        {
+            "name": "imprint-inline-atlas",
+            "css": ".imprint-inline-atlas {\n    font-size: 8.75rem;\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-inline-elephant",
+            "css": ".imprint-inline-elephant {\n    font-size: 7.25rem;\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-inline-imperial",
+            "css": ".imprint-inline-imperial {\n    font-size: 6rem;\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-inline-royal",
+            "css": ".imprint-inline-royal {\n    font-size: 4.75rem;\n    font-weight: 700;\n}"
+        },
+        {
+            "name": "imprint-inline-foolscap",
+            "css": ".imprint-inline-foolscap {\n    font-size: 3.5rem;\n    font-weight: 700;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

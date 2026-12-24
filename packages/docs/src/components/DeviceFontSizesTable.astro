@@ -1,0 +1,40 @@
+---
+
+// lists the default font size for each device group
+
+import { getCollection } from "astro:content";
+
+const FONT_SIZE_VAR = "imprint-fontsize-root-base";
+
+const devices = await getCollection("Devices");
+devices.sort((a, b) => a.data.order - b.data.order);
+
+const rows = devices.map(({ data }) => {
+    const fontSize = data.setsVars.find((setting) => setting.var.id === FONT_SIZE_VAR);
+    if (fontSize === undefined) {
+        throw new Error("the device group '" + data.name + "' has no default font size");
+    }
+
+    return { name: data.name, mediaQuery: data.mediaQuery, fontSize: fontSize.resolvedValue };
+});
+
+---
+
+<table class="table-modern">
+    <thead>
+        <tr>
+            <th>Breakpoint Prefix</th>
+            <th>Media Query</th>
+            <th>Font Size</th>
+        </tr>
+    </thead>
+    <tbody>
+        {rows.map((row) => (
+            <tr>
+                <td><code>{row.name}</code></td>
+                <td><code>{row.mediaQuery}</code></td>
+                <td><code>{row.fontSize}</code></td>
+            </tr>
+        ))}
+    </tbody>
+</table>

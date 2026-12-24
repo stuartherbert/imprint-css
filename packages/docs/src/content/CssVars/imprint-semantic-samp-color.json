@@ -1,0 +1,24 @@
+{
+    "name": "--imprint-semantic-samp-color",
+    "description": "text color for samp elements",
+    "type": "color",
+    "value": "inherit",
+    "resolvedValue": "inherit",
+    "order": 27,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [
+        "samp"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

@@ -1,0 +1,70 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+/* The last two selectors are the default table: see default-table.css. For the :not()s, see unstyled-table.css. */
+
+@layer components {
+    /**
+     * styles for `table-modern`, which is also the default for tables with
+     * no class
+     *
+     * @elements table-modern
+     * @element table Styles any table that has no class, in the same way as
+     * `table-modern`.
+     * @class table-modern Styles a table, or every table inside an element,
+     * with lines between its rows. This is also how a table with no class looks.
+     */
+    table.table-modern,
+    .table-modern table:not(:where(.table-unstyled, .table-modern .table-unstyled *)),
+    table:not([class], :where(.table-unstyled *)),
+    table[class=""]:not(:where(.table-unstyled *)) {
+        border-collapse: collapse;
+        margin: 0;
+        margin-top: var(--imprint-prose-table-spacing);
+        width: 100%;
+        border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+
+        thead {
+            border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+        }
+
+        tbody {
+            border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+
+            th {
+                vertical-align: top;
+            }
+
+            tr {
+                border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
+            }
+
+            tr.last-row {
+                border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+            }
+        }
+
+        th {
+            text-align: start;
+        }
+
+        th, td {
+            @apply p-2;
+        }
+
+        td {
+            vertical-align: top;
+        }
+
+        tbody + tfoot {
+            border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+        }
+
+        tfoot {
+            border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+
+            td {
+                font-weight: bold;
+            }
+        }
+    }
+}

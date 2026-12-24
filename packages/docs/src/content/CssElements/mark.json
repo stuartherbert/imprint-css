@@ -1,0 +1,20 @@
+{
+    "name": "mark",
+    "description": "Highlights the text with a colored background.",
+    "order": 2,
+    "docsPage": "modern-typography/inline-styles",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) mark {\n    background-color: var(--imprint-mark-background-color);\n    font-size: var(--imprint-mark-size);\n    padding: var(--imprint-inline-text-padding);\n}"
+        }
+    ],
+    "usesVars": [
+        "imprint-inline-text-padding",
+        "imprint-mark-background-color",
+        "imprint-mark-size"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "usesTypeSizes": []
+}

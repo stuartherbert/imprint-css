@@ -34,8 +34,7 @@
 // POSSIBILITY OF SUCH DAMAGE.
 //
 
-import { analyseColor, paletteToDefinitions, toExportName } from "@imprintcss/color-collections";
-import { DEFINITION_STORE } from "@imprintcss/css-definitions";
+import { ALL_COLOR_COLLECTIONS, analyseColor, paletteToDefinitions, toExportName } from "@imprintcss/color-collections";
 import { isObject } from "@safelytyped/core-types";
 import { makeCssColor } from "@safelytyped/css-color";
 import * as fs from 'node:fs';
@@ -145,7 +144,7 @@ const colorFolderPrefix = "./src/data/colors";
 const paletteFolderPrefix = "./src/data/colorPalettes";
 const hueFolderPrefix = "./src/data/colorHues";
 
-const colorGroups = DEFINITION_STORE.colorGroups;
+const colorGroups = ALL_COLOR_COLLECTIONS;
 
 // these will hold our colors data sets
 const colorAliasCollections = {};

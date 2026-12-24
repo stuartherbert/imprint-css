@@ -6,6 +6,10 @@ next: tables/default-table
 ---
 
 import SectionNavigation from "../../../components/SectionNavigation.astro";
+import CssClassesSnippet from "../../../components/CssClassesSnippet.astro";
+import CssClassesTable from "../../../components/CssClassesTable.astro";
+import CssVarsSnippet from "../../../components/CssVarsSnippet.astro";
+import CssVarsTable from "../../../components/CssVarsTable.astro";
 
 Imprint CSS provides a few options for quick-and-easy table styling.
 
@@ -15,3 +19,23 @@ Imprint CSS provides a few options for quick-and-easy table styling.
         <SectionNavigation navSection={frontmatter.navSection}/>
     </div>
 </div>
+
+## Quick Reference
+
+### CSS Classes
+
+<CssClassesTable/>
+
+### CSS Variables
+
+<CssVarsTable/>
+
+## CSS Definitions
+
+### Classes
+
+<CssClassesSnippet/>
+
+### Variables
+
+<CssVarsSnippet/>

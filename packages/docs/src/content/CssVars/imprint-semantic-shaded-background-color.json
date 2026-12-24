@@ -1,0 +1,42 @@
+{
+    "name": "--imprint-semantic-shaded-background-color",
+    "description": "background color for content blocks when --shaded applied",
+    "type": "color",
+    "value": "var(--color-imprint-shadedgray)",
+    "resolvedValue": "#ededed",
+    "color": "imprint-shadedgray",
+    "order": 3,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "style-mods/block-styling",
+        "style-mods/context-styling"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "--imprint-danger",
+        "--imprint-disabled",
+        "--imprint-faded",
+        "--imprint-info",
+        "--imprint-primary",
+        "--imprint-secondary",
+        "--imprint-success",
+        "--imprint-warning",
+        "--shaded"
+    ],
+    "setByClasses": [
+        "--imprint-danger",
+        "--imprint-default",
+        "--imprint-disabled",
+        "--imprint-faded",
+        "--imprint-info",
+        "--imprint-primary",
+        "--imprint-secondary",
+        "--imprint-success",
+        "--imprint-warning"
+    ],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

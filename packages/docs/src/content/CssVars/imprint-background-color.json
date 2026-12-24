@@ -1,7 +1,36 @@
 {
     "name": "--imprint-background-color",
-    "value": "#f6f6f6",
-    "type": "color",
     "description": "default background color for the page",
-    "valueDescription": "imprint-offwhite"
+    "type": "color",
+    "value": "var(--color-imprint-inversion)",
+    "resolvedValue": "#f6f6f6",
+    "color": "imprint-inversion",
+    "order": 2,
+    "docsPage": "styling-the-page/default-page-colors",
+    "usedOnPages": [
+        "style-mods/context-styling",
+        "styling-the-page/default-page-colors"
+    ],
+    "usesVars": [],
+    "usedByVars": [
+        "imprint-semantic-content-background-color",
+        "imprint-semantic-heading-color"
+    ],
+    "usedByClasses": [
+        "--imprint-danger",
+        "--imprint-default",
+        "--imprint-disabled",
+        "--imprint-faded",
+        "--imprint-info",
+        "--imprint-primary",
+        "--imprint-secondary",
+        "--imprint-success",
+        "--imprint-warning",
+        "imprint"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
 }

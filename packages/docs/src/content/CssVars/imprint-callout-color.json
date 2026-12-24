@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-callout-color",
+    "description": "text color for the callout",
+    "type": "color",
+    "value": "inherit",
+    "resolvedValue": "inherit",
+    "order": 5,
+    "docsPage": "style-mods/block-styling",
+    "usedOnPages": [
+        "style-mods/block-styling"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-callout"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

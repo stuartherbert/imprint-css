@@ -1,0 +1,63 @@
+@theme {
+    /**
+     * @typography canon
+     * @purpose titles
+     */
+    --text-canon: 2.5rem;
+
+    /**
+     * @typography brevier
+     * @purpose captions
+     */
+    --text-brevier: 0.8125rem;
+}
+
+@layer base {
+    /**
+     * written before the utility
+     *
+     * @elements intro
+     * @class p--intro introduces the text
+     */
+    .p--intro {
+        color: green;
+    }
+}
+
+/**
+ * sets the font size of a typography style
+ */
+@utility imprint-block-* {
+    font-size: --value(--text-*);
+}
+
+/**
+ * @class imprint-modern turns on the typography
+ */
+
+@layer base {
+    /**
+     * paragraphs
+     *
+     * @elements paragraphs
+     * @class p--leader makes a paragraph larger
+     * @class last-row marks the last row
+     * @element table styles tables
+     * @element thead styles table headings
+     */
+    :where(.imprint-modern) p.p--leader {
+        color: red;
+    }
+
+    table {
+        tr.last-row {
+            color: blue;
+        }
+    }
+
+    thead {
+        tr.last-row {
+            color: blue;
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "name": "--imprint-semantic-link-hover-background-color",
+    "description": "background color for HTML links when hovering over them",
+    "type": "color",
+    "value": "inherit",
+    "resolvedValue": "inherit",
+    "order": 16,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/links"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-link",
+        "imprint-link-hover"
+    ],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [
+        "a"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

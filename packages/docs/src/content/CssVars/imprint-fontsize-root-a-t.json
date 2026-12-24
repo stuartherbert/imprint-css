@@ -1,7 +1,22 @@
 {
     "name": "--imprint-fontsize-root-a-t",
-    "value": "18px",
-    "type": "size",
     "description": "default font size for screen a-t",
-    "valueDescription": "1rem on a-t"
+    "type": "size",
+    "value": "18px",
+    "resolvedValue": "18px",
+    "order": 5,
+    "docsPage": "styling-the-page/default-font-size",
+    "usedOnPages": [
+        "styling-the-page/default-font-size"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [
+        "a-t"
+    ],
+    "setByDevices": []
 }

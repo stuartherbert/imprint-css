@@ -10,29 +10,24 @@ import ExternalLink from "../../../components/ExternalLink.astro"
 
 ## Requirements
 
-Imprint CSS is a plugin for <ExternalLink name="Tailwind CSS v3.x"/>.
+Imprint CSS adds typography styles to <ExternalLink name="Tailwind CSS" text="Tailwind CSS v4"/>.
 
-You'll need to <ExternalLink name="Tailwind CSS Installation" text="install and configure Tailwind CSS"/> before adding Imprint CSS to your project.
+You'll need to <ExternalLink name="Tailwind CSS Installation" text="install Tailwind CSS"/> before adding Imprint CSS to your project.
 
 ## Installation
 
 Follow these steps:
 
-1. `npm install @imprintcss/imprint-css`
-2. add `@imprintcss/imprint-css` as a plugin to your `tailwind.config.js` file
+1. `npm install @imprintcss/tailwind-v4`
+2. import `@imprintcss/tailwind-v4` in your main CSS file, after Tailwind CSS
 
-and you should be good to go.
+and you should be good to go. You don't need a `tailwind.config.js` file.
 
-### Example Tailwind CSS Config File
+### Example CSS File
 
 <BasicExample>
-```js
-/** @type {import('tailwindcss').Config} */
-
-module.exports = {
-    plugins: [
-        require('@imprintcss/imprint-css'),
-    ],
-};
+```css
+@import "tailwindcss";
+@import "@imprintcss/tailwind-v4";
 ```
 </BasicExample>

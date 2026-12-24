@@ -1,0 +1,138 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    :root {
+        /**
+         * default max width for an article
+         *
+         * @type size
+         */
+        --imprint-article-width: 100%;
+
+        /**
+         * max article width for screen a
+         *
+         * @type size
+         */
+        --imprint-article-width-a: 100%;
+
+        /**
+         * max article width for screen a-t
+         *
+         * @type size
+         */
+        --imprint-article-width-a-t: 100%;
+
+        /**
+         * max article width for screen a-d
+         *
+         * @type size
+         */
+        --imprint-article-width-a-d: 100%;
+
+        /**
+         * max article width for screen b
+         *
+         * @type size
+         */
+        --imprint-article-width-b: 100%;
+
+        /**
+         * max article width for screen b-t
+         *
+         * @type size
+         */
+        --imprint-article-width-b-t: 100%;
+
+        /**
+         * max article width for screen b-d
+         *
+         * @type size
+         */
+        --imprint-article-width-b-d: 100%;
+
+        /**
+         * max article width for screen c
+         *
+         * @type size
+         */
+        --imprint-article-width-c: 100%;
+
+        /**
+         * max article width for screen c-t
+         *
+         * @type size
+         */
+        --imprint-article-width-c-t: 100%;
+
+        /**
+         * max article width for screen c-d
+         *
+         * @type size
+         */
+        --imprint-article-width-c-d: 100%;
+
+        /**
+         * max article width for screen d
+         *
+         * @type size
+         */
+        --imprint-article-width-d: 60rem;
+
+        /**
+         * max article width for screen d-t
+         *
+         * @type size
+         */
+        --imprint-article-width-d-t: 60rem;
+
+        /**
+         * max article width for screen d-d
+         *
+         * @type size
+         */
+        --imprint-article-width-d-d: 60rem;
+
+        /**
+         * max article width for screen e
+         *
+         * @type size
+         */
+        --imprint-article-width-e: 60rem;
+
+        /**
+         * max article width for screen e-t
+         *
+         * @type size
+         */
+        --imprint-article-width-e-t: 60rem;
+
+        /**
+         * max article width for screen e-d
+         *
+         * @type size
+         */
+        --imprint-article-width-e-d: 60rem;
+
+        /**
+         * max article width for screen f
+         *
+         * @type size
+         */
+        --imprint-article-width-f: 60rem;
+
+        /**
+         * max article width for screen f-d
+         *
+         * @type size
+         */
+        --imprint-article-width-f-d: 60rem;
+    }
+}
+
+/**
+ * Limits the width of an article to `--imprint-article-width`.
+ */
+@utility imprint-article {
+    max-width: var(--imprint-article-width);
+}

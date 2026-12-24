@@ -1,0 +1,23 @@
+{
+    "name": "imprint-font-sans-serif",
+    "kind": "utility",
+    "description": "Uses the sans-serif fonts.",
+    "order": 1,
+    "docsPage": "styling-the-page/font-faces",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-font-sans-serif {\n    font-family: var(--imprint-font-sans-serif);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-font-sans-serif"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

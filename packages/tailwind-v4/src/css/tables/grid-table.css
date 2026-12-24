@@ -1,0 +1,73 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+/* For the :not(), see unstyled-table.css. */
+
+@layer components {
+    /**
+     * styles for `table-grid`: a table with borders around every cell
+     *
+     * @elements table-grid
+     * @class table-grid Styles a table, or every table inside an element, with
+     * borders around every cell.
+     */
+    table.table-grid,
+    .table-grid table:not(:where(.table-unstyled, .table-grid .table-unstyled *)) {
+        border-collapse: collapse;
+        margin: 0;
+        margin-top: var(--imprint-prose-spacing);
+        width: 100%;
+        border: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+
+        thead {
+            border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+
+            th {
+                @apply p-2;
+                text-align: left;
+                vertical-align: bottom;
+                font-weight: bold;
+                border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
+                border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-outer-color);
+                background-color: var(--imprint-semantic-heading-background-color);
+                color: var(--imprint-semantic-heading-color);
+            }
+        }
+
+        tbody {
+            th {
+                @apply p-2;
+                text-align: left;
+                vertical-align: top;
+                font-weight: bold;
+                border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
+                border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-outer-color);
+            }
+
+            tr {
+                border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-outer-color);
+            }
+
+            tr.last-row {
+                border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+            }
+
+            td {
+                @apply p-2;
+                border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
+                vertical-align: top;
+                background-color: var(--imprint-semantic-content-background-color);
+                color: var(--imprint-semantic-content-color);
+            }
+        }
+
+        tbody + tfoot {
+            border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+        }
+
+        tfoot td {
+            @apply p-2;
+            border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
+            font-weight: bold;
+        }
+    }
+}

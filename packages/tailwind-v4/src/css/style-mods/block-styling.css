@@ -1,0 +1,245 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+/* ---------- shared borders ---------- */
+
+@layer base {
+    :root {
+        /**
+         * width of any outer borders on elements
+         *
+         * @type size
+         */
+        --imprint-border-outer-width: 2px;
+
+        /**
+         * width of any inner borders on elements
+         *
+         * @type size
+         */
+        --imprint-border-inner-width: 1px;
+    }
+}
+
+/* ---------- imprint-alert ---------- */
+
+@layer components {
+    /**
+     * Applies a background to any contained header inside your `div`.
+     *
+     * @component alert
+     * @example
+     * <div class="imprint-panel imprint-alert --imprint-info">
+     *     <h4>This Is A Heading Inside An Info Alert Panel</h4>
+     *     <div class="imprint-inner">
+     *         <p>This is the first line of content.</p>
+     *     </div>
+     * </div>
+     */
+    .imprint-alert {
+        h1, h2, h3, h4, h5, h6 {
+            @apply px-4 py-2;
+            background-color: var(--imprint-semantic-heading-background-color);
+            color: var(--imprint-semantic-heading-color);
+        }
+    }
+}
+
+/* ---------- imprint-callout ---------- */
+
+@layer base {
+    :root {
+        /**
+         * default border width for the callout
+         *
+         * @type size
+         */
+        --imprint-callout-border-width: 4px;
+
+        /**
+         * background color for the callout
+         *
+         * @type color
+         */
+        --imprint-callout-background-color: inherit;
+
+        /**
+         * text color for the callout
+         *
+         * @type color
+         */
+        --imprint-callout-color: inherit;
+    }
+}
+
+@layer components {
+    /**
+     * Applies a border to just the left side of your `div`.
+     *
+     * @component callout
+     * @modifier --subtle Uses a thinner border.
+     * @example
+     * <div class="imprint-callout">
+     *     <div class="imprint-inner">
+     *         <h4>This Is A Heading Inside A Callout</h4>
+     *         <p>This is the first line of content.</p>
+     *     </div>
+     * </div>
+     */
+    .imprint-callout {
+        background-color: var(--imprint-callout-background-color);
+        color: var(--imprint-callout-color);
+        border-left: var(--imprint-callout-border-width) solid var(--imprint-semantic-border-outer-color);
+    }
+
+    .imprint-callout.--subtle {
+        --imprint-callout-border-width: 2px;
+    }
+}
+
+/* ---------- imprint-panel ---------- */
+
+@layer base {
+    :root {
+        /**
+         * width of the border around the panel
+         *
+         * @type size
+         */
+        --imprint-panel-border-width: 3px;
+    }
+}
+
+@layer components {
+    /**
+     * Applies a rounded border to your `div`.
+     *
+     * @component panel
+     * @modifier --subtle Uses a thinner border.
+     * @example
+     * <div class="imprint-panel">
+     *     <div class="imprint-inner">
+     *         <p>This is the first line of content.</p>
+     *     </div>
+     * </div>
+     */
+    .imprint-panel {
+        @apply rounded-lg overflow-hidden;
+        background-color: var(--imprint-semantic-content-background-color);
+        color: var(--imprint-semantic-content-color);
+        border-width: var(--imprint-panel-border-width);
+        border-style: solid;
+        border-color: var(--imprint-semantic-border-outer-color);
+    }
+
+    .imprint-panel.--subtle {
+        --imprint-panel-border-width: var(--imprint-border-inner-width);
+    }
+}
+
+/* ---------- imprint-block ---------- */
+
+@layer base {
+    :root {
+        /**
+         * border width for the block
+         *
+         * @type size
+         */
+        --imprint-block-border-width: 3px;
+    }
+}
+
+@layer components {
+    /**
+     * Adds a border all the way around your `div`.
+     *
+     * @component block
+     * @modifier --subtle Uses a thinner border.
+     * @example
+     * <div class="imprint-block">
+     *     <div class="imprint-inner">
+     *         <p>This is the first line of content.</p>
+     *     </div>
+     * </div>
+     */
+    .imprint-block {
+        border-width: var(--imprint-block-border-width);
+        border-style: solid;
+        border-color: var(--imprint-semantic-border-outer-color);
+    }
+
+    .imprint-block.--subtle {
+        --imprint-block-border-width: var(--imprint-border-inner-width);
+    }
+}
+
+/* ---------- imprint-inner ---------- */
+
+@layer components {
+    /**
+     * Adds padding inside a block, such as a panel or callout.
+     *
+     * @component inner
+     * @example
+     * <div class="imprint-panel">
+     *     <div class="imprint-inner">
+     *         <p>This is the first line of content.</p>
+     *     </div>
+     * </div>
+     */
+    .imprint-inner {
+        @apply p-4;
+    }
+
+    .imprint-inner > * + * {
+        margin-top: var(--imprint-prose-spacing);
+    }
+}
+
+/* ---------- --shaded ---------- */
+
+@layer utilities {
+    /**
+     * gives a block the semantic class's shaded colors
+     *
+     * @elements shaded
+     * @class --shaded Gives a block the shaded background and text colors of
+     * its semantic class.
+     */
+    .--shaded {
+        background-color: var(--imprint-semantic-shaded-background-color);
+        color: var(--imprint-semantic-shaded-color);
+    }
+}
+
+/* ---------- --standout ---------- */
+
+/* Tailwind v4 utility names cannot start with `--`, so these are plain classes: they cannot be used with @apply or variants. */
+
+@layer utilities {
+    /**
+     * adds a drop shadow, in the box shadow color, to make a block stand out
+     *
+     * @elements standout
+     * @class --standout-sm Adds a very small drop shadow to a block.
+     * @class --standout Adds a small drop shadow to a block, to lift it off
+     * the page.
+     * @class --standout-md Adds a medium drop shadow to a block.
+     * @class --standout-lg Adds a large drop shadow to a block.
+     */
+    .--standout-sm {
+        @apply shadow-xs shadow-(color:--imprint-semantic-box-shadow-color);
+    }
+
+    .--standout {
+        @apply shadow-sm shadow-(color:--imprint-semantic-box-shadow-color);
+    }
+
+    .--standout-md {
+        @apply shadow-md shadow-(color:--imprint-semantic-box-shadow-color);
+    }
+
+    .--standout-lg {
+        @apply shadow-lg shadow-(color:--imprint-semantic-box-shadow-color);
+    }
+}

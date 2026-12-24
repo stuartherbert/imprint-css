@@ -1,0 +1,212 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    :root {
+        /**
+         * background color for KBD elements
+         *
+         * @type color
+         */
+        --imprint-kbd-background-color: transparent;
+
+        /**
+         * text size for KBD elements
+         *
+         * @type size
+         */
+        --imprint-kbd-size: 0.85em;
+
+        /**
+         * corner radius of the border around all monospaced elements
+         *
+         * @type size
+         */
+        --imprint-block-mono-border-radius: 0.25rem;
+
+        /**
+         * font-size for inline monospaced elements
+         *
+         * @type size
+         */
+        --imprint-inline-mono-size: 0.85em;
+
+        /**
+         * corner radius of the border around inline monospaced elements
+         *
+         * @type size
+         */
+        --imprint-inline-mono-border-radius: 0.25rem;
+
+        /**
+         * padding around inline monospaced elements
+         *
+         * @type group
+         */
+        --imprint-inline-mono-padding: 0.1em 0.2em;
+
+        /**
+         * border around code blocks and SAMP elements
+         *
+         * @type group
+         */
+        --imprint-code-border: 1px solid var(--imprint-semantic-code-border-color);
+
+        /**
+         * padding around inline CODE elements
+         *
+         * @type group
+         */
+        --imprint-code-padding: var(--imprint-inline-mono-padding);
+
+        /**
+         * corner radius of inline CODE elements
+         *
+         * @type size
+         */
+        --imprint-code-border-radius: var(--imprint-inline-mono-border-radius);
+
+        /**
+         * padding inside code blocks
+         *
+         * @type group
+         */
+        --imprint-pre-padding: 0.5rem 1rem;
+
+        /**
+         * corner radius of code blocks
+         *
+         * @type size
+         */
+        --imprint-pre-border-radius: var(--imprint-block-mono-border-radius);
+
+        /**
+         * corner radius of SAMP elements
+         *
+         * @type size
+         */
+        --imprint-samp-border-radius: var(--imprint-inline-mono-border-radius);
+
+        /**
+         * padding around SAMP elements
+         *
+         * @type group
+         */
+        --imprint-samp-padding: var(--imprint-inline-mono-padding);
+    }
+}
+
+/**
+ * Styles a block as a code block.
+ */
+@utility imprint-pre {
+    font-family: var(--imprint-font-monospace);
+    @apply imprint-block-bodycopy;
+    font-size: var(--imprint-inline-mono-size);
+    color: var(--imprint-semantic-pre-color);
+    background-color: var(--imprint-semantic-pre-background-color);
+    border: var(--imprint-code-border);
+    padding: var(--imprint-pre-padding);
+    border-radius: var(--imprint-pre-border-radius);
+    overflow-x: auto;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+
+/**
+ * Styles text as inline code.
+ */
+@utility imprint-code {
+    font-family: var(--imprint-font-monospace);
+    font-size: var(--imprint-inline-mono-size);
+    padding: var(--imprint-code-padding);
+    background-color: var(--imprint-semantic-code-background-color);
+    color: var(--imprint-semantic-code-color);
+    border-radius: var(--imprint-code-border-radius);
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+    hyphens: none;
+}
+
+@layer base {
+    /**
+     * default styling for HTML keyboard input
+     *
+     * @elements keyboard-input
+     * @element kbd Makes the text look like a key on a keyboard.
+     */
+    :where(.imprint-modern) kbd {
+        font-family: inherit;
+        font-size: var(--imprint-kbd-size);
+        padding: 1px 4px;
+        border: 1px solid;
+        border-radius: var(--imprint-inline-mono-border-radius);
+        background-color: var(--imprint-kbd-background-color);
+        box-shadow: 0 1px 1px rgb(0 0 0 / 0.20), inset 1px 0 2px rgb(0 0 0 / 0.20), inset -1px 0 2px rgb(0 0 0 / 0.20);
+    }
+
+    /**
+     * default styling for HTML code elements: inline `code`, `samp` and
+     * `tt`, and code blocks
+     *
+     * @elements code
+     * @element code Styles inline code with a monospaced font and a shaded
+     * background.
+     * @element pre Styles a block of code or text with a monospaced font, a
+     * border and a shaded background.
+     * @element samp Styles output from a program with a monospaced font and a
+     * border.
+     * @element tt Styles the text in the same way as inline `code`.
+     */
+    :where(.imprint-modern) code,
+    :where(.imprint-modern) pre,
+    :where(.imprint-modern) samp,
+    :where(.imprint-modern) tt {
+        font-family: var(--imprint-font-monospace);
+    }
+
+    :not(pre) > code:where(.imprint-modern *),
+    :where(.imprint-modern) tt {
+        font-size: var(--imprint-inline-mono-size);
+        padding: var(--imprint-code-padding);
+        background-color: var(--imprint-semantic-code-background-color);
+        color: var(--imprint-semantic-code-color);
+        border-radius: var(--imprint-code-border-radius);
+        overflow-wrap: break-word;
+        white-space: pre-wrap;
+        hyphens: none;
+    }
+
+    :where(.imprint-modern) samp {
+        font-size: var(--imprint-inline-mono-size);
+        padding: var(--imprint-samp-padding);
+        color: var(--imprint-semantic-samp-color);
+        border: var(--imprint-code-border);
+        border-radius: var(--imprint-samp-border-radius);
+        overflow-wrap: break-word;
+        hyphens: none;
+    }
+
+    :where(.imprint-modern) pre:not(:has(:not(code))) {
+        @apply imprint-block-bodycopy;
+        font-size: var(--imprint-inline-mono-size);
+        color: var(--imprint-semantic-pre-color);
+        background-color: var(--imprint-semantic-pre-background-color);
+        border: var(--imprint-code-border);
+        padding: var(--imprint-pre-padding);
+        border-radius: var(--imprint-pre-border-radius);
+        overflow-x: auto;
+        white-space: pre-wrap;
+        overflow-wrap: break-word;
+    }
+
+    :where(.imprint-modern) pre:has(code) {
+        font-size: var(--imprint-inline-mono-size);
+    }
+
+    :where(.imprint-modern) a code {
+        color: inherit;
+        border-bottom: inherit;
+        padding-bottom: 0;
+        border-radius: 0;
+    }
+}

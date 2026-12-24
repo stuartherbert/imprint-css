@@ -6,6 +6,27 @@ prev: tables/default-table
 next: tables/grid-table
 ---
 
+import CssClassesSnippet from "../../../components/CssClassesSnippet.astro";
+import CssClassesTable from "../../../components/CssClassesTable.astro";
+import CssElementsSnippet from "../../../components/CssElementsSnippet.astro";
+import CssElementsTable from "../../../components/CssElementsTable.astro";
+import CssVarsSnippet from "../../../components/CssVarsSnippet.astro";
+import CssVarsTable from "../../../components/CssVarsTable.astro";
+
+## Quick Reference
+
+### HTML Elements
+
+<CssElementsTable/>
+
+### CSS Classes
+
+<CssClassesTable/>
+
+### CSS Variables
+
+<CssVarsTable/>
+
 ## Introduction
 
 Imprint CSS offers a modern styling option for HTML tables.
@@ -679,3 +700,17 @@ Table with `--imprint-disabled table--striped-even` class applied.
         </tr>
     </tbody>
 </table>
+
+## CSS Definitions
+
+### Elements
+
+<CssElementsSnippet/>
+
+### Classes
+
+<CssClassesSnippet/>
+
+### Variables
+
+<CssVarsSnippet/>

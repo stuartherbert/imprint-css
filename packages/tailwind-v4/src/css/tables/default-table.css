@@ -1,0 +1,5 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+/* There are no rules here: a table with no class looks the same as `table-modern`, so its selectors are in modern-table.css.
+
+   Adding any class to a table turns the default styling off, unless the class is one of the table styles. */

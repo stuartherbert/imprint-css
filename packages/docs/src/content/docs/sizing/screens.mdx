@@ -6,6 +6,7 @@ prev: sizing
 next: sizing/root-pixels
 ---
 
+import DevicesSnippet from "../../../components/DevicesSnippet.astro"
 import BasicExample from "../../../components/CodeExamples/BasicExample.astro"
 import CssBreakpointsTable from "../../../components/CssBreakpointsTable.astro"
 import CssDesktopBreakpointsTable from "../../../components/CssDesktopBreakpointsTable.astro"
@@ -95,9 +96,17 @@ You only need to use the device-aware CSS breakpoints (`b-t`, `c-t`, `d-t` and s
 
 At the moment, you cannot customise the Imprint CSS breakpoints at all. We might add this in the future (no promises!).
 
-You can add additional definitions to your `tailwind.config.js`'s `theme.screens` section.
+You can add your own breakpoints alongside them, by defining `--breakpoint-*` theme variables in your main CSS file:
 
-This may allow you to override Imprint CSS's breakpoints. We haven't tested it, and if it works, it may stop working in the future.
+<BasicExample>
+```css
+@theme {
+    --breakpoint-tablet: 50rem;
+}
+```
+</BasicExample>
+
+You can then use `tablet:` as a prefix. Don't reuse the names of Imprint CSS's own breakpoints.
 
 See <ExternalLink name="Tailwind CSS Screens" text="Tailwind CSS's documentation"/> for details of how to do this.
 
@@ -142,7 +151,7 @@ As a result, we don't have to write separate CSS for Apple and Android phones (f
 
 ### Why Not Use Tailwind's Default Breakpoints Instead?
 
-There are two main problems with Tailwind CSS v3's default set of breakpoints:
+There are two main problems with Tailwind CSS's default set of breakpoints:
 
 1. the screen widths don't match the dimensions of widely-used devices, and
 2. they're not device-aware, making it impossible to style `1rem` appropriately.
@@ -155,7 +164,7 @@ Problem is, a narrow browser window might be on a desktop, or it might be on a s
 
 If you use Tailwind's default CSS breakpoints, you can't tell which device your reader is reading on.
 
-Imprint CSS doesn't replace Tailwind's default CSS breakpoints in your `tailwind.config.js` file. They're still available if you need them (e.g. for compatibility reasons).
+Imprint CSS doesn't replace Tailwind's default CSS breakpoints. They're still available if you need them (e.g. for compatibility reasons).
 
 We strongly recommend only using Imprint CSS's breakpoints, though, to avoid confusion and unexpected styling issues on different devices.
 
@@ -211,7 +220,7 @@ Why does Imprint CSS use media queries to determine which device group the reade
 There's two reasons for this:
 
 * we're not aware of any Javascript that's able to detect all devices reliably, and
-* Tailwind CSS v3 prefixes only support media queries.
+* media queries work straight away, without having to wait for any Javascript to load and run.
 
 Back in 2014, the community created Javascript packages like browser.js and platform.js to determine (at runtime) which browser was being used. At the time, there were major functionality differences between mobile and desktop browsers, and it was popular to create separate "mobile" versions of websites that offered reduced functionality.
 
@@ -222,3 +231,9 @@ At the same time, web developers began to shift towards a "mobile first" design 
 Tailwind CSS, in particular, is built on that philosophy.
 
 Imprint CSS, in turn, is built on top of Tailwind CSS. Our philosophy is that we can go beyond Tailwind's approach where it adds convenience / fills a gap, but we're not going to go against Tailwind CSS's approach.
+
+## CSS Definitions
+
+### Breakpoints
+
+<DevicesSnippet/>

@@ -1,0 +1,85 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import { Code } from "astro:components";
+import BasicExample from "../../../components/CodeExamples/BasicExample.astro";
+import ReferenceLink from "../../../components/Reference/ReferenceLink.astro";
+import ReferenceTables from "../../../components/Reference/ReferenceTables.astro";
+import { buildHeadings } from "../../../helpers/buildHeadings";
+import PageLayout from "../../../layouts/page.astro";
+import PhixLight from "../../../../phix-light.json";
+
+export async function getStaticPaths() {
+    const cssElements = await getCollection("CssElements");
+
+    return cssElements.map((cssElement) => ({
+        params: { element: cssElement.id },
+        props: { cssElement },
+    }));
+}
+
+const { cssElement } = Astro.props;
+const { data } = cssElement;
+const name = "<" + data.name + ">";
+
+const docsPage = data.docsPage && await getEntry(data.docsPage);
+const onlyInside = data.onlyInside && await getEntry(data.onlyInside);
+const css = data.rules.map((rule) => rule.expandedCss ?? rule.css).join("\n\n");
+
+const isBasedOnOthers = data.usesVars.length > 0 || data.appliesClasses.length > 0 || data.usesTypeSizes.length > 0;
+
+const headings = buildHeadings({
+    "Quick Reference": true,
+    "CSS Definition": true,
+    "Based On": isBasedOnOthers,
+    "Changes": data.setsVars.length > 0,
+});
+
+const frontmatter = {
+    title: name,
+    description: data.description.replaceAll("`", ""),
+    navSection: "Reference",
+    sectionTitle: "CSS Elements Reference",
+};
+const breadcrumbs = [
+    { slug: "reference", title: "Reference" },
+    { slug: "reference/css-elements", title: "CSS Elements" },
+];
+
+---
+
+<PageLayout frontmatter={frontmatter} origin={{ collection: "CssElements", id: cssElement.id }} breadcrumbs={breadcrumbs} headings={headings}>
+    <section>
+        <h2 id="quick-reference">Quick Reference</h2>
+        <table class="table-modern">
+            <tbody>
+                <tr>
+                    <th>Styled</th>
+                    <td>{onlyInside ? <span>Only inside <ReferenceLink entry={onlyInside}/></span> : "Everywhere"}</td>
+                </tr>
+                {docsPage && <tr>
+                    <th>Learn More</th>
+                    <td><a href={"/" + docsPage.id}>{docsPage.data.title}</a></td>
+                </tr>}
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2 id="css-definition">CSS Definition</h2>
+        <BasicExample>
+            <Code code={css} lang="css" theme={PhixLight} wrap={true}/>
+        </BasicExample>
+    </section>
+
+    {isBasedOnOthers && <section>
+        <h2 id="based-on">Based On</h2>
+        <p>If you change any of these, <code>{name}</code> will change too:</p>
+        <ReferenceTables cssVars={data.usesVars} cssClasses={data.appliesClasses} typeSizes={data.usesTypeSizes}/>
+    </section>}
+
+    {data.setsVars.length > 0 && <section>
+        <h2 id="changes">Changes</h2>
+        <p>The styles for <code>{name}</code> give these a different value:</p>
+        <ReferenceTables cssVars={data.setsVars}/>
+    </section>}
+</PageLayout>

@@ -1,0 +1,14 @@
+---
+
+// shows the name of a variable, class or HTML element, as a link to its reference page
+
+import { getReferenceUrl } from "../../helpers/getReferenceUrl";
+
+const { entry } = Astro.props;
+
+const url = getReferenceUrl(entry);
+const name = entry.collection === "CssElements" ? "<" + entry.data.name + ">" : entry.data.name;
+
+---
+
+<a href={url}><code>{name}</code></a>

@@ -1,0 +1,86 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+/**
+ * @targets smart phones (in portrait)
+ */
+@custom-variant a (@media (max-width: 640px));
+
+/**
+ * @targets smart phones (in portrait)
+ */
+@custom-variant a-t (@media (max-width: 640px) and (hover: none));
+
+/**
+ * @targets desktop and laptop
+ */
+@custom-variant a-d (@media (max-width: 640px) and (hover: hover));
+
+/**
+ * @targets smart phones (in landscape) & small tablets (in portrait)
+ */
+@custom-variant b (@media (min-width: 641px));
+
+/**
+ * @targets smart phones (in landscape) & small tablets (in portrait)
+ */
+@custom-variant b-t (@media (min-width: 641px) and (hover: none));
+
+/**
+ * @targets desktop and laptop
+ */
+@custom-variant b-d (@media (min-width: 641px) and (hover: hover));
+
+/**
+ * @targets regular tablets (in portrait)
+ */
+@custom-variant c (@media (min-width: 769px));
+
+/**
+ * @targets regular tablets (in portrait)
+ */
+@custom-variant c-t (@media (min-width: 769px) and (hover: none));
+
+/**
+ * @targets desktop and laptop
+ */
+@custom-variant c-d (@media (min-width: 769px) and (hover: hover));
+
+/**
+ * @targets large tablets (in portrait)
+ */
+@custom-variant d (@media (min-width: 1025px));
+
+/**
+ * @targets large tablets (in portrait)
+ */
+@custom-variant d-t (@media (min-width: 1025px) and (hover: none));
+
+/**
+ * @targets desktop and laptop
+ */
+@custom-variant d-d (@media (min-width: 1025px) and (hover: hover));
+
+/**
+ * @targets large tablets (in landscape)
+ */
+@custom-variant e (@media (min-width: 1281px));
+
+/**
+ * @targets large tablets (in landscape)
+ */
+@custom-variant e-t (@media (min-width: 1281px) and (hover: none));
+
+/**
+ * @targets desktop and laptop
+ */
+@custom-variant e-d (@media (min-width: 1281px) and (hover: hover));
+
+/**
+ * @targets full-size windows
+ */
+@custom-variant f (@media (min-width: 1920px));
+
+/**
+ * @targets desktop and laptop
+ */
+@custom-variant f-d (@media (min-width: 1920px) and (hover: hover));

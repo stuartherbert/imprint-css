@@ -1,7 +1,35 @@
 {
     "name": "--imprint-color",
-    "value": "#222",
-    "type": "color",
     "description": "default color for text",
-    "valueDescription": "imprint-nero"
+    "type": "color",
+    "value": "var(--color-imprint-blackgold)",
+    "resolvedValue": "#222",
+    "color": "imprint-blackgold",
+    "order": 1,
+    "docsPage": "styling-the-page/default-page-colors",
+    "usedOnPages": [
+        "style-mods/context-styling",
+        "styling-the-page/default-page-colors"
+    ],
+    "usesVars": [],
+    "usedByVars": [
+        "imprint-semantic-content-color",
+        "imprint-semantic-heading-background-color",
+        "imprint-semantic-shaded-color"
+    ],
+    "usedByClasses": [
+        "--imprint-danger",
+        "--imprint-default",
+        "--imprint-info",
+        "--imprint-primary",
+        "--imprint-secondary",
+        "--imprint-success",
+        "--imprint-warning",
+        "imprint"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
 }

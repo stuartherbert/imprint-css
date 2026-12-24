@@ -1,0 +1,37 @@
+{
+    "name": "imprint-block",
+    "kind": "component",
+    "description": "Adds a border all the way around your `div`.",
+    "order": 4,
+    "docsPage": "style-mods/block-styling",
+    "examples": [
+        "<div class=\"imprint-block\">\n    <div class=\"imprint-inner\">\n        <p>This is the first line of content.</p>\n    </div>\n</div>"
+    ],
+    "modifiers": [
+        {
+            "name": "--subtle",
+            "description": "Uses a thinner border."
+        }
+    ],
+    "rules": [
+        {
+            "css": ".imprint-block {\n    border-width: var(--imprint-block-border-width);\n    border-style: solid;\n    border-color: var(--imprint-semantic-border-outer-color);\n}"
+        },
+        {
+            "css": ".imprint-block.--subtle {\n    --imprint-block-border-width: var(--imprint-border-inner-width);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-block-border-width",
+        "imprint-border-inner-width",
+        "imprint-semantic-border-outer-color"
+    ],
+    "setsVars": [
+        "imprint-block-border-width"
+    ],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

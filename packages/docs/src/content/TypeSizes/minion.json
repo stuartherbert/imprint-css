@@ -1,0 +1,35 @@
+{
+    "name": "minion",
+    "purpose": "Small header capitals",
+    "order": 10,
+    "docsPage": "sizing/type-sizes",
+    "fontSize": "0.75rem",
+    "lineHeight": "1rem",
+    "fontWeight": "400",
+    "marginBottom": "1rem",
+    "nestedMarginTop": "2.5rem",
+    "themeVars": [
+        {
+            "name": "--text-minion",
+            "value": "var(--spacing-12rpx)"
+        },
+        {
+            "name": "--text-minion--line-height",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--font-weight-minion",
+            "value": "400"
+        },
+        {
+            "name": "--imprint-margin-bottom-minion",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--imprint-nested-margin-top-minion",
+            "value": "var(--spacing-40rpx)"
+        }
+    ],
+    "usedByClasses": [],
+    "usedByElements": []
+}

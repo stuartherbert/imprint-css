@@ -1,0 +1,44 @@
+{
+    "name": "imprint-link",
+    "kind": "component",
+    "description": "Styles any element as a link.",
+    "order": 1,
+    "docsPage": "modern-typography/links",
+    "examples": [
+        "<a class=\"imprint-link\" href=\"#\">This is a link</a>"
+    ],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-link {\n    color: var(--imprint-semantic-link-color);\n    background-color: var(--imprint-semantic-link-background-color);\n    text-decoration: none;\n    font-weight: 500;\n    border-bottom: 1px solid var(--imprint-semantic-link-border-color);\n}"
+        },
+        {
+            "css": ".imprint-link:visited,\n.imprint-link-visited {\n    color: var(--imprint-semantic-link-visited-color);\n    background-color: var(--imprint-semantic-link-visited-background-color);\n    text-decoration: none;\n    border-bottom: 1px solid var(--imprint-semantic-link-border-color);\n}"
+        },
+        {
+            "css": ".imprint-link:hover,\n.imprint-link-hover {\n    color: var(--imprint-semantic-link-hover-color);\n    background-color: var(--imprint-semantic-link-hover-background-color);\n    border-bottom: 2px solid var(--imprint-semantic-link-hover-border-color);\n}"
+        },
+        {
+            "css": ".imprint-link:active,\n.imprint-link:focus,\n.imprint-link-active {\n    color: var(--imprint-semantic-link-active-color);\n    background-color: var(--imprint-semantic-link-active-background-color);\n    border-bottom: 2px solid var(--imprint-semantic-link-active-border-color);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-semantic-link-active-background-color",
+        "imprint-semantic-link-active-border-color",
+        "imprint-semantic-link-active-color",
+        "imprint-semantic-link-background-color",
+        "imprint-semantic-link-border-color",
+        "imprint-semantic-link-color",
+        "imprint-semantic-link-hover-background-color",
+        "imprint-semantic-link-hover-border-color",
+        "imprint-semantic-link-hover-color",
+        "imprint-semantic-link-visited-background-color",
+        "imprint-semantic-link-visited-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

@@ -1,0 +1,15 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+/* There are no rules here: `table-unstyled` works by stopping the other table styles from applying. Their selectors, in
+   modern-table.css and grid-table.css, skip:
+
+   - the default styling, on any table with a class, or inside a `table-unstyled` parent
+   - `table-modern` or `table-grid` on a parent, such as `body`, for a `table-unstyled` table, or one in a `table-unstyled`
+     section, inside that parent
+
+   They use :where(), so that skipping tables doesn't make the selectors more specific. */
+
+/**
+ * @class table-unstyled Turns off Imprint CSS's table styles, for a table or
+ * for every table inside an element.
+ */

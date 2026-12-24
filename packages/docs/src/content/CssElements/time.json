@@ -1,0 +1,17 @@
+{
+    "name": "time",
+    "description": "Makes the text semi-bold.",
+    "order": 4,
+    "docsPage": "modern-typography/inline-styles",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) time {\n    @apply font-semibold;\n}",
+            "expandedCss": ":where(.imprint-modern) time {\n    font-weight: 600;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "usesTypeSizes": []
+}

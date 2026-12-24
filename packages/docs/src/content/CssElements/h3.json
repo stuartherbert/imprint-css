@@ -1,0 +1,22 @@
+{
+    "name": "h3",
+    "description": "Uses the `doublepica` type size.",
+    "order": 3,
+    "docsPage": "modern-typography/headings",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) h3 {\n    @apply imprint-block-doublepica imprint-fontweight-doublepica;\n}",
+            "expandedCss": ":where(.imprint-modern) h3 {\n    font-size: 1.375rem;\n    line-height: 1.625rem;\n    font-weight: 500;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [
+        "imprint-block-family",
+        "imprint-fontweight-family"
+    ],
+    "usesTypeSizes": [
+        "doublepica"
+    ]
+}

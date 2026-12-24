@@ -1,0 +1,26 @@
+{
+    "name": "samp",
+    "description": "Styles output from a program with a monospaced font and a border.",
+    "order": 4,
+    "docsPage": "modern-typography/preformatted-styles",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) code,\n:where(.imprint-modern) pre,\n:where(.imprint-modern) samp,\n:where(.imprint-modern) tt {\n    font-family: var(--imprint-font-monospace);\n}"
+        },
+        {
+            "css": ":where(.imprint-modern) samp {\n    font-size: var(--imprint-inline-mono-size);\n    padding: var(--imprint-samp-padding);\n    color: var(--imprint-semantic-samp-color);\n    border: var(--imprint-code-border);\n    border-radius: var(--imprint-samp-border-radius);\n    overflow-wrap: break-word;\n    hyphens: none;\n}"
+        }
+    ],
+    "usesVars": [
+        "imprint-code-border",
+        "imprint-font-monospace",
+        "imprint-inline-mono-size",
+        "imprint-samp-border-radius",
+        "imprint-samp-padding",
+        "imprint-semantic-samp-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "usesTypeSizes": []
+}

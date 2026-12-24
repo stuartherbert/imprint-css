@@ -1,0 +1,25 @@
+{
+    "name": "imprint-link-visited",
+    "kind": "style",
+    "description": "Always shows a link as if it has been visited.",
+    "order": 2,
+    "docsPage": "modern-typography/links",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-link:visited,\n.imprint-link-visited {\n    color: var(--imprint-semantic-link-visited-color);\n    background-color: var(--imprint-semantic-link-visited-background-color);\n    text-decoration: none;\n    border-bottom: 1px solid var(--imprint-semantic-link-border-color);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-semantic-link-border-color",
+        "imprint-semantic-link-visited-background-color",
+        "imprint-semantic-link-visited-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

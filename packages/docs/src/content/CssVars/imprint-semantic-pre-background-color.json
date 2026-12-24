@@ -1,0 +1,27 @@
+{
+    "name": "--imprint-semantic-pre-background-color",
+    "description": "background color for pre elements",
+    "type": "color",
+    "value": "var(--color-imprint-shadedgray)",
+    "resolvedValue": "#ededed",
+    "color": "imprint-shadedgray",
+    "order": 25,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-pre"
+    ],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [
+        "pre"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

@@ -1,0 +1,24 @@
+{
+    "name": "imprint",
+    "kind": "utility",
+    "description": "Sets the default text and background colors for the page.",
+    "order": 1,
+    "docsPage": "styling-the-page/default-page-colors",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint {\n    color: var(--imprint-color);\n    background-color: var(--imprint-background-color);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-background-color",
+        "imprint-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

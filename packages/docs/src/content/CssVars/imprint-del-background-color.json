@@ -1,0 +1,19 @@
+{
+    "name": "--imprint-del-background-color",
+    "description": "background color for DEL elements",
+    "type": "color",
+    "value": "var(--color-imprint-shadedred)",
+    "resolvedValue": "#f9f2f4",
+    "color": "imprint-shadedred",
+    "order": 1,
+    "docsPage": "modern-typography/inline-styles",
+    "usedOnPages": [],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

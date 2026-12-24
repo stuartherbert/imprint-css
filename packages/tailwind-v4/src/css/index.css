@@ -1,0 +1,47 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+/* Matches `@import "tailwindcss"`; the first declaration of the layer order wins. */
+@layer theme, base, components, utilities;
+
+/* One file for each page of the docs, with the same folder and name. */
+
+/* Order matters: where two rules in a layer are equally specific, the later one wins. For example, text-flow must come
+   before the tables, so that a table's own margins win. */
+
+/* Styling The Page */
+@import "./styling-the-page/default-font-size.css";
+@import "./styling-the-page/default-page-colors.css";
+@import "./styling-the-page/font-faces.css";
+@import "./styling-the-page/article.css";
+
+/* Sizing */
+@import "./sizing/root-pixels.css";
+@import "./sizing/screens.css";
+@import "./sizing/type-sizes.css";
+
+/* Modern Typography */
+@import "./modern-typography/index.css";
+@import "./modern-typography/text-flow.css";
+@import "./modern-typography/paragraph-styles.css";
+@import "./modern-typography/headings.css";
+@import "./modern-typography/inline-styles.css";
+@import "./modern-typography/blockquotes.css";
+@import "./modern-typography/links.css";
+@import "./modern-typography/lists.css";
+@import "./modern-typography/preformatted-styles.css";
+@import "./modern-typography/syntax-highlighting.css";
+
+/* Tables */
+@import "./tables/index.css";
+@import "./tables/default-table.css";
+@import "./tables/grid-table.css";
+@import "./tables/modern-table.css";
+@import "./tables/unstyled-table.css";
+
+/* Style Mods */
+@import "./style-mods/context-styling.css";
+@import "./style-mods/data-styling.css";
+@import "./style-mods/block-styling.css";
+
+/* Colors */
+@import "./colors/index.css";

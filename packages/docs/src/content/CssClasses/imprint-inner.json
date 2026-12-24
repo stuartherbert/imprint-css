@@ -1,0 +1,29 @@
+{
+    "name": "imprint-inner",
+    "kind": "component",
+    "description": "Adds padding inside a block, such as a panel or callout.",
+    "order": 5,
+    "docsPage": "style-mods/block-styling",
+    "examples": [
+        "<div class=\"imprint-panel\">\n    <div class=\"imprint-inner\">\n        <p>This is the first line of content.</p>\n    </div>\n</div>"
+    ],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-inner {\n    @apply p-4;\n}",
+            "expandedCss": ".imprint-inner {\n    padding: 1rem;\n}"
+        },
+        {
+            "css": ".imprint-inner > * + * {\n    margin-top: var(--imprint-prose-spacing);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-prose-spacing"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

@@ -1,0 +1,47 @@
+{
+    "name": "--imprint-semantic-border-outer-color",
+    "description": "outer border color for tables and featured blocks",
+    "type": "color",
+    "value": "var(--color-imprint-blackgold)",
+    "resolvedValue": "#222",
+    "color": "imprint-blackgold",
+    "order": 31,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/blockquotes",
+        "modern-typography/headings",
+        "style-mods/block-styling",
+        "tables/grid-table",
+        "tables/modern-table"
+    ],
+    "usesVars": [],
+    "usedByVars": [
+        "imprint-h1-underline-color"
+    ],
+    "usedByClasses": [
+        "imprint-block",
+        "imprint-callout",
+        "imprint-panel",
+        "last-row",
+        "table-grid",
+        "table-modern"
+    ],
+    "setByClasses": [
+        "--imprint-danger",
+        "--imprint-default",
+        "--imprint-disabled",
+        "--imprint-faded",
+        "--imprint-info",
+        "--imprint-primary",
+        "--imprint-secondary",
+        "--imprint-success",
+        "--imprint-warning"
+    ],
+    "usedByElements": [
+        "blockquote",
+        "table"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

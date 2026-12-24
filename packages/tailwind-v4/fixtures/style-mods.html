@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en" class="imprint-fontsize-root">
+<head>
+    <meta charset="utf-8">
+    <title>Style modifiers</title>
+    <link rel="stylesheet" href="../dist/fixtures.css">
+</head>
+
+<body class="imprint imprint-modern imprint-font-sans-serif imprint-prose p-4">
+    <section>
+        <h2>Callouts</h2>
+        <div class="imprint-callout">
+            <div class="imprint-inner"><p><code>imprint-callout</code></p></div>
+        </div>
+        <div class="imprint-callout --subtle">
+            <div class="imprint-inner"><p><code>imprint-callout --subtle</code></p></div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Panels and semantic classes</h2>
+        <div class="imprint-panel imprint-alert --imprint-default">
+            <h4>A default alert panel</h4>
+            <div class="imprint-inner"><p>Panel content.</p></div>
+        </div>
+        <div class="imprint-panel imprint-alert --imprint-primary">
+            <h4>A primary alert panel</h4>
+            <div class="imprint-inner"><p>Panel content.</p></div>
+        </div>
+        <div class="imprint-panel imprint-alert --imprint-secondary">
+            <h4>A secondary alert panel</h4>
+            <div class="imprint-inner"><p>Panel content.</p></div>
+        </div>
+        <div class="imprint-panel imprint-alert --imprint-info">
+            <h4>An info alert panel</h4>
+            <div class="imprint-inner"><p>Panel content.</p></div>
+        </div>
+        <div class="imprint-panel imprint-alert --imprint-success">
+            <h4>A success alert panel</h4>
+            <div class="imprint-inner"><p>Panel content.</p></div>
+        </div>
+        <div class="imprint-panel imprint-alert --imprint-warning">
+            <h4>A warning alert panel</h4>
+            <div class="imprint-inner"><p>Panel content.</p></div>
+        </div>
+        <div class="imprint-panel imprint-alert --imprint-danger">
+            <h4>A danger alert panel</h4>
+            <div class="imprint-inner"><p>Panel content.</p></div>
+        </div>
+        <div class="imprint-panel imprint-alert --imprint-faded">
+            <h4>A faded alert panel</h4>
+            <div class="imprint-inner"><p>Panel content.</p></div>
+        </div>
+        <div class="imprint-panel imprint-alert --imprint-disabled">
+            <h4>A disabled alert panel</h4>
+            <div class="imprint-inner"><p>Panel content.</p></div>
+        </div>
+        <div class="imprint-panel --subtle --imprint-info">
+            <div class="imprint-inner"><p>A subtle info panel, without an alert heading.</p></div>
+        </div>
+        <div class="imprint-inner --imprint-faded" style="background: var(--imprint-semantic-shaded-background-color)">
+            <p>Text on the faded semantic class's shaded background.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Context classes on other components</h2>
+        <h3>With --imprint-default</h3>
+        <div class="imprint-callout --imprint-default"><div class="imprint-inner"><p>imprint-callout</p></div></div>
+        <div class="imprint-callout imprint-alert --imprint-default --shaded"><h4>imprint-callout imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-default --shaded"><h4>imprint-panel imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-block imprint-alert --imprint-default --standout"><h4>imprint-block imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-default --standout"><h4>imprint-panel imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <h3>With --imprint-primary</h3>
+        <div class="imprint-callout --imprint-primary"><div class="imprint-inner"><p>imprint-callout</p></div></div>
+        <div class="imprint-callout imprint-alert --imprint-primary --shaded"><h4>imprint-callout imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-primary --shaded"><h4>imprint-panel imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-block imprint-alert --imprint-primary --standout"><h4>imprint-block imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-primary --standout"><h4>imprint-panel imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <h3>With --imprint-secondary</h3>
+        <div class="imprint-callout --imprint-secondary"><div class="imprint-inner"><p>imprint-callout</p></div></div>
+        <div class="imprint-callout imprint-alert --imprint-secondary --shaded"><h4>imprint-callout imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-secondary --shaded"><h4>imprint-panel imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-block imprint-alert --imprint-secondary --standout"><h4>imprint-block imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-secondary --standout"><h4>imprint-panel imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <h3>With --imprint-info</h3>
+        <div class="imprint-callout --imprint-info"><div class="imprint-inner"><p>imprint-callout</p></div></div>
+        <div class="imprint-callout imprint-alert --imprint-info --shaded"><h4>imprint-callout imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-info --shaded"><h4>imprint-panel imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-block imprint-alert --imprint-info --standout"><h4>imprint-block imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-info --standout"><h4>imprint-panel imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <h3>With --imprint-success</h3>
+        <div class="imprint-callout --imprint-success"><div class="imprint-inner"><p>imprint-callout</p></div></div>
+        <div class="imprint-callout imprint-alert --imprint-success --shaded"><h4>imprint-callout imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-success --shaded"><h4>imprint-panel imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-block imprint-alert --imprint-success --standout"><h4>imprint-block imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-success --standout"><h4>imprint-panel imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <h3>With --imprint-warning</h3>
+        <div class="imprint-callout --imprint-warning"><div class="imprint-inner"><p>imprint-callout</p></div></div>
+        <div class="imprint-callout imprint-alert --imprint-warning --shaded"><h4>imprint-callout imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-warning --shaded"><h4>imprint-panel imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-block imprint-alert --imprint-warning --standout"><h4>imprint-block imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-warning --standout"><h4>imprint-panel imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <h3>With --imprint-danger</h3>
+        <div class="imprint-callout --imprint-danger"><div class="imprint-inner"><p>imprint-callout</p></div></div>
+        <div class="imprint-callout imprint-alert --imprint-danger --shaded"><h4>imprint-callout imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-danger --shaded"><h4>imprint-panel imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-block imprint-alert --imprint-danger --standout"><h4>imprint-block imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-danger --standout"><h4>imprint-panel imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <h3>With --imprint-faded</h3>
+        <div class="imprint-callout --imprint-faded"><div class="imprint-inner"><p>imprint-callout</p></div></div>
+        <div class="imprint-callout imprint-alert --imprint-faded --shaded"><h4>imprint-callout imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-faded --shaded"><h4>imprint-panel imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-block imprint-alert --imprint-faded --standout"><h4>imprint-block imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-faded --standout"><h4>imprint-panel imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <h3>With --imprint-disabled</h3>
+        <div class="imprint-callout --imprint-disabled"><div class="imprint-inner"><p>imprint-callout</p></div></div>
+        <div class="imprint-callout imprint-alert --imprint-disabled --shaded"><h4>imprint-callout imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-disabled --shaded"><h4>imprint-panel imprint-alert --shaded</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-block imprint-alert --imprint-disabled --standout"><h4>imprint-block imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="imprint-panel imprint-alert --imprint-disabled --standout"><h4>imprint-panel imprint-alert --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+    </section>
+
+    <section>
+        <h2>Block styling</h2>
+        <div class="imprint-block"><div class="imprint-inner"><p>imprint-block, with no context class.</p><p>A second paragraph.</p></div></div>
+        <div class="imprint-block --shaded"><div class="imprint-inner"><p>imprint-block --shaded</p></div></div>
+        <div class="imprint-block --standout-sm"><div class="imprint-inner"><p>imprint-block --standout-sm</p></div></div>
+        <div class="imprint-block --standout-md"><div class="imprint-inner"><p>imprint-block --standout-md</p></div></div>
+        <div class="imprint-block --standout"><div class="imprint-inner"><p>imprint-block --standout</p></div></div>
+        <div class="imprint-block --standout-lg"><div class="imprint-inner"><p>imprint-block --standout-lg</p></div></div>
+        <div class="imprint-panel"><div class="imprint-inner"><p>imprint-panel, with no context class.</p><p>A second paragraph.</p></div></div>
+        <div class="imprint-panel --shaded"><div class="imprint-inner"><p>imprint-panel --shaded</p></div></div>
+        <div class="imprint-panel --standout-sm"><div class="imprint-inner"><p>imprint-panel --standout-sm</p></div></div>
+        <div class="imprint-panel --standout-md"><div class="imprint-inner"><p>imprint-panel --standout-md</p></div></div>
+        <div class="imprint-panel --standout"><div class="imprint-inner"><p>imprint-panel --standout</p></div></div>
+        <div class="imprint-panel --standout-lg"><div class="imprint-inner"><p>imprint-panel --standout-lg</p></div></div>
+        <div class="imprint-callout"><div class="imprint-inner"><p>imprint-callout, with no context class.</p><p>A second paragraph.</p></div></div>
+        <div class="imprint-callout --shaded"><div class="imprint-inner"><p>imprint-callout --shaded</p></div></div>
+        <div class="imprint-callout --standout-sm"><div class="imprint-inner"><p>imprint-callout --standout-sm</p></div></div>
+        <div class="imprint-callout --standout-md"><div class="imprint-inner"><p>imprint-callout --standout-md</p></div></div>
+        <div class="imprint-callout --standout --imprint-primary"><div class="imprint-inner"><p>imprint-callout --standout</p></div></div>
+        <div class="imprint-callout --standout-lg"><div class="imprint-inner"><p>imprint-callout --standout-lg</p></div></div>
+        <div class="imprint-panel imprint-alert"><h4 class="--standout">A heading with --standout</h4><div class="imprint-inner"><p>Content.</p></div></div>
+        <div class="--shaded">--shaded on its own</div>
+        <div class="--standout-md">--standout-md on its own</div>
+    </section>
+
+    <section>
+        <h2>Context classes in prose</h2>
+        <div class="imprint-prose">
+            <section>
+                <h2>A section in prose</h2>
+                <div class="imprint-panel"><div class="imprint-inner"><p>A panel in prose.</p><aside>An aside after it.</aside></div></div>
+                <div class="imprint-callout imprint-alert --imprint-default">imprint-callout</div>
+                <div class="imprint-callout imprint-alert --imprint-default --shaded">imprint-callout --shaded</div>
+                <div class="imprint-callout imprint-alert --imprint-default --standout">imprint-callout --standout</div>
+                <div class="imprint-panel imprint-alert --imprint-default">imprint-panel</div>
+                <div class="imprint-panel imprint-alert --imprint-default --shaded">imprint-panel --shaded</div>
+                <div class="imprint-panel imprint-alert --imprint-default --standout">imprint-panel --standout</div>
+                <div class="imprint-block imprint-alert --imprint-default">imprint-block</div>
+                <div class="imprint-block imprint-alert --imprint-default --shaded">imprint-block --shaded</div>
+                <div class="imprint-block imprint-alert --imprint-default --standout">imprint-block --standout</div>
+                <div class="imprint-callout imprint-alert --imprint-primary">imprint-callout</div>
+                <div class="imprint-callout imprint-alert --imprint-primary --shaded">imprint-callout --shaded</div>
+                <div class="imprint-callout imprint-alert --imprint-primary --standout">imprint-callout --standout</div>
+                <div class="imprint-panel imprint-alert --imprint-primary">imprint-panel</div>
+                <div class="imprint-panel imprint-alert --imprint-primary --shaded">imprint-panel --shaded</div>
+                <div class="imprint-panel imprint-alert --imprint-primary --standout">imprint-panel --standout</div>
+                <div class="imprint-block imprint-alert --imprint-primary">imprint-block</div>
+                <div class="imprint-block imprint-alert --imprint-primary --shaded">imprint-block --shaded</div>
+                <div class="imprint-block imprint-alert --imprint-primary --standout">imprint-block --standout</div>
+                <div class="imprint-callout imprint-alert --imprint-secondary">imprint-callout</div>
+                <div class="imprint-callout imprint-alert --imprint-secondary --shaded">imprint-callout --shaded</div>
+                <div class="imprint-callout imprint-alert --imprint-secondary --standout">imprint-callout --standout</div>
+                <div class="imprint-panel imprint-alert --imprint-secondary">imprint-panel</div>
+                <div class="imprint-panel imprint-alert --imprint-secondary --shaded">imprint-panel --shaded</div>
+                <div class="imprint-panel imprint-alert --imprint-secondary --standout">imprint-panel --standout</div>
+                <div class="imprint-block imprint-alert --imprint-secondary">imprint-block</div>
+                <div class="imprint-block imprint-alert --imprint-secondary --shaded">imprint-block --shaded</div>
+                <div class="imprint-block imprint-alert --imprint-secondary --standout">imprint-block --standout</div>
+                <div class="imprint-callout imprint-alert --imprint-info">imprint-callout</div>
+                <div class="imprint-callout imprint-alert --imprint-info --shaded">imprint-callout --shaded</div>
+                <div class="imprint-callout imprint-alert --imprint-info --standout">imprint-callout --standout</div>
+                <div class="imprint-panel imprint-alert --imprint-info">imprint-panel</div>
+                <div class="imprint-panel imprint-alert --imprint-info --shaded">imprint-panel --shaded</div>
+                <div class="imprint-panel imprint-alert --imprint-info --standout">imprint-panel --standout</div>
+                <div class="imprint-block imprint-alert --imprint-info">imprint-block</div>
+                <div class="imprint-block imprint-alert --imprint-info --shaded">imprint-block --shaded</div>
+                <div class="imprint-block imprint-alert --imprint-info --standout">imprint-block --standout</div>
+                <div class="imprint-callout imprint-alert --imprint-success">imprint-callout</div>
+                <div class="imprint-callout imprint-alert --imprint-success --shaded">imprint-callout --shaded</div>
+                <div class="imprint-callout imprint-alert --imprint-success --standout">imprint-callout --standout</div>
+                <div class="imprint-panel imprint-alert --imprint-success">imprint-panel</div>
+                <div class="imprint-panel imprint-alert --imprint-success --shaded">imprint-panel --shaded</div>
+                <div class="imprint-panel imprint-alert --imprint-success --standout">imprint-panel --standout</div>
+                <div class="imprint-block imprint-alert --imprint-success">imprint-block</div>
+                <div class="imprint-block imprint-alert --imprint-success --shaded">imprint-block --shaded</div>
+                <div class="imprint-block imprint-alert --imprint-success --standout">imprint-block --standout</div>
+                <div class="imprint-callout imprint-alert --imprint-warning">imprint-callout</div>
+                <div class="imprint-callout imprint-alert --imprint-warning --shaded">imprint-callout --shaded</div>
+                <div class="imprint-callout imprint-alert --imprint-warning --standout">imprint-callout --standout</div>
+                <div class="imprint-panel imprint-alert --imprint-warning">imprint-panel</div>
+                <div class="imprint-panel imprint-alert --imprint-warning --shaded">imprint-panel --shaded</div>
+                <div class="imprint-panel imprint-alert --imprint-warning --standout">imprint-panel --standout</div>
+                <div class="imprint-block imprint-alert --imprint-warning">imprint-block</div>
+                <div class="imprint-block imprint-alert --imprint-warning --shaded">imprint-block --shaded</div>
+                <div class="imprint-block imprint-alert --imprint-warning --standout">imprint-block --standout</div>
+                <div class="imprint-callout imprint-alert --imprint-danger">imprint-callout</div>
+                <div class="imprint-callout imprint-alert --imprint-danger --shaded">imprint-callout --shaded</div>
+                <div class="imprint-callout imprint-alert --imprint-danger --standout">imprint-callout --standout</div>
+                <div class="imprint-panel imprint-alert --imprint-danger">imprint-panel</div>
+                <div class="imprint-panel imprint-alert --imprint-danger --shaded">imprint-panel --shaded</div>
+                <div class="imprint-panel imprint-alert --imprint-danger --standout">imprint-panel --standout</div>
+                <div class="imprint-block imprint-alert --imprint-danger">imprint-block</div>
+                <div class="imprint-block imprint-alert --imprint-danger --shaded">imprint-block --shaded</div>
+                <div class="imprint-block imprint-alert --imprint-danger --standout">imprint-block --standout</div>
+                <div class="imprint-callout imprint-alert --imprint-faded">imprint-callout</div>
+                <div class="imprint-callout imprint-alert --imprint-faded --shaded">imprint-callout --shaded</div>
+                <div class="imprint-callout imprint-alert --imprint-faded --standout">imprint-callout --standout</div>
+                <div class="imprint-panel imprint-alert --imprint-faded">imprint-panel</div>
+                <div class="imprint-panel imprint-alert --imprint-faded --shaded">imprint-panel --shaded</div>
+                <div class="imprint-panel imprint-alert --imprint-faded --standout">imprint-panel --standout</div>
+                <div class="imprint-block imprint-alert --imprint-faded">imprint-block</div>
+                <div class="imprint-block imprint-alert --imprint-faded --shaded">imprint-block --shaded</div>
+                <div class="imprint-block imprint-alert --imprint-faded --standout">imprint-block --standout</div>
+                <div class="imprint-callout imprint-alert --imprint-disabled">imprint-callout</div>
+                <div class="imprint-callout imprint-alert --imprint-disabled --shaded">imprint-callout --shaded</div>
+                <div class="imprint-callout imprint-alert --imprint-disabled --standout">imprint-callout --standout</div>
+                <div class="imprint-panel imprint-alert --imprint-disabled">imprint-panel</div>
+                <div class="imprint-panel imprint-alert --imprint-disabled --shaded">imprint-panel --shaded</div>
+                <div class="imprint-panel imprint-alert --imprint-disabled --standout">imprint-panel --standout</div>
+                <div class="imprint-block imprint-alert --imprint-disabled">imprint-block</div>
+                <div class="imprint-block imprint-alert --imprint-disabled --shaded">imprint-block --shaded</div>
+                <div class="imprint-block imprint-alert --imprint-disabled --standout">imprint-block --standout</div>
+                <div class="p-2 --shaded">--shaded in prose</div>
+                <div class="imprint-block --standout">imprint-block --standout</div>
+                <div class="imprint-panel --standout">imprint-panel --standout</div>
+                <div class="imprint-callout --imprint-primary --standout">imprint-callout --standout</div>
+            </section>
+        </div>
+    </section>
+</body>
+</html>

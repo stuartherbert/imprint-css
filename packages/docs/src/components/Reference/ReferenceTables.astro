@@ -1,0 +1,32 @@
+---
+
+// shows a table for each group of references that isn't empty
+
+import { getEntries } from "astro:content";
+import ReferenceTable from "./ReferenceTable.astro";
+
+const { cssVars = [], cssClasses = [], cssElements = [], typeSizes = [] } = Astro.props;
+
+const typeSizeEntries = await getEntries(typeSizes);
+
+---
+
+{cssVars.length > 0 && <ReferenceTable heading="CSS Variable" references={cssVars}/>}
+{cssClasses.length > 0 && <ReferenceTable heading="CSS Class" references={cssClasses}/>}
+{cssElements.length > 0 && <ReferenceTable heading="HTML Element" references={cssElements}/>}
+{typeSizeEntries.length > 0 && <table class="table-modern">
+    <thead>
+        <tr>
+            <th>Type Size</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        {typeSizeEntries.map(({ data }) => (
+            <tr>
+                <td class="c:[&_code]:whitespace-nowrap"><a href="/sizing/type-sizes"><code>{data.name}</code></a></td>
+                <td>{data.purpose}</td>
+            </tr>
+        ))}
+    </tbody>
+</table>}

@@ -1,0 +1,28 @@
+{
+    "name": "--imprint-semantic-link-border-color",
+    "description": "border / underline color for HTML links",
+    "type": "color",
+    "value": "var(--color-imprint-pigiron)",
+    "resolvedValue": "#404040",
+    "color": "imprint-pigiron",
+    "order": 11,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/links"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-link",
+        "imprint-link-visited"
+    ],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [
+        "a"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

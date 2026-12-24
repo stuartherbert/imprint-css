@@ -1,0 +1,48 @@
+{
+    "name": "@imprintcss/dev-tools",
+    "version": "0.1.0",
+    "description": "Build-time tooling for Imprint CSS: doc linting, docs data, rpx generation",
+    "private": true,
+    "type": "module",
+    "bin": {
+        "imprintcss-dev-tools": "./src/bin/imprintcss-dev-tools.ts"
+    },
+    "exports": {
+        ".": "./src/index.ts"
+    },
+    "scripts": {
+        "lint": "eslint .",
+        "typecheck": "tsc --noEmit",
+        "test": "npm run typecheck && mocha"
+    },
+    "contributors": [
+        "Stuart Herbert <stuherbert@ganbarodigital.com> (https://ganbarodigital.com)"
+    ],
+    "author": "Stuart Herbert",
+    "license": "BSD-3-Clause",
+    "engines": {
+        "node": ">=26"
+    },
+    "dependencies": {
+        "@tailwindcss/node": "^4.3.3",
+        "comment-parser": "^1.4.1",
+        "css-tree": "^3.1.0",
+        "postcss": "^8.5.0"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0",
+        "@stylistic/eslint-plugin": "^6.1",
+        "@types/chai": "^5.2",
+        "@types/css-tree": "^3.2",
+        "@types/mocha": "^10.0",
+        "@types/node": "^26.0",
+        "@typescript-eslint/eslint-plugin": "^8.77",
+        "@typescript-eslint/parser": "^8.77",
+        "chai": "^6.3",
+        "eslint": "^10.17",
+        "globals": "^17.15",
+        "mocha": "^12.0",
+        "tailwindcss": "^4.3.3",
+        "typescript": "^6.0.3"
+    }
+}

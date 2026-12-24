@@ -1,0 +1,24 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer components {
+    /**
+     * a different background for every other table row
+     *
+     * @elements table-striping
+     * @class table--striped-even Gives every second table row a different
+     * background, starting with the second row.
+     * @class table--striped-odd Gives every second table row a different
+     * background, starting with the first row.
+     */
+    table.table--striped-even tbody tr:nth-child(even) td,
+    .table--striped-even table tbody tr:nth-child(even) td {
+        background-color: var(--imprint-semantic-stripe-background-color);
+        color: var(--imprint-semantic-stripe-color);
+    }
+
+    table.table--striped-odd tbody tr:nth-child(odd) td,
+    .table--striped-odd table tbody tr:nth-child(odd) td {
+        background-color: var(--imprint-semantic-stripe-background-color);
+        color: var(--imprint-semantic-stripe-color);
+    }
+}

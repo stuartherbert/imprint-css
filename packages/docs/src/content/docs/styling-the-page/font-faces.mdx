@@ -8,18 +8,20 @@ next: styling-the-page/default-font-size
 
 import BasicExample from "../../../components/CodeExamples/BasicExample.astro"
 import ExternalLink from "../../../components/ExternalLink.astro"
-import CssStylesTable from "../../../components/CssStylesTable.astro"
+import CssClassesSnippet from "../../../components/CssClassesSnippet.astro"
+import CssClassesTable from "../../../components/CssClassesTable.astro"
 import CssVarsTable from "../../../components/CssVarsTable.astro"
+import CssVarsSnippet from "../../../components/CssVarsSnippet.astro"
 
 ## Quick Reference
 
 ### CSS Classes
 
-<CssStylesTable styleName="font-families"/>
+<CssClassesTable/>
 
 ### CSS Variables
 
-<CssVarsTable styleName="font-families"/>
+<CssVarsTable/>
 
 ## Basic Usage
 
@@ -31,9 +33,8 @@ Add the following to your main CSS file:
 
 <BasicExample>
 ```css
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@import "@imprintcss/tailwind-v4";
 
 html {
     @apply imprint-font-sans-serif;
@@ -67,9 +68,8 @@ You can override the default values for the `imprint-font-*` CSS variables in yo
 
 <BasicExample>
 ```css
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@import "@imprintcss/tailwind-v4";
 
 :root {
     --imprint-font-sans-serif: Helvetica;
@@ -91,3 +91,13 @@ There's two main reasons why.
 2. Imprint CSS ships with an opinionated preference for which monospaced fonts look best for code examples.
 
 If you'd prefer to stick with <ExternalLink name="Tailwind CSS Font Family" text="Tailwind's font family utility classes"/>, they should work just fine too.
+
+## CSS Definitions
+
+### Classes
+
+<CssClassesSnippet/>
+
+### Variables
+
+<CssVarsSnippet/>

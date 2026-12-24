@@ -1,0 +1,27 @@
+---
+
+// shows the CSS of every HTML element whose style belongs to the page that this is used on, as a code snippet
+
+import { Code } from "astro:components";
+import { getCssElementsForPage } from "../helpers/getCssElementsForPage";
+import BasicExample from "./CodeExamples/BasicExample.astro";
+import PhixLight from "../../phix-light.json";
+
+const elements = await getCssElementsForPage(Astro.url);
+
+// some elements share a rule, so only show it for the first of them
+const shownRules = new Set<string>();
+
+const css = elements.map(({ data }) => {
+    const comment = "/* " + data.name + ": " + data.description + " */";
+    const rules = data.rules.map((rule) => rule.expandedCss ?? rule.css).filter((rule) => !shownRules.has(rule));
+    rules.forEach((rule) => shownRules.add(rule));
+
+    return [ comment, rules.join("\n\n") ].filter((part) => part.length > 0).join("\n");
+}).join("\n\n");
+
+---
+
+<BasicExample>
+    <Code code={css} lang="css" theme={PhixLight} wrap={true}/>
+</BasicExample>

@@ -1,0 +1,59 @@
+@theme {
+    /**
+     * @typography canon
+     * @purpose titles
+     */
+    --text-canon: 2.5rem;
+}
+
+/**
+ * sets the font size
+ */
+@utility imprint-block-* {
+    font-size: --value(--text-*);
+}
+
+:root {
+    /**
+     * width of a line
+     *
+     * @type size
+     */
+    --imprint-line: 1px;
+}
+
+/**
+ * @class imprint-modern Turns on the typography.
+ */
+
+@layer base {
+    /**
+     * elements
+     *
+     * @elements test
+     * @element h1 Styles titles.
+     * @element code Styles code.
+     * @element table Styles tables.
+     * @class p--leader Makes text larger.
+     */
+    :where(.imprint-modern) h1 {
+        @apply imprint-block-canon;
+    }
+
+    :where(.imprint-modern) h1:nth-of-type(1) {
+        border-bottom: var(--imprint-line) solid;
+    }
+
+    :not(pre) > code:where(.imprint-modern *),
+    :where(.imprint-modern) a code {
+        color: red;
+    }
+
+    table:not([class]) {
+        --imprint-line: 2px;
+    }
+
+    :where(.imprint-modern) p.p--leader {
+        @apply imprint-block-canon;
+    }
+}

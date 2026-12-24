@@ -1,0 +1,29 @@
+{
+    "name": "code",
+    "description": "Styles inline code with a monospaced font and a shaded background.",
+    "order": 2,
+    "docsPage": "modern-typography/preformatted-styles",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) code,\n:where(.imprint-modern) pre,\n:where(.imprint-modern) samp,\n:where(.imprint-modern) tt {\n    font-family: var(--imprint-font-monospace);\n}"
+        },
+        {
+            "css": ":not(pre) > code:where(.imprint-modern *),\n:where(.imprint-modern) tt {\n    font-size: var(--imprint-inline-mono-size);\n    padding: var(--imprint-code-padding);\n    background-color: var(--imprint-semantic-code-background-color);\n    color: var(--imprint-semantic-code-color);\n    border-radius: var(--imprint-code-border-radius);\n    overflow-wrap: break-word;\n    white-space: pre-wrap;\n    hyphens: none;\n}"
+        },
+        {
+            "css": ":where(.imprint-modern) a code {\n    color: inherit;\n    border-bottom: inherit;\n    padding-bottom: 0;\n    border-radius: 0;\n}"
+        }
+    ],
+    "usesVars": [
+        "imprint-code-border-radius",
+        "imprint-code-padding",
+        "imprint-font-monospace",
+        "imprint-inline-mono-size",
+        "imprint-semantic-code-background-color",
+        "imprint-semantic-code-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "usesTypeSizes": []
+}

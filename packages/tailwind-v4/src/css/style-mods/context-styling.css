@@ -1,0 +1,377 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    /**
+     * the original colours; use it to undo a semantic class applied to a
+     * parent element
+     *
+     * @semantic default
+     */
+    :root, .--imprint-default {
+        /**
+         * background color for content blocks
+         *
+         * @type color
+         */
+        --imprint-semantic-content-background-color: var(--imprint-background-color);
+
+        /**
+         * text color for content
+         *
+         * @type color
+         */
+        --imprint-semantic-content-color: var(--imprint-color);
+
+        /**
+         * background color for content blocks when --shaded applied
+         *
+         * @type color
+         */
+        --imprint-semantic-shaded-background-color: var(--color-imprint-shadedgray);
+
+        /**
+         * mid-gradient (35%) background color for content blocks when --shaded applied
+         *
+         * @type color
+         */
+        --imprint-semantic-shaded-background-midcolor: var(--color-imprint-lightshadedgray);
+
+        /**
+         * first-gradient (0%) background color for content blocks when --shaded applied
+         *
+         * @type color
+         */
+        --imprint-semantic-shaded-background-lightcolor: var(--color-imprint-paleshadedgray);
+
+        /**
+         * text color for content blocks when --shaded applied
+         *
+         * @type color
+         */
+        --imprint-semantic-shaded-color: var(--imprint-color);
+
+        /**
+         * background color for headings
+         *
+         * @type color
+         */
+        --imprint-semantic-heading-background-color: var(--imprint-color);
+
+        /**
+         * text color for headings
+         *
+         * @type color
+         */
+        --imprint-semantic-heading-color: var(--imprint-background-color);
+
+        /**
+         * text color for HTML links
+         *
+         * @type color
+         */
+        --imprint-semantic-link-color: var(--color-imprint-blue);
+
+        /**
+         * background color for HTML links
+         *
+         * @type color
+         */
+        --imprint-semantic-link-background-color: inherit;
+
+        /**
+         * border / underline color for HTML links
+         *
+         * @type color
+         */
+        --imprint-semantic-link-border-color: var(--color-imprint-pigiron);
+
+        /**
+         * text color for visited HTML links
+         *
+         * @type color
+         */
+        --imprint-semantic-link-visited-color: var(--color-imprint-activeblue);
+
+        /**
+         * background color for visited HTML links
+         *
+         * @type color
+         */
+        --imprint-semantic-link-visited-background-color: inherit;
+
+        /**
+         * border / underline color for visited HTML links
+         *
+         * @type color
+         */
+        --imprint-semantic-link-visited-border-color: var(--imprint-semantic-link-visited-color);
+
+        /**
+         * text color for HTML links when hovering over them
+         *
+         * @type color
+         */
+        --imprint-semantic-link-hover-color: var(--color-imprint-activered);
+
+        /**
+         * background color for HTML links when hovering over them
+         *
+         * @type color
+         */
+        --imprint-semantic-link-hover-background-color: inherit;
+
+        /**
+         * border / underline color for HTML links when hovering over them
+         *
+         * @type color
+         */
+        --imprint-semantic-link-hover-border-color: var(--color-imprint-activered);
+
+        /**
+         * text color for HTML links when clicking on them
+         *
+         * @type color
+         */
+        --imprint-semantic-link-active-color: var(--color-imprint-accentred);
+
+        /**
+         * background color for HTML links when clicking on them
+         *
+         * @type color
+         */
+        --imprint-semantic-link-active-background-color: inherit;
+
+        /**
+         * border / underline color for HTML links when clicking on them
+         *
+         * @type color
+         */
+        --imprint-semantic-link-active-border-color: var(--color-imprint-accentred);
+
+        /**
+         * background color for code elements
+         *
+         * @type color
+         */
+        --imprint-semantic-code-background-color: var(--color-imprint-shadedred);
+
+        /**
+         * text color for code elements
+         *
+         * @type color
+         */
+        --imprint-semantic-code-color: var(--color-imprint-red);
+
+        /**
+         * border / outline color for code elements
+         *
+         * @type color
+         */
+        --imprint-semantic-code-border-color: var(--color-imprint-valleyssun);
+
+        /**
+         * text color for pre elements
+         *
+         * @type color
+         */
+        --imprint-semantic-pre-color: var(--color-imprint-blackgold);
+
+        /**
+         * background color for pre elements
+         *
+         * @type color
+         */
+        --imprint-semantic-pre-background-color: var(--color-imprint-shadedgray);
+
+        /**
+         * border / outline color for pre elements
+         *
+         * @type color
+         */
+        --imprint-semantic-pre-border-color: var(--color-imprint-valleyssun);
+
+        /**
+         * text color for samp elements
+         *
+         * @type color
+         */
+        --imprint-semantic-samp-color: inherit;
+
+        /**
+         * background color for samp elements
+         *
+         * @type color
+         */
+        --imprint-semantic-samp-background-color: var(--color-imprint-shadedred);
+
+        /**
+         * text color for line numbers in code example blocks
+         *
+         * @type color
+         */
+        --imprint-semantic-code-example-line-no-color: var(--color-imprint-pigiron);
+
+        /**
+         * color for box shadow effects
+         *
+         * @type color
+         */
+        --imprint-semantic-box-shadow-color: var(--color-imprint-tin);
+
+        /**
+         * outer border color for tables and featured blocks
+         *
+         * @type color
+         */
+        --imprint-semantic-border-outer-color: var(--color-imprint-blackgold);
+
+        /**
+         * inner border color for tables and featured blocks
+         *
+         * @type color
+         */
+        --imprint-semantic-border-inner-color: var(--color-imprint-neutral);
+
+        /**
+         * background color for striped data blocks
+         *
+         * @type color
+         */
+        --imprint-semantic-stripe-background-color: var(--color-imprint-shadedgray);
+
+        /**
+         * text color for striped data blocks
+         *
+         * @type color
+         */
+        --imprint-semantic-stripe-color: var(--color-imprint-blackgold);
+    }
+}
+
+@layer utilities {
+    /**
+     * values for each semantic class that does not set them itself; :where()
+     * gives this rule no specificity, so the class's own values always win
+     *
+     * @semantic-fallbacks
+     */
+    :where(.--imprint-primary, .--imprint-secondary, .--imprint-info, .--imprint-success, .--imprint-warning, .--imprint-danger, .--imprint-faded, .--imprint-disabled) {
+        --imprint-semantic-content-background-color: var(--imprint-background-color);
+        --imprint-semantic-border-outer-color: var(--imprint-semantic-heading-background-color);
+        --imprint-semantic-shaded-color: var(--imprint-semantic-content-color);
+        --imprint-semantic-stripe-background-color: var(--imprint-semantic-shaded-background-color);
+        --imprint-semantic-stripe-color: var(--imprint-semantic-shaded-color);
+    }
+
+    /**
+     * Styles the block using your site's primary colors.
+     *
+     * @semantic primary
+     */
+    .--imprint-primary {
+        --imprint-semantic-content-color: var(--imprint-color);
+        --imprint-semantic-shaded-background-color: var(--color-imprint-shadedprimary);
+        --imprint-semantic-shaded-color: var(--imprint-color);
+        --imprint-semantic-heading-background-color: var(--color-imprint-primary);
+        --imprint-semantic-heading-color: white;
+        --imprint-semantic-border-inner-color: var(--color-imprint-accentprimary);
+    }
+
+    /**
+     * Styles the block using your site's secondary colors.
+     *
+     * @semantic secondary
+     */
+    .--imprint-secondary {
+        --imprint-semantic-content-color: var(--imprint-color);
+        --imprint-semantic-shaded-background-color: var(--color-imprint-shadedsecondary);
+        --imprint-semantic-shaded-color: var(--imprint-color);
+        --imprint-semantic-heading-background-color: var(--color-imprint-secondary);
+        --imprint-semantic-heading-color: var(--imprint-color);
+        --imprint-semantic-border-inner-color: var(--color-imprint-accentsecondary);
+    }
+
+    /**
+     * Adds blue colors to the block.
+     *
+     * @semantic info
+     */
+    .--imprint-info {
+        --imprint-semantic-content-color: var(--imprint-color);
+        --imprint-semantic-shaded-background-color: var(--color-imprint-shadedblue);
+        --imprint-semantic-shaded-color: var(--imprint-color);
+        --imprint-semantic-heading-background-color: var(--color-imprint-blue);
+        --imprint-semantic-heading-color: white;
+        --imprint-semantic-border-inner-color: var(--color-imprint-accentblue);
+    }
+
+    /**
+     * Adds green colors to the block.
+     *
+     * @semantic success
+     */
+    .--imprint-success {
+        --imprint-semantic-content-color: var(--imprint-color);
+        --imprint-semantic-shaded-background-color: var(--color-imprint-shadedgreen);
+        --imprint-semantic-shaded-color: var(--imprint-color);
+        --imprint-semantic-heading-background-color: var(--color-imprint-green);
+        --imprint-semantic-heading-color: white;
+        --imprint-semantic-border-inner-color: var(--color-imprint-accentgreen);
+    }
+
+    /**
+     * Adds yellow colors to the block.
+     *
+     * @semantic warning
+     */
+    .--imprint-warning {
+        --imprint-semantic-content-color: var(--imprint-color);
+        --imprint-semantic-shaded-background-color: var(--color-imprint-shadedyellow);
+        --imprint-semantic-shaded-color: var(--imprint-color);
+        --imprint-semantic-heading-background-color: var(--color-imprint-yellow);
+        --imprint-semantic-heading-color: var(--color-imprint-blackgold);
+        --imprint-semantic-border-inner-color: var(--color-imprint-accentyellow);
+    }
+
+    /**
+     * Adds red colors to the block.
+     *
+     * @semantic danger
+     */
+    .--imprint-danger {
+        --imprint-semantic-content-color: var(--imprint-color);
+        --imprint-semantic-shaded-background-color: var(--color-imprint-shadedred);
+        --imprint-semantic-shaded-color: var(--imprint-color);
+        --imprint-semantic-heading-background-color: var(--color-imprint-red);
+        --imprint-semantic-heading-color: white;
+        --imprint-semantic-border-inner-color: var(--color-imprint-accentred);
+    }
+
+    /**
+     * Styles the block so that it fades into the background.
+     *
+     * @semantic faded
+     */
+    .--imprint-faded {
+        --imprint-semantic-content-color: var(--color-imprint-neutral);
+        --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.20);
+        --imprint-semantic-shaded-color: var(--color-imprint-neutral);
+        --imprint-semantic-heading-background-color: var(--color-imprint-shadedgray);
+        --imprint-semantic-heading-color: var(--color-imprint-neutral);
+        --imprint-semantic-border-inner-color: var(--color-imprint-shadedgray);
+        --imprint-semantic-box-shadow-color: var(--color-imprint-tin);
+    }
+
+    /**
+     * Styles the block as-if no-one can interact with it.
+     *
+     * @semantic disabled
+     */
+    .--imprint-disabled {
+        --imprint-semantic-content-color: var(--color-imprint-neutral);
+        --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.40);
+        --imprint-semantic-shaded-color: var(--color-imprint-neutral);
+        --imprint-semantic-heading-background-color: var(--color-imprint-neutral);
+        --imprint-semantic-heading-color: var(--color-imprint-shadedgray);
+    }
+}

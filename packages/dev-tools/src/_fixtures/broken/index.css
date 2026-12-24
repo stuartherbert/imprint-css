@@ -1,0 +1,45 @@
+@layer base {
+    :root {
+        /**
+         * default background color for the page
+         *
+         * @type color
+         */
+        --imprint-background-color: imprint-inversion;
+
+        --imprint-undocumented-width: 4px;
+
+        /**
+         * width of the border
+         *
+         * @type length
+         */
+        --imprint-border-width: 1px;
+
+        /**
+         * background color for content blocks when --shaded applied
+         *
+         * @type color
+         */
+        --imprint-shaded-background-color: #ededed;
+
+        /**
+         * background color for content blocks when --shaded applied
+         *
+         * @type color
+         */
+        --imprint-shaded-background-color: #ededed;
+    }
+}
+
+@layer components {
+    /**
+     * Applies a border to just the left side of your `div`.
+     *
+     * @component callout
+     */
+    .imprint-callout {
+        background-color: var(--imprint-semantic-background-color);
+        border-left: var(--imprint-border-width) solid;
+    }
+}

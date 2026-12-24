@@ -1,0 +1,35 @@
+{
+    "name": "pre",
+    "description": "Styles a block of code or text with a monospaced font, a border and a shaded background.",
+    "order": 3,
+    "docsPage": "modern-typography/preformatted-styles",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) code,\n:where(.imprint-modern) pre,\n:where(.imprint-modern) samp,\n:where(.imprint-modern) tt {\n    font-family: var(--imprint-font-monospace);\n}"
+        },
+        {
+            "css": ":where(.imprint-modern) pre:not(:has(:not(code))) {\n    @apply imprint-block-bodycopy;\n    font-size: var(--imprint-inline-mono-size);\n    color: var(--imprint-semantic-pre-color);\n    background-color: var(--imprint-semantic-pre-background-color);\n    border: var(--imprint-code-border);\n    padding: var(--imprint-pre-padding);\n    border-radius: var(--imprint-pre-border-radius);\n    overflow-x: auto;\n    white-space: pre-wrap;\n    overflow-wrap: break-word;\n}",
+            "expandedCss": ":where(.imprint-modern) pre:not(:has(:not(code))) {\n    line-height: 1.375rem;\n    font-size: var(--imprint-inline-mono-size);\n    color: var(--imprint-semantic-pre-color);\n    background-color: var(--imprint-semantic-pre-background-color);\n    border: var(--imprint-code-border);\n    padding: var(--imprint-pre-padding);\n    border-radius: var(--imprint-pre-border-radius);\n    overflow-x: auto;\n    white-space: pre-wrap;\n    overflow-wrap: break-word;\n}"
+        },
+        {
+            "css": ":where(.imprint-modern) pre:has(code) {\n    font-size: var(--imprint-inline-mono-size);\n}"
+        }
+    ],
+    "usesVars": [
+        "imprint-code-border",
+        "imprint-font-monospace",
+        "imprint-inline-mono-size",
+        "imprint-pre-border-radius",
+        "imprint-pre-padding",
+        "imprint-semantic-pre-background-color",
+        "imprint-semantic-pre-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [
+        "imprint-block-family"
+    ],
+    "usesTypeSizes": [
+        "bodycopy"
+    ]
+}

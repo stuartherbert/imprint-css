@@ -1,0 +1,27 @@
+{
+    "name": "--imprint-semantic-link-color",
+    "description": "text color for HTML links",
+    "type": "color",
+    "value": "var(--color-imprint-blue)",
+    "resolvedValue": "#005387",
+    "color": "imprint-blue",
+    "order": 9,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/links"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-link"
+    ],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [
+        "a"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

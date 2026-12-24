@@ -1,0 +1,33 @@
+---
+
+// shows how each device group changes the CSS variables that this page covers, as a code snippet
+
+import { getCollection } from "astro:content";
+import { Code } from "astro:components";
+import { getCssVarsForPage } from "../helpers/getCssVarsForPage";
+import BasicExample from "./CodeExamples/BasicExample.astro";
+import PhixLight from "../../phix-light.json";
+
+const vars = await getCssVarsForPage(Astro.url);
+const varIds = new Set(vars.map((cssVar) => cssVar.id));
+
+const devices = await getCollection("Devices", ({ data }) => data.setsVars.some((setting) => varIds.has(setting.var.id)));
+if (devices.length === 0) {
+    throw new Error("no device group changes the CSS variables for the page '" + Astro.url.pathname + "'");
+}
+devices.sort((a, b) => a.data.order - b.data.order);
+
+const css = devices.map(({ data }) => {
+    const settings = data.setsVars
+        .filter((setting) => varIds.has(setting.var.id))
+        .map((setting) => "        --" + setting.var.id + ": " + setting.value + ";");
+
+    return "/* " + data.name + ": " + data.targetDevices + " */\n"
+        + data.mediaQuery + " {\n    :root {\n" + settings.join("\n") + "\n    }\n}";
+}).join("\n\n");
+
+---
+
+<BasicExample>
+    <Code code={css} lang="css" theme={PhixLight} wrap={true}/>
+</BasicExample>

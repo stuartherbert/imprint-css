@@ -1,7 +1,24 @@
 {
     "name": "--imprint-fontsize-root-zoom",
-    "value": "0px",
-    "type": "size",
     "description": "default font size increase/decrease",
-    "valueDescription": ""
+    "type": "size",
+    "value": "0px",
+    "resolvedValue": "0px",
+    "order": 2,
+    "docsPage": "styling-the-page/default-font-size",
+    "usedOnPages": [
+        "styling-the-page/default-font-size"
+    ],
+    "usesVars": [],
+    "usedByVars": [
+        "imprint-fontsize-root"
+    ],
+    "usedByClasses": [
+        "imprint-fontsize-root"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
 }

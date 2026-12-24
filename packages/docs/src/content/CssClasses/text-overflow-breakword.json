@@ -1,0 +1,21 @@
+{
+    "name": "text-overflow-breakword",
+    "kind": "utility",
+    "description": "Breaks long words anywhere, only if they would otherwise overflow.",
+    "order": 4,
+    "docsPage": "modern-typography/text-flow",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".text-overflow-breakword {\n    overflow-wrap: break-word;\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

@@ -1,0 +1,28 @@
+{
+    "name": "--imprint-semantic-link-hover-color",
+    "description": "text color for HTML links when hovering over them",
+    "type": "color",
+    "value": "var(--color-imprint-activered)",
+    "resolvedValue": "#810f13",
+    "color": "imprint-activered",
+    "order": 15,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/links"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-link",
+        "imprint-link-hover"
+    ],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [
+        "a"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

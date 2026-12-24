@@ -1,0 +1,25 @@
+{
+    "name": "--imprint-callout-background-color",
+    "description": "background color for the callout",
+    "type": "color",
+    "value": "inherit",
+    "resolvedValue": "inherit",
+    "order": 4,
+    "docsPage": "style-mods/block-styling",
+    "usedOnPages": [
+        "modern-typography/blockquotes",
+        "style-mods/block-styling"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-callout"
+    ],
+    "setByClasses": [],
+    "usedByElements": [
+        "blockquote"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

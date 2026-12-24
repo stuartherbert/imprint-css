@@ -1,0 +1,40 @@
+{
+    "name": "imprint-panel",
+    "kind": "component",
+    "description": "Applies a rounded border to your `div`.",
+    "order": 3,
+    "docsPage": "style-mods/block-styling",
+    "examples": [
+        "<div class=\"imprint-panel\">\n    <div class=\"imprint-inner\">\n        <p>This is the first line of content.</p>\n    </div>\n</div>"
+    ],
+    "modifiers": [
+        {
+            "name": "--subtle",
+            "description": "Uses a thinner border."
+        }
+    ],
+    "rules": [
+        {
+            "css": ".imprint-panel {\n    @apply rounded-lg overflow-hidden;\n    background-color: var(--imprint-semantic-content-background-color);\n    color: var(--imprint-semantic-content-color);\n    border-width: var(--imprint-panel-border-width);\n    border-style: solid;\n    border-color: var(--imprint-semantic-border-outer-color);\n}",
+            "expandedCss": ".imprint-panel {\n    overflow: hidden;\n    border-radius: 0.5rem;\n    background-color: var(--imprint-semantic-content-background-color);\n    color: var(--imprint-semantic-content-color);\n    border-width: var(--imprint-panel-border-width);\n    border-style: solid;\n    border-color: var(--imprint-semantic-border-outer-color);\n}"
+        },
+        {
+            "css": ".imprint-panel.--subtle {\n    --imprint-panel-border-width: var(--imprint-border-inner-width);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-border-inner-width",
+        "imprint-panel-border-width",
+        "imprint-semantic-border-outer-color",
+        "imprint-semantic-content-background-color",
+        "imprint-semantic-content-color"
+    ],
+    "setsVars": [
+        "imprint-panel-border-width"
+    ],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

@@ -1,0 +1,75 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    :root {
+        /**
+         * background color for DEL elements
+         *
+         * @type color
+         */
+        --imprint-del-background-color: var(--color-imprint-shadedred);
+
+        /**
+         * background color for INS elements
+         *
+         * @type color
+         */
+        --imprint-ins-background-color: var(--color-imprint-shadedgreen);
+
+        /**
+         * background color for MARK elements
+         *
+         * @type color
+         */
+        --imprint-mark-background-color: yellow;
+
+        /**
+         * text size for MARK elements
+         *
+         * @type size
+         */
+        --imprint-mark-size: 0.95em;
+
+        /**
+         * padding around inline elements that have a background
+         *
+         * @type group
+         */
+        --imprint-inline-text-padding: 0.1rem 0.2rem;
+    }
+
+    /**
+     * default styling for HTML inline text elements
+     *
+     * @elements inline-text
+     * @element del Adds a line through the text.
+     * @element mark Highlights the text with a colored background.
+     * @element abbr Adds a dashed line below the text.
+     * @element time Makes the text semi-bold.
+     * @element var Makes the text semi-bold and italic.
+     */
+    :where(.imprint-modern) del {
+        text-decoration: line-through;
+    }
+
+    :where(.imprint-modern) mark {
+        background-color: var(--imprint-mark-background-color);
+        font-size: var(--imprint-mark-size);
+        padding: var(--imprint-inline-text-padding);
+    }
+
+    :where(.imprint-modern) abbr,
+    :where(.imprint-modern) abbr[title] {
+        text-decoration: none;
+        border-bottom: 1px dashed currentColor;
+    }
+
+    :where(.imprint-modern) time {
+        @apply font-semibold;
+    }
+
+    :where(.imprint-modern) var {
+        @apply font-semibold;
+        font-style: italic;
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "name": "--imprint-table-border-inner-width",
+    "description": "width of inner borders on tables",
+    "type": "size",
+    "value": "var(--imprint-border-inner-width)",
+    "resolvedValue": "1px",
+    "order": 4,
+    "docsPage": "tables",
+    "usedOnPages": [
+        "tables/grid-table",
+        "tables/modern-table"
+    ],
+    "usesVars": [
+        "imprint-border-inner-width"
+    ],
+    "usedByVars": [],
+    "usedByClasses": [
+        "table-grid",
+        "table-modern"
+    ],
+    "setByClasses": [],
+    "usedByElements": [
+        "table"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

@@ -1,0 +1,29 @@
+{
+    "name": "--imprint-semantic-box-shadow-color",
+    "description": "color for box shadow effects",
+    "type": "color",
+    "value": "var(--color-imprint-tin)",
+    "resolvedValue": "#999",
+    "color": "imprint-tin",
+    "order": 30,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "style-mods/block-styling"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "--standout",
+        "--standout-lg",
+        "--standout-md",
+        "--standout-sm"
+    ],
+    "setByClasses": [
+        "--imprint-default",
+        "--imprint-faded"
+    ],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

@@ -1,0 +1,24 @@
+{
+    "name": "--imprint-block-border-width",
+    "description": "border width for the block",
+    "type": "size",
+    "value": "3px",
+    "resolvedValue": "3px",
+    "order": 7,
+    "docsPage": "style-mods/block-styling",
+    "usedOnPages": [
+        "style-mods/block-styling"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-block"
+    ],
+    "setByClasses": [
+        "imprint-block"
+    ],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

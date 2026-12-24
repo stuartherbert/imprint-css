@@ -1,0 +1,31 @@
+---
+
+// lists every type size, and what to use it for
+
+import { getCollection } from "astro:content";
+
+const typeSizes = await getCollection("TypeSizes");
+typeSizes.sort((a, b) => a.data.order - b.data.order);
+
+---
+
+<table class="table-modern a:[&_td]:px-1 a:[&_th]:px-1">
+    <thead>
+        <tr>
+            <th>Type Size</th>
+            <th>Font Size</th>
+            <th>Line Height</th>
+            <th>Weight</th>
+        </tr>
+    </thead>
+    <tbody>
+        {typeSizes.map(({ data }) => (
+            <tr>
+                <td><code>{data.name}</code><br/>{data.purpose}</td>
+                <td><code>{data.fontSize}</code></td>
+                <td><code>{data.lineHeight}</code></td>
+                <td><code>{data.fontWeight}</code></td>
+            </tr>
+        ))}
+    </tbody>
+</table>

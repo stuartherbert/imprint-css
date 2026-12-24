@@ -1,0 +1,25 @@
+{
+    "name": "imprint-link-active",
+    "kind": "style",
+    "description": "Always shows a link as if it is being clicked.",
+    "order": 4,
+    "docsPage": "modern-typography/links",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-link:active,\n.imprint-link:focus,\n.imprint-link-active {\n    color: var(--imprint-semantic-link-active-color);\n    background-color: var(--imprint-semantic-link-active-background-color);\n    border-bottom: 2px solid var(--imprint-semantic-link-active-border-color);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-semantic-link-active-background-color",
+        "imprint-semantic-link-active-border-color",
+        "imprint-semantic-link-active-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

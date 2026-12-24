@@ -1,0 +1,157 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import { Code } from "astro:components";
+import BasicExample from "../../../components/CodeExamples/BasicExample.astro";
+import InlineDescription from "../../../components/InlineDescription.astro";
+import ReferenceLink from "../../../components/Reference/ReferenceLink.astro";
+import ReferenceTables from "../../../components/Reference/ReferenceTables.astro";
+import { buildHeadings } from "../../../helpers/buildHeadings";
+import PageLayout from "../../../layouts/page.astro";
+import PhixLight from "../../../../phix-light.json";
+
+export async function getStaticPaths() {
+    const cssClasses = await getCollection("CssClasses");
+
+    return cssClasses.map((cssClass) => ({
+        params: { class: cssClass.id },
+        props: { cssClass },
+    }));
+}
+
+const { cssClass } = Astro.props;
+const { data } = cssClass;
+
+const KIND_NAMES = {
+    "component": "Component",
+    "family": "Utilities, one for each type size",
+    "semantic": "Context class",
+    "style": "Style",
+    "utility": "Utility",
+};
+
+const docsPage = data.docsPage && await getEntry(data.docsPage);
+const onlyInside = data.onlyInside && await getEntry(data.onlyInside);
+
+const rules = data.rules.map((rule) => rule.expandedCss ?? rule.css);
+const members = data.members.map((member) => member.css);
+const css = [ ...rules, ...members ].join("\n\n");
+
+// what only works inside this class
+const isScopedHere = (entry) => entry.data.onlyInside?.id === cssClass.id;
+const scopedClasses = await getCollection("CssClasses", isScopedHere);
+const scopedElements = await getCollection("CssElements", isScopedHere);
+const scopesOthers = scopedClasses.length > 0 || scopedElements.length > 0;
+
+const isBasedOnOthers = data.usesVars.length > 0 || data.appliesClasses.length > 0 || data.usesTypeSizes.length > 0;
+const isUsed = data.appliedByClasses.length > 0 || data.appliedByElements.length > 0;
+
+const headings = buildHeadings({
+    "Quick Reference": true,
+    "Modifiers": data.modifiers.length > 0,
+    "Example": data.examples.length > 0,
+    "Turns On": scopesOthers,
+    "CSS Definition": true,
+    "Based On": isBasedOnOthers,
+    "Changes": data.setsVars.length > 0,
+    "Used By": isUsed,
+});
+
+const frontmatter = {
+    title: data.name,
+    description: data.description.replaceAll("`", ""),
+    navSection: "Reference",
+    sectionTitle: "CSS Classes Reference",
+};
+const breadcrumbs = [
+    { slug: "reference", title: "Reference" },
+    { slug: "reference/css-classes", title: "CSS Classes" },
+];
+
+---
+
+<PageLayout frontmatter={frontmatter} origin={{ collection: "CssClasses", id: cssClass.id }} breadcrumbs={breadcrumbs} headings={headings}>
+    <section>
+        <h2 id="quick-reference">Quick Reference</h2>
+        <table class="table-modern">
+            <tbody>
+                <tr>
+                    <th>Type</th>
+                    <td>{KIND_NAMES[data.kind]}</td>
+                </tr>
+                {onlyInside && <tr>
+                    <th>Only Works Inside</th>
+                    <td><ReferenceLink entry={onlyInside}/></td>
+                </tr>}
+                {docsPage && <tr>
+                    <th>Learn More</th>
+                    <td><a href={"/" + docsPage.id}>{docsPage.data.title}</a></td>
+                </tr>}
+            </tbody>
+        </table>
+    </section>
+
+    {data.modifiers.length > 0 && <section>
+        <h2 id="modifiers">Modifiers</h2>
+        <p>Add these to the same element, to change how <code>{data.name}</code> looks:</p>
+        <table class="table-modern">
+            <thead>
+                <tr>
+                    <th>Modifier</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                {data.modifiers.map((modifier) => (
+                    <tr>
+                        <td class="c:[&_code]:whitespace-nowrap"><code>{modifier.name}</code></td>
+                        <td><InlineDescription text={modifier.description}/></td>
+                    </tr>
+                ))}
+            </tbody>
+        </table>
+    </section>}
+
+    {data.examples.length > 0 && <section>
+        <h2 id="example">Example</h2>
+        {data.examples.map((example) => (
+            <p>This HTML:</p>
+            <BasicExample>
+                <Code code={example} lang="html" theme={PhixLight} wrap={true}/>
+            </BasicExample>
+            <p>looks like this:</p>
+            <div><Fragment set:html={example}/></div>
+        ))}
+    </section>}
+
+    {scopesOthers && <section>
+        <h2 id="turns-on">Turns On</h2>
+        <p>These only have a style inside an element with the <code>{data.name}</code> class:</p>
+        <ReferenceTables cssClasses={scopedClasses} cssElements={scopedElements}/>
+    </section>}
+
+    <section>
+        <h2 id="css-definition">CSS Definition</h2>
+        {css.length === 0 && <p><code>{data.name}</code> has no CSS of its own. Other rules look for it, to decide where they apply.</p>}
+        {css.length > 0 && <BasicExample>
+            <Code code={css} lang="css" theme={PhixLight} wrap={true}/>
+        </BasicExample>}
+    </section>
+
+    {isBasedOnOthers && <section>
+        <h2 id="based-on">Based On</h2>
+        <p>If you change any of these, <code>{data.name}</code> will change too:</p>
+        <ReferenceTables cssVars={data.usesVars} cssClasses={data.appliesClasses} typeSizes={data.usesTypeSizes}/>
+    </section>}
+
+    {data.setsVars.length > 0 && <section>
+        <h2 id="changes">Changes</h2>
+        <p><code>{data.name}</code>, or one of its modifiers, gives these a different value:</p>
+        <ReferenceTables cssVars={data.setsVars}/>
+    </section>}
+
+    {isUsed && <section>
+        <h2 id="used-by">Used By</h2>
+        <p>These include the styles from <code>{data.name}</code>:</p>
+        <ReferenceTables cssClasses={data.appliedByClasses} cssElements={data.appliedByElements}/>
+    </section>}
+</PageLayout>

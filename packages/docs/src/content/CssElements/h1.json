@@ -1,0 +1,29 @@
+{
+    "name": "h1",
+    "description": "Uses the `canon` type size. The first one also has a line below it.",
+    "order": 1,
+    "docsPage": "modern-typography/headings",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) h1 {\n    @apply imprint-block-canon imprint-fontweight-canon;\n}",
+            "expandedCss": ":where(.imprint-modern) h1 {\n    font-size: 2.5rem;\n    line-height: 2.75rem;\n    font-weight: 700;\n}"
+        },
+        {
+            "css": ":where(.imprint-modern) h1:nth-of-type(1) {\n    padding-bottom: var(--spacing-6rpx);\n    border-bottom: var(--imprint-h1-underline-width) var(--imprint-h1-underline-style) var(--imprint-h1-underline-color);\n}"
+        }
+    ],
+    "usesVars": [
+        "imprint-h1-underline-color",
+        "imprint-h1-underline-style",
+        "imprint-h1-underline-width"
+    ],
+    "setsVars": [],
+    "appliesClasses": [
+        "imprint-block-family",
+        "imprint-fontweight-family"
+    ],
+    "usesTypeSizes": [
+        "canon"
+    ]
+}

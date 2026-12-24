@@ -5,9 +5,22 @@ description: Default styling for your content.
 next: modern-typography/fonts
 ---
 
+import BasicExample from "../../../components/CodeExamples/BasicExample.astro";
 import SectionNavigation from "../../../components/SectionNavigation.astro";
 
 Imprint CSS delivers beautiful typography designed to make your content look good and (visually at least!) a pleasure to read on mobile, tablet and desktop alike.
+
+To use it, add the `imprint-modern` class to your `<body>` element, or to any part of the page that holds your content:
+
+<BasicExample>
+```html
+<article class="imprint-modern">
+    ...
+</article>
+```
+</BasicExample>
+
+Everything outside that element is left alone.
 
 <div class="imprint-panel imprint-alert">
     <h4>In This Section</h4>

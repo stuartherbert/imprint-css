@@ -1,7 +1,22 @@
 {
     "name": "--imprint-font-sans-serif",
-    "value": "ui-sans-serif, sans-serif",
-    "type": "font-family",
     "description": "sans-serif fonts",
-    "valueDescription": ""
+    "type": "font-family",
+    "value": "ui-sans-serif, sans-serif",
+    "resolvedValue": "ui-sans-serif, sans-serif",
+    "order": 1,
+    "docsPage": "styling-the-page/font-faces",
+    "usedOnPages": [
+        "styling-the-page/font-faces"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-font-sans-serif"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
 }

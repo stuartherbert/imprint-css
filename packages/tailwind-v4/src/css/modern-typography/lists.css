@@ -1,0 +1,93 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    :root {
+        /**
+         * how far the list is indented
+         *
+         * @type size
+         */
+        --imprint-list-indent: 2.5em;
+    }
+}
+
+/**
+ * Styles a list as a bulleted list.
+ */
+@utility imprint-ul {
+    list-style-type: disc;
+    padding-left: var(--imprint-list-indent);
+
+    & li {
+        display: list-item;
+        list-style-position: outside;
+
+        & p + p {
+            margin-top: var(--imprint-prose-spacing);
+        }
+    }
+
+    & li:has(p) {
+        margin-bottom: var(--imprint-prose-spacing);
+    }
+}
+
+/**
+ * Styles a list as a numbered list. Nested lists are numbered a, b, c,
+ * and then i, ii, iii.
+ */
+@utility imprint-ol {
+    list-style-type: decimal;
+    padding-left: var(--imprint-list-indent);
+
+    & li {
+        display: list-item;
+        list-style-position: outside;
+
+        & p + p {
+            margin-top: var(--imprint-prose-spacing);
+        }
+
+        & ol {
+            list-style-type: lower-alpha;
+
+            & ol {
+                list-style-type: lower-roman;
+            }
+        }
+    }
+
+    & li:has(p) {
+        margin-bottom: var(--imprint-prose-spacing);
+    }
+}
+
+@layer base {
+    /**
+     * default styling for HTML lists, outside of `nav` elements
+     *
+     * @elements lists
+     * @element ul Adds bullets and an indent. Lists inside a `nav` are left alone.
+     * @element ol Adds numbers and an indent. Lists inside a `nav` are left alone.
+     * @element dl Styles the list like a dictionary, with each term in bold
+     * italics and its definition indented below it.
+     */
+    :where(.imprint-modern) ul:not(nav ul) {
+        @apply imprint-ul;
+    }
+
+    :where(.imprint-modern) ol:not(nav ol) {
+        @apply imprint-ol;
+    }
+
+    :where(.imprint-modern) dl {
+        & dt {
+            font-weight: 700;
+            font-style: italic;
+        }
+
+        & dd {
+            padding-left: var(--imprint-list-indent);
+        }
+    }
+}

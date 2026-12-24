@@ -1,0 +1,17 @@
+{
+    "name": "--imprint-article-width-d",
+    "description": "max article width for screen d",
+    "type": "size",
+    "value": "60rem",
+    "resolvedValue": "60rem",
+    "order": 11,
+    "usedOnPages": [],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

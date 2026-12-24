@@ -1,0 +1,27 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    :root {
+        /**
+         * default color for text
+         *
+         * @type color
+         */
+        --imprint-color: var(--color-imprint-blackgold);
+
+        /**
+         * default background color for the page
+         *
+         * @type color
+         */
+        --imprint-background-color: var(--color-imprint-inversion);
+    }
+}
+
+/**
+ * Sets the default text and background colors for the page.
+ */
+@utility imprint {
+    color: var(--imprint-color);
+    background-color: var(--imprint-background-color);
+}

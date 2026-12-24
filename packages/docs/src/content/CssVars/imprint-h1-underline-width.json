@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-h1-underline-width",
+    "description": "size of the line below H1",
+    "type": "size",
+    "value": "1px",
+    "resolvedValue": "1px",
+    "order": 1,
+    "docsPage": "modern-typography/headings",
+    "usedOnPages": [
+        "modern-typography/headings"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [
+        "h1"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

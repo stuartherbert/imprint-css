@@ -1,0 +1,21 @@
+{
+    "name": "--imprint-semantic-shaded-background-lightcolor",
+    "description": "first-gradient (0%) background color for content blocks when --shaded applied",
+    "type": "color",
+    "value": "var(--color-imprint-paleshadedgray)",
+    "resolvedValue": "#f0f0f0",
+    "color": "imprint-paleshadedgray",
+    "order": 5,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

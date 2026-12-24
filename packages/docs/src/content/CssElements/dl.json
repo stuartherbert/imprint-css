@@ -1,0 +1,18 @@
+{
+    "name": "dl",
+    "description": "Styles the list like a dictionary, with each term in bold italics and its definition indented below it.",
+    "order": 3,
+    "docsPage": "modern-typography/lists",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) dl {\n    & dt {\n        font-weight: 700;\n        font-style: italic;\n    }\n\n    & dd {\n        padding-left: var(--imprint-list-indent);\n    }\n}"
+        }
+    ],
+    "usesVars": [
+        "imprint-list-indent"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "usesTypeSizes": []
+}

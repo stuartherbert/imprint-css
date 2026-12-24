@@ -1,0 +1,78 @@
+{
+    "name": "imprint-lineheight-*",
+    "kind": "family",
+    "description": "Applies a type size's line height.",
+    "order": 2,
+    "docsPage": "sizing/type-sizes",
+    "examples": [],
+    "modifiers": [],
+    "rules": [],
+    "members": [
+        {
+            "name": "imprint-lineheight-canon",
+            "css": ".imprint-lineheight-canon {\n    line-height: 2.75rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-trafalga",
+            "css": ".imprint-lineheight-trafalga {\n    line-height: 2.125rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-paragon",
+            "css": ".imprint-lineheight-paragon {\n    line-height: 1.875rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-doublepica",
+            "css": ".imprint-lineheight-doublepica {\n    line-height: 1.625rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-greatprimer",
+            "css": ".imprint-lineheight-greatprimer {\n    line-height: 1.375rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-bodycopy",
+            "css": ".imprint-lineheight-bodycopy {\n    line-height: 1.375rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-pica",
+            "css": ".imprint-lineheight-pica {\n    line-height: 1.25rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-longprimer",
+            "css": ".imprint-lineheight-longprimer {\n    line-height: 1.125rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-brevier",
+            "css": ".imprint-lineheight-brevier {\n    line-height: 1rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-minion",
+            "css": ".imprint-lineheight-minion {\n    line-height: 1rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-atlas",
+            "css": ".imprint-lineheight-atlas {\n    line-height: 9.25rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-elephant",
+            "css": ".imprint-lineheight-elephant {\n    line-height: 7.75rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-imperial",
+            "css": ".imprint-lineheight-imperial {\n    line-height: 6.5rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-royal",
+            "css": ".imprint-lineheight-royal {\n    line-height: 5.25rem;\n}"
+        },
+        {
+            "name": "imprint-lineheight-foolscap",
+            "css": ".imprint-lineheight-foolscap {\n    line-height: 3.75rem;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

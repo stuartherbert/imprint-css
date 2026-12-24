@@ -1,0 +1,58 @@
+{
+    "name": "@imprintcss/tailwind-v4",
+    "version": "0.1.0",
+    "description": "Imprint CSS for Tailwind CSS v4",
+    "private": true,
+    "type": "module",
+    "exports": {
+        ".": {
+            "style": "./src/css/index.css",
+            "default": "./src/css/index.css"
+        }
+    },
+    "files": [
+        "src/css/**/*",
+        "LICENSE.md"
+    ],
+    "scripts": {
+        "generate:rpx": "imprintcss-dev-tools generate-rpx src/css/sizing/root-pixels.css",
+        "check:rpx": "imprintcss-dev-tools check-rpx src/css/sizing/root-pixels.css",
+        "generate:colors": "node bin/generate-colors.mjs",
+        "check:colors": "node bin/generate-colors.mjs --check",
+        "check:docs": "imprintcss-dev-tools check src/css/index.css",
+        "check": "npm run check:rpx && npm run check:colors && npm run check:docs",
+        "lint": "eslint .",
+        "build:fixtures": "tailwindcss -i fixtures/fixtures.css -o dist/fixtures.css && tailwindcss -i fixtures/fixtures.css -o dist/fixtures.optimized.css --optimize",
+        "build": "npm run check && npm run build:fixtures",
+        "approve": "npm run check && tailwindcss -i fixtures/fixtures.css -o baseline/approved.css",
+        "test": "npm run build && mocha \"test/**/*.spec.ts\"",
+        "test:approved": "npm run build && mocha test/approved-css.spec.ts",
+        "test:visual": "npm run build && mocha \"test/visual/*.spec.ts\"",
+        "compare-docs": "node bin/compare-docs.mjs"
+    },
+    "contributors": [
+        "Stuart Herbert <stuherbert@ganbarodigital.com> (https://ganbarodigital.com)"
+    ],
+    "author": "Stuart Herbert",
+    "license": "BSD-3-Clause",
+    "devDependencies": {
+        "@eslint/js": "^10.0",
+        "@imprintcss/dev-tools": "^0.1.0",
+        "@stylistic/eslint-plugin": "^6.1",
+        "@tailwindcss/cli": "^4.3.3",
+        "@types/chai": "^4.3",
+        "@types/mocha": "^10.0",
+        "@types/pngjs": "^6.0.5",
+        "@typescript-eslint/eslint-plugin": "^8.77",
+        "@typescript-eslint/parser": "^8.77",
+        "chai": "^4.3.0",
+        "eslint": "^10.17",
+        "globals": "^17.15",
+        "mocha": "^11.0",
+        "pixelmatch": "^7.2.0",
+        "playwright": "^1.63.0",
+        "pngjs": "^7.0.0",
+        "tailwindcss": "^4.3.3",
+        "typescript": "^6.0.3"
+    }
+}

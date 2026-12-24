@@ -1,0 +1,15 @@
+{
+    "name": "d-d",
+    "mediaQuery": "@media (min-width: 1025px) and (hover: hover)",
+    "screenWidth": "1025px and above",
+    "targetDevices": "desktop and laptop",
+    "order": 12,
+    "docsPage": "sizing/screens",
+    "setsVars": [
+        {
+            "var": "imprint-fontsize-root-base",
+            "value": "var(--imprint-fontsize-root-d-d)",
+            "resolvedValue": "16px"
+        }
+    ]
+}

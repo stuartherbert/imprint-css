@@ -1,0 +1,37 @@
+{
+    "name": "brevier",
+    "purpose": "Time stamps and bylines",
+    "order": 9,
+    "docsPage": "sizing/type-sizes",
+    "fontSize": "0.8125rem",
+    "lineHeight": "1rem",
+    "fontWeight": "400",
+    "marginBottom": "1rem",
+    "nestedMarginTop": "2.5rem",
+    "themeVars": [
+        {
+            "name": "--text-brevier",
+            "value": "var(--spacing-13rpx)"
+        },
+        {
+            "name": "--text-brevier--line-height",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--font-weight-brevier",
+            "value": "400"
+        },
+        {
+            "name": "--imprint-margin-bottom-brevier",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--imprint-nested-margin-top-brevier",
+            "value": "var(--spacing-40rpx)"
+        }
+    ],
+    "usedByClasses": [],
+    "usedByElements": [
+        "h6"
+    ]
+}

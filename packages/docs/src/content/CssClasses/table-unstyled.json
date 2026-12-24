@@ -1,0 +1,17 @@
+{
+    "name": "table-unstyled",
+    "kind": "style",
+    "description": "Turns off Imprint CSS's table styles, for a table or for every table inside an element.",
+    "order": 1,
+    "docsPage": "tables/unstyled-table",
+    "examples": [],
+    "modifiers": [],
+    "rules": [],
+    "members": [],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

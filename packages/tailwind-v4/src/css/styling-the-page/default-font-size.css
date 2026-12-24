@@ -1,0 +1,254 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    :root {
+        /**
+         * default font size for the whole HTML document
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-base: 16px;
+
+        /**
+         * default font size increase/decrease
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-zoom: 0px;
+
+        /**
+         * computed value of default font size
+         *
+         * @type size
+         */
+        --imprint-fontsize-root: calc(var(--imprint-fontsize-root-base) + var(--imprint-fontsize-root-zoom));
+
+        /**
+         * default font size for screen a
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-a: 16px;
+
+        /**
+         * default font size for screen a-t
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-a-t: 18px;
+
+        /**
+         * default font size for screen a-d
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-a-d: 16px;
+
+        /**
+         * default font size for screen b
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-b: 16px;
+
+        /**
+         * default font size for screen b-t
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-b-t: 20px;
+
+        /**
+         * default font size for screen b-d
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-b-d: 16px;
+
+        /**
+         * default font size for screen c
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-c: 16px;
+
+        /**
+         * default font size for screen c-t
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-c-t: 18px;
+
+        /**
+         * default font size for screen c-d
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-c-d: 16px;
+
+        /**
+         * default font size for screen d
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-d: 16px;
+
+        /**
+         * default font size for screen d-t
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-d-t: 18px;
+
+        /**
+         * default font size for screen d-d
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-d-d: 16px;
+
+        /**
+         * default font size for screen e
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-e: 16px;
+
+        /**
+         * default font size for screen e-t
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-e-t: 16px;
+
+        /**
+         * default font size for screen e-d
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-e-d: 16px;
+
+        /**
+         * default font size for screen f
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-f: 16px;
+
+        /**
+         * default font size for screen f-d
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-f-d: 16px;
+    }
+
+    @variant a {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-a);
+        }
+    }
+
+    @variant a-t {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-a-t);
+        }
+    }
+
+    @variant a-d {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-a-d);
+        }
+    }
+
+    @variant b {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-b);
+        }
+    }
+
+    @variant b-t {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-b-t);
+        }
+    }
+
+    @variant b-d {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-b-d);
+        }
+    }
+
+    @variant c {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-c);
+        }
+    }
+
+    @variant c-t {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-c-t);
+        }
+    }
+
+    @variant c-d {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-c-d);
+        }
+    }
+
+    @variant d {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-d);
+        }
+    }
+
+    @variant d-t {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-d-t);
+        }
+    }
+
+    @variant d-d {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-d-d);
+        }
+    }
+
+    @variant e {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-e);
+        }
+    }
+
+    @variant e-t {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-e-t);
+        }
+    }
+
+    @variant e-d {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-e-d);
+        }
+    }
+
+    @variant f {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-f);
+        }
+    }
+
+    @variant f-d {
+        :root {
+            --imprint-fontsize-root-base: var(--imprint-fontsize-root-f-d);
+        }
+    }
+}
+
+/**
+ * Sets the font size to the root font size for the current screen, plus any zoom.
+ */
+@utility imprint-fontsize-root {
+    font-size: calc(var(--imprint-fontsize-root-base) + var(--imprint-fontsize-root-zoom));
+}

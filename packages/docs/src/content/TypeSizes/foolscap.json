@@ -1,0 +1,35 @@
+{
+    "name": "foolscap",
+    "purpose": "Larger contexts",
+    "order": 15,
+    "docsPage": "sizing/type-sizes",
+    "fontSize": "3.5rem",
+    "lineHeight": "3.75rem",
+    "fontWeight": "700",
+    "marginBottom": "1rem",
+    "nestedMarginTop": "2.5rem",
+    "themeVars": [
+        {
+            "name": "--text-foolscap",
+            "value": "var(--spacing-56rpx)"
+        },
+        {
+            "name": "--text-foolscap--line-height",
+            "value": "var(--spacing-60rpx)"
+        },
+        {
+            "name": "--font-weight-foolscap",
+            "value": "700"
+        },
+        {
+            "name": "--imprint-margin-bottom-foolscap",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--imprint-nested-margin-top-foolscap",
+            "value": "var(--spacing-40rpx)"
+        }
+    ],
+    "usedByClasses": [],
+    "usedByElements": []
+}

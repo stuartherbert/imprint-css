@@ -16,11 +16,12 @@ But if you do find a need to configure something, here's how to do it.
 
 ## CSS Variables
 
+Imprint CSS is configured using CSS variables. Set them in your main CSS file, after you import Imprint CSS:
+
 <BasicExample>
 ```css
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@import "@imprintcss/tailwind-v4";
 
 :root {
     --imprint-font-sans-serif: ui-serif;

@@ -1,0 +1,37 @@
+{
+    "name": "doublepica",
+    "purpose": "Sub header",
+    "order": 4,
+    "docsPage": "sizing/type-sizes",
+    "fontSize": "1.375rem",
+    "lineHeight": "1.625rem",
+    "fontWeight": "500",
+    "marginBottom": "1rem",
+    "nestedMarginTop": "2.5rem",
+    "themeVars": [
+        {
+            "name": "--text-doublepica",
+            "value": "var(--spacing-22rpx)"
+        },
+        {
+            "name": "--text-doublepica--line-height",
+            "value": "var(--spacing-26rpx)"
+        },
+        {
+            "name": "--font-weight-doublepica",
+            "value": "500"
+        },
+        {
+            "name": "--imprint-margin-bottom-doublepica",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--imprint-nested-margin-top-doublepica",
+            "value": "var(--spacing-40rpx)"
+        }
+    ],
+    "usedByClasses": [],
+    "usedByElements": [
+        "h3"
+    ]
+}

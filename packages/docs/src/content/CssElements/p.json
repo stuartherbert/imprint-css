@@ -1,0 +1,21 @@
+{
+    "name": "p",
+    "description": "Uses the `bodycopy` type size.",
+    "order": 1,
+    "docsPage": "modern-typography/paragraph-styles",
+    "onlyInside": "imprint-modern",
+    "rules": [
+        {
+            "css": ":where(.imprint-modern) p {\n    @apply imprint-block-bodycopy;\n}",
+            "expandedCss": ":where(.imprint-modern) p {\n    font-size: 1rem;\n    line-height: 1.375rem;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [
+        "imprint-block-family"
+    ],
+    "usesTypeSizes": [
+        "bodycopy"
+    ]
+}

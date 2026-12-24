@@ -1,0 +1,17 @@
+{
+    "name": "--imprint-article-width-e",
+    "description": "max article width for screen e",
+    "type": "size",
+    "value": "60rem",
+    "resolvedValue": "60rem",
+    "order": 14,
+    "usedOnPages": [],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

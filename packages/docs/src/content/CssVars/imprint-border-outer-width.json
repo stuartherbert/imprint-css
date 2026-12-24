@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-border-outer-width",
+    "description": "width of any outer borders on elements",
+    "type": "size",
+    "value": "2px",
+    "resolvedValue": "2px",
+    "order": 1,
+    "docsPage": "style-mods/block-styling",
+    "usedOnPages": [
+        "tables"
+    ],
+    "usesVars": [],
+    "usedByVars": [
+        "imprint-table-border-outer-width"
+    ],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

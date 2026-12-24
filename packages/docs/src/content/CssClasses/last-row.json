@@ -1,0 +1,24 @@
+{
+    "name": "last-row",
+    "kind": "style",
+    "description": "Marks the last row in a group of rows, with a thicker line below it. Add it to a `tr`.",
+    "order": 1,
+    "docsPage": "tables",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": "tr.last-row {\n    border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-semantic-border-outer-color",
+        "imprint-table-border-outer-width"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

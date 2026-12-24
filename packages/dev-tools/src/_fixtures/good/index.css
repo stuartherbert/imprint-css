@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import "./theme.css";
+
+/**
+ * @targets smart phones (in portrait)
+ */
+@custom-variant a (@media (max-width: 640px));
+
+@layer base {
+    :root {
+        /**
+         * outer border color
+         *
+         * @type color
+         */
+        --imprint-border-color: var(--color-imprint-blackgold);
+
+        /**
+         * default font size for screen a
+         *
+         * @type size
+         */
+        --imprint-fontsize-root-a: 18px;
+
+        /* plain comments are ignored */
+
+        /**
+         * width of the panel border
+         *
+         * @type size
+         */
+        --imprint-panel-border-width: calc(var(--imprint-fontsize-root-a) / 9);
+    }
+
+    @variant a {
+        :root {
+            --imprint-panel-border-width: 1px;
+        }
+    }
+}
+
+/**
+ * sets the font size of a typography style
+ */
+@utility imprint-fontsize-* {
+    font-size: --value(--text-*);
+}
+
+@layer components {
+    /**
+     * Applies a rounded border to your `div`.
+     *
+     * @component panel
+     * @modifier --subtle uses a thinner border
+     * @example
+     * <div class="imprint-panel">
+     *     <p>hello</p>
+     * </div>
+     */
+    .imprint-panel {
+        border: var(--imprint-panel-border-width) solid var(--imprint-border-color);
+        padding: var(--spacing-6rpx);
+    }
+
+    .imprint-panel.--subtle {
+        --imprint-panel-border-width: 1px;
+    }
+}

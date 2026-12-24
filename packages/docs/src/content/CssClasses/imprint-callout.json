@@ -1,0 +1,38 @@
+{
+    "name": "imprint-callout",
+    "kind": "component",
+    "description": "Applies a border to just the left side of your `div`.",
+    "order": 2,
+    "docsPage": "style-mods/block-styling",
+    "examples": [
+        "<div class=\"imprint-callout\">\n    <div class=\"imprint-inner\">\n        <h4>This Is A Heading Inside A Callout</h4>\n        <p>This is the first line of content.</p>\n    </div>\n</div>"
+    ],
+    "modifiers": [
+        {
+            "name": "--subtle",
+            "description": "Uses a thinner border."
+        }
+    ],
+    "rules": [
+        {
+            "css": ".imprint-callout {\n    background-color: var(--imprint-callout-background-color);\n    color: var(--imprint-callout-color);\n    border-left: var(--imprint-callout-border-width) solid var(--imprint-semantic-border-outer-color);\n}"
+        },
+        {
+            "css": ".imprint-callout.--subtle {\n    --imprint-callout-border-width: 2px;\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-callout-background-color",
+        "imprint-callout-border-width",
+        "imprint-callout-color",
+        "imprint-semantic-border-outer-color"
+    ],
+    "setsVars": [
+        "imprint-callout-border-width"
+    ],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

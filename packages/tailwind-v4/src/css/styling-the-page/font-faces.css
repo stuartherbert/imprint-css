@@ -1,0 +1,47 @@
+/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+
+@layer base {
+    :root {
+        /**
+         * sans-serif fonts
+         *
+         * @type font-family
+         */
+        --imprint-font-sans-serif: ui-sans-serif, sans-serif;
+
+        /**
+         * serif fonts
+         *
+         * @type font-family
+         */
+        --imprint-font-serif: ui-serif, serif;
+
+        /**
+         * monospaced fonts
+         *
+         * @type font-family
+         */
+        --imprint-font-monospace: Monaco, Menlo, Consolas, 'Andale Mono', 'Ubuntu Mono', ui-monospace, monospace;
+    }
+}
+
+/**
+ * Uses the sans-serif fonts.
+ */
+@utility imprint-font-sans-serif {
+    font-family: var(--imprint-font-sans-serif);
+}
+
+/**
+ * Uses the serif fonts.
+ */
+@utility imprint-font-serif {
+    font-family: var(--imprint-font-serif);
+}
+
+/**
+ * Uses the monospaced fonts.
+ */
+@utility imprint-font-monospace {
+    font-family: var(--imprint-font-monospace);
+}

@@ -34,7 +34,7 @@ const displayName = shortName || color.name;
             <a href="" title="copy to clipboard" class="relative font-bold text-overflow-anywhere" data-clipboard={color.name}>{displayName}</a>
         </span>
         { shortName && <span class="block imprint-fontsize-minion">
-            <a href="" title="copy to clipboard" class="relative" data-clipboard={color.hex.toUpperCase()}>{color.hex.toUpperCase()}
+            <a href="" title="copy to clipboard" class="relative" data-clipboard={color.hex.toUpperCase()}>{color.hex.toUpperCase()}</a>
         </span>
         }
     </div>
@@ -45,12 +45,12 @@ const displayName = shortName || color.name;
         }
         { !shortName && <div class="flex justify-between pt-1 grow basis-1/2">
                 <span class="block imprint-fontsize-minion">
-                    <a href="" title="copy to clipboard" class="relative" data-clipboard={color.hex.toUpperCase()}>{color.hex.toUpperCase()}
+                    <a href="" title="copy to clipboard" class="relative" data-clipboard={color.hex.toUpperCase()}>{color.hex.toUpperCase()}</a>
                 </span>
                 <span class="block imprint-fontsize-minion">
                     <a href={"/colors/" + color.name}>Info</a>
                 </span>
-            </span>
+            </div>
         }
     </div>
 </div>

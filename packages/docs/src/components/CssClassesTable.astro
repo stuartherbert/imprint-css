@@ -1,0 +1,35 @@
+---
+
+// lists the name and description of every CSS class that belongs to the page that this is used on
+
+import { getCssClassesForPage } from "../helpers/getCssClassesForPage";
+import { getReferenceUrl } from "../helpers/getReferenceUrl";
+import InlineDescription from "./InlineDescription.astro";
+
+const classes = await getCssClassesForPage(Astro.url);
+
+// on phones, a long name would leave too little room for the description
+const LONGEST_SHORT_NAME = 20;
+
+function getWrapping(name: string): string {
+    return name.length > LONGEST_SHORT_NAME ? "b:whitespace-nowrap" : "whitespace-nowrap";
+}
+
+---
+
+<table class="table-modern">
+    <thead>
+        <tr>
+            <th>CSS Class</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        {classes.map((cssClass) => (
+            <tr>
+                <td><span class="cssClassname"><a href={getReferenceUrl(cssClass)}><code class={getWrapping(cssClass.data.name)}>{cssClass.data.name}</code></a></span></td>
+                <td><InlineDescription text={cssClass.data.description}/>{cssClass.data.onlyInside && <span> Only works inside <code>{cssClass.data.onlyInside.id}</code>.</span>}</td>
+            </tr>
+        ))}
+    </tbody>
+</table>

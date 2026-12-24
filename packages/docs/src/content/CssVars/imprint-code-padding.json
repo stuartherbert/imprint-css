@@ -1,0 +1,27 @@
+{
+    "name": "--imprint-code-padding",
+    "description": "padding around inline CODE elements",
+    "type": "group",
+    "value": "var(--imprint-inline-mono-padding)",
+    "resolvedValue": "0.1em 0.2em",
+    "order": 8,
+    "docsPage": "modern-typography/preformatted-styles",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [
+        "imprint-inline-mono-padding"
+    ],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-code"
+    ],
+    "setByClasses": [],
+    "usedByElements": [
+        "code",
+        "tt"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

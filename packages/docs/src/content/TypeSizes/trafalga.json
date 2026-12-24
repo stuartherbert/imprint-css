@@ -1,0 +1,37 @@
+{
+    "name": "trafalga",
+    "purpose": "Article title or section header",
+    "order": 2,
+    "docsPage": "sizing/type-sizes",
+    "fontSize": "1.875rem",
+    "lineHeight": "2.125rem",
+    "fontWeight": "700",
+    "marginBottom": "1rem",
+    "nestedMarginTop": "2.5rem",
+    "themeVars": [
+        {
+            "name": "--text-trafalga",
+            "value": "var(--spacing-30rpx)"
+        },
+        {
+            "name": "--text-trafalga--line-height",
+            "value": "var(--spacing-34rpx)"
+        },
+        {
+            "name": "--font-weight-trafalga",
+            "value": "700"
+        },
+        {
+            "name": "--imprint-margin-bottom-trafalga",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--imprint-nested-margin-top-trafalga",
+            "value": "var(--spacing-40rpx)"
+        }
+    ],
+    "usedByClasses": [],
+    "usedByElements": [
+        "h2"
+    ]
+}

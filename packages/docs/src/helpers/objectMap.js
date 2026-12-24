@@ -34,7 +34,7 @@
 
 export function objectMap(input, callback) {
     const retval = {}
-    Object.getOwnPropertyNames(input).forEach(
+    Object.keys(input).forEach(
         function(key) {
             retval[key] = callback(input[key], key, input, retval);
         }

@@ -1,0 +1,25 @@
+{
+    "name": "--imprint-list-indent",
+    "description": "how far the list is indented",
+    "type": "size",
+    "value": "2.5em",
+    "resolvedValue": "2.5em",
+    "order": 1,
+    "docsPage": "modern-typography/lists",
+    "usedOnPages": [
+        "modern-typography/lists"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-ol",
+        "imprint-ul"
+    ],
+    "setByClasses": [],
+    "usedByElements": [
+        "dl"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

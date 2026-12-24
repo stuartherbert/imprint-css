@@ -1,0 +1,17 @@
+{
+    "name": "--imprint-article-width-c-t",
+    "description": "max article width for screen c-t",
+    "type": "size",
+    "value": "100%",
+    "resolvedValue": "100%",
+    "order": 9,
+    "usedOnPages": [],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

@@ -1,0 +1,24 @@
+{
+    "name": "--standout-md",
+    "kind": "style",
+    "description": "Adds a medium drop shadow to a block.",
+    "order": 9,
+    "docsPage": "style-mods/block-styling",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".--standout-md {\n    @apply shadow-md shadow-(color:--imprint-semantic-box-shadow-color);\n}",
+            "expandedCss": ".--standout-md {\n    box-shadow: 0 4px 6px -1px var(--imprint-semantic-box-shadow-color), 0 2px 4px -2px var(--imprint-semantic-box-shadow-color);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-semantic-box-shadow-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

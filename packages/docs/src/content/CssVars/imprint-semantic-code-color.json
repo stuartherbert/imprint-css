@@ -1,0 +1,28 @@
+{
+    "name": "--imprint-semantic-code-color",
+    "description": "text color for code elements",
+    "type": "color",
+    "value": "var(--color-imprint-red)",
+    "resolvedValue": "#9b2423",
+    "color": "imprint-red",
+    "order": 22,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-code"
+    ],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [
+        "code",
+        "tt"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

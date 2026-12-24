@@ -1,0 +1,28 @@
+---
+
+// lists the name and description of every HTML element whose style belongs to the page that this is used on
+
+import { getCssElementsForPage } from "../helpers/getCssElementsForPage";
+import { getReferenceUrl } from "../helpers/getReferenceUrl";
+import InlineDescription from "./InlineDescription.astro";
+
+const elements = await getCssElementsForPage(Astro.url);
+
+---
+
+<table class="table-modern">
+    <thead>
+        <tr>
+            <th>HTML Element</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        {elements.map((element) => (
+            <tr>
+                <td><a href={getReferenceUrl(element)}><code class="whitespace-nowrap">{"<" + element.data.name + ">"}</code></a></td>
+                <td><InlineDescription text={element.data.description}/></td>
+            </tr>
+        ))}
+    </tbody>
+</table>

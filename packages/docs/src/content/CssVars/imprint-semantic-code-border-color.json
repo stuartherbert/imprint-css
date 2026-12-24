@@ -1,0 +1,25 @@
+{
+    "name": "--imprint-semantic-code-border-color",
+    "description": "border / outline color for code elements",
+    "type": "color",
+    "value": "var(--color-imprint-valleyssun)",
+    "resolvedValue": "#ccc",
+    "color": "imprint-valleyssun",
+    "order": 23,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [
+        "imprint-code-border"
+    ],
+    "usedByClasses": [],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

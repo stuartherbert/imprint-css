@@ -1,0 +1,15 @@
+{
+    "name": "b-t",
+    "mediaQuery": "@media (min-width: 641px) and (hover: none)",
+    "screenWidth": "641px and above",
+    "targetDevices": "smart phones (in landscape) & small tablets (in portrait)",
+    "order": 5,
+    "docsPage": "sizing/screens",
+    "setsVars": [
+        {
+            "var": "imprint-fontsize-root-base",
+            "value": "var(--imprint-fontsize-root-b-t)",
+            "resolvedValue": "20px"
+        }
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "name": "royal",
+    "purpose": "Larger contexts",
+    "order": 14,
+    "docsPage": "sizing/type-sizes",
+    "fontSize": "4.75rem",
+    "lineHeight": "5.25rem",
+    "fontWeight": "700",
+    "marginBottom": "1rem",
+    "nestedMarginTop": "2.5rem",
+    "themeVars": [
+        {
+            "name": "--text-royal",
+            "value": "var(--spacing-76rpx)"
+        },
+        {
+            "name": "--text-royal--line-height",
+            "value": "var(--spacing-84rpx)"
+        },
+        {
+            "name": "--font-weight-royal",
+            "value": "700"
+        },
+        {
+            "name": "--imprint-margin-bottom-royal",
+            "value": "var(--spacing-16rpx)"
+        },
+        {
+            "name": "--imprint-nested-margin-top-royal",
+            "value": "var(--spacing-40rpx)"
+        }
+    ],
+    "usedByClasses": [],
+    "usedByElements": []
+}

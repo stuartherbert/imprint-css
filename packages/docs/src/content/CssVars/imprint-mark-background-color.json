@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-mark-background-color",
+    "description": "background color for MARK elements",
+    "type": "color",
+    "value": "yellow",
+    "resolvedValue": "yellow",
+    "order": 3,
+    "docsPage": "modern-typography/inline-styles",
+    "usedOnPages": [
+        "modern-typography/inline-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [
+        "mark"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

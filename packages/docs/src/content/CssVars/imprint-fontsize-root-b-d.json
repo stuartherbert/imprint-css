@@ -1,7 +1,22 @@
 {
     "name": "--imprint-fontsize-root-b-d",
-    "value": "16px",
-    "type": "size",
     "description": "default font size for screen b-d",
-    "valueDescription": "1rem on b-d"
+    "type": "size",
+    "value": "16px",
+    "resolvedValue": "16px",
+    "order": 9,
+    "docsPage": "styling-the-page/default-font-size",
+    "usedOnPages": [
+        "styling-the-page/default-font-size"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [
+        "b-d"
+    ],
+    "setByDevices": []
 }

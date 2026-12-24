@@ -1,0 +1,36 @@
+---
+
+// lists every entry in a collection, grouped by the docs page that covers it
+
+import { getCollection } from "astro:content";
+import { buildNavList, docList, navList } from "../SiteNavigation";
+import ReferenceTable from "./ReferenceTable.astro";
+
+const { collection, heading } = Astro.props;
+
+const entries = await getCollection(collection);
+entries.sort((a, b) => a.data.order - b.data.order);
+
+// put the pages in the same order as the sidebar
+await buildNavList(navList, docList);
+const groups = [ ...docList ].map(([ id, doc ]) => ({
+    id,
+    title: doc.data.title,
+    entries: entries.filter((entry) => entry.data.docsPage?.id === id),
+})).filter((group) => group.entries.length > 0);
+
+const otherEntries = entries.filter((entry) => entry.data.docsPage === undefined);
+
+---
+
+{groups.map((group) => (
+    <section>
+        <h2><a href={"/" + group.id}>{group.title}</a></h2>
+        <ReferenceTable heading={heading} references={group.entries}/>
+    </section>
+))}
+
+{otherEntries.length > 0 && <section>
+    <h2>Other</h2>
+    <ReferenceTable heading={heading} references={otherEntries}/>
+</section>}

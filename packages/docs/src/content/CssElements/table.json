@@ -1,0 +1,22 @@
+{
+    "name": "table",
+    "description": "Styles any table that has no class, in the same way as `table-modern`.",
+    "order": 1,
+    "docsPage": "tables/modern-table",
+    "rules": [
+        {
+            "css": "table.table-modern,\n.table-modern table:not(:where(.table-unstyled, .table-modern .table-unstyled *)),\ntable:not([class], :where(.table-unstyled *)),\ntable[class=\"\"]:not(:where(.table-unstyled *)) {\n    border-collapse: collapse;\n    margin: 0;\n    margin-top: var(--imprint-prose-table-spacing);\n    width: 100%;\n    border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n\n    thead {\n        border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n    }\n\n    tbody {\n        border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n\n        th {\n            vertical-align: top;\n        }\n\n        tr {\n            border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);\n        }\n\n        tr.last-row {\n            border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n        }\n    }\n\n    th {\n        text-align: start;\n    }\n\n    th,\n    td {\n        @apply p-2;\n    }\n\n    td {\n        vertical-align: top;\n    }\n\n    tbody + tfoot {\n        border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n    }\n\n    tfoot {\n        border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n\n        td {\n            font-weight: bold;\n        }\n    }\n}",
+            "expandedCss": "table.table-modern,\n.table-modern table:not(:where(.table-unstyled, .table-modern .table-unstyled *)),\ntable:not([class], :where(.table-unstyled *)),\ntable[class=\"\"]:not(:where(.table-unstyled *)) {\n    border-collapse: collapse;\n    margin: 0;\n    margin-top: var(--imprint-prose-table-spacing);\n    width: 100%;\n    border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n\n    thead {\n        border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n    }\n\n    tbody {\n        border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n\n        th {\n            vertical-align: top;\n        }\n\n        tr {\n            border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);\n        }\n\n        tr.last-row {\n            border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n        }\n    }\n\n    th {\n        text-align: start;\n    }\n\n    th,\n    td {\n        padding: 0.5rem;\n    }\n\n    td {\n        vertical-align: top;\n    }\n\n    tbody + tfoot {\n        border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n    }\n\n    tfoot {\n        border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);\n\n        td {\n            font-weight: bold;\n        }\n    }\n}"
+        }
+    ],
+    "usesVars": [
+        "imprint-prose-table-spacing",
+        "imprint-semantic-border-inner-color",
+        "imprint-semantic-border-outer-color",
+        "imprint-table-border-inner-width",
+        "imprint-table-border-outer-width"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "usesTypeSizes": []
+}

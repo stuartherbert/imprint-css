@@ -1,0 +1,27 @@
+{
+    "name": "imprint-alert",
+    "kind": "component",
+    "description": "Applies a background to any contained header inside your `div`.",
+    "order": 1,
+    "docsPage": "style-mods/block-styling",
+    "examples": [
+        "<div class=\"imprint-panel imprint-alert --imprint-info\">\n    <h4>This Is A Heading Inside An Info Alert Panel</h4>\n    <div class=\"imprint-inner\">\n        <p>This is the first line of content.</p>\n    </div>\n</div>"
+    ],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-alert {\n    h1,\n    h2,\n    h3,\n    h4,\n    h5,\n    h6 {\n        @apply px-4 py-2;\n        background-color: var(--imprint-semantic-heading-background-color);\n        color: var(--imprint-semantic-heading-color);\n    }\n}",
+            "expandedCss": ".imprint-alert {\n    h1,\n    h2,\n    h3,\n    h4,\n    h5,\n    h6 {\n        padding-inline: 1rem;\n        padding-block: 0.5rem;\n        background-color: var(--imprint-semantic-heading-background-color);\n        color: var(--imprint-semantic-heading-color);\n    }\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-semantic-heading-background-color",
+        "imprint-semantic-heading-color"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

@@ -1,0 +1,25 @@
+---
+
+// shows the CSS of every class that belongs to the page that this is used on, as a single code snippet
+
+import { Code } from "astro:components";
+import { getCssClassesForPage } from "../helpers/getCssClassesForPage";
+import BasicExample from "./CodeExamples/BasicExample.astro";
+import PhixLight from "../../phix-light.json";
+
+const classes = await getCssClassesForPage(Astro.url);
+
+const css = classes.map(({ data }) => {
+    const scope = data.onlyInside === undefined ? "" : " Only works inside " + data.onlyInside.id + ".";
+    const comment = "/* " + data.description + scope + " */";
+    const rules = data.rules.map((rule) => rule.expandedCss ?? rule.css);
+    const members = data.members.map((member) => member.css);
+
+    return comment + "\n" + [ ...rules, ...members ].join("\n\n");
+}).join("\n\n");
+
+---
+
+<BasicExample>
+    <Code code={css} lang="css" theme={PhixLight} wrap={true}/>
+</BasicExample>

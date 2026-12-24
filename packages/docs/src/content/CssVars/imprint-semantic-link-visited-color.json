@@ -1,0 +1,32 @@
+{
+    "name": "--imprint-semantic-link-visited-color",
+    "description": "text color for visited HTML links",
+    "type": "color",
+    "value": "var(--color-imprint-activeblue)",
+    "resolvedValue": "#132b47",
+    "color": "imprint-activeblue",
+    "order": 12,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/links",
+        "style-mods/context-styling"
+    ],
+    "usesVars": [],
+    "usedByVars": [
+        "imprint-semantic-link-visited-border-color"
+    ],
+    "usedByClasses": [
+        "--imprint-default",
+        "imprint-link",
+        "imprint-link-visited"
+    ],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [
+        "a"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

@@ -1,0 +1,15 @@
+{
+    "name": "a-t",
+    "mediaQuery": "@media (max-width: 640px) and (hover: none)",
+    "screenWidth": "up to 640px",
+    "targetDevices": "smart phones (in portrait)",
+    "order": 2,
+    "docsPage": "sizing/screens",
+    "setsVars": [
+        {
+            "var": "imprint-fontsize-root-base",
+            "value": "var(--imprint-fontsize-root-a-t)",
+            "resolvedValue": "18px"
+        }
+    ]
+}

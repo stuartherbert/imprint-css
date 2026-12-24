@@ -1,0 +1,21 @@
+{
+    "name": "text-overflow-normal",
+    "kind": "utility",
+    "description": "Only breaks lines between words.",
+    "order": 2,
+    "docsPage": "modern-typography/text-flow",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".text-overflow-normal {\n    overflow-wrap: normal;\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

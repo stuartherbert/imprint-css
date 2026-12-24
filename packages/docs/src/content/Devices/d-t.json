@@ -1,0 +1,15 @@
+{
+    "name": "d-t",
+    "mediaQuery": "@media (min-width: 1025px) and (hover: none)",
+    "screenWidth": "1025px and above",
+    "targetDevices": "large tablets (in portrait)",
+    "order": 11,
+    "docsPage": "sizing/screens",
+    "setsVars": [
+        {
+            "var": "imprint-fontsize-root-base",
+            "value": "var(--imprint-fontsize-root-d-t)",
+            "resolvedValue": "18px"
+        }
+    ]
+}

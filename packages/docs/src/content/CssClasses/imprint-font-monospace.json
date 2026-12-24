@@ -1,0 +1,23 @@
+{
+    "name": "imprint-font-monospace",
+    "kind": "utility",
+    "description": "Uses the monospaced fonts.",
+    "order": 3,
+    "docsPage": "styling-the-page/font-faces",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-font-monospace {\n    font-family: var(--imprint-font-monospace);\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-font-monospace"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

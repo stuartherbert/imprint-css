@@ -1,0 +1,24 @@
+{
+    "name": "imprint-fontsize-root",
+    "kind": "utility",
+    "description": "Sets the font size to the root font size for the current screen, plus any zoom.",
+    "order": 1,
+    "docsPage": "styling-the-page/default-font-size",
+    "examples": [],
+    "modifiers": [],
+    "rules": [
+        {
+            "css": ".imprint-fontsize-root {\n    font-size: calc(var(--imprint-fontsize-root-base) + var(--imprint-fontsize-root-zoom));\n}"
+        }
+    ],
+    "members": [],
+    "usesVars": [
+        "imprint-fontsize-root-base",
+        "imprint-fontsize-root-zoom"
+    ],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

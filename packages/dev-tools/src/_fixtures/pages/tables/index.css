@@ -1,0 +1,13 @@
+:root {
+    /**
+     * width of a line
+     *
+     * @type size
+     */
+    --imprint-table-width: 1px;
+}
+
+table {
+    border-width: var(--imprint-h1-width);
+    @apply border-(length:--imprint-table-width);
+}

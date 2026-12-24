@@ -6,6 +6,27 @@ prev: modern-typography/lists
 next: modern-typography/preformatted-styles
 ---
 
+import CssVarsTable from "../../../components/CssVarsTable.astro";
+import CssClassesSnippet from "../../../components/CssClassesSnippet.astro";
+import CssClassesTable from "../../../components/CssClassesTable.astro";
+import CssElementsSnippet from "../../../components/CssElementsSnippet.astro";
+import CssElementsTable from "../../../components/CssElementsTable.astro";
+import CssVarsSnippet from "../../../components/CssVarsSnippet.astro";
+
+## Quick Reference
+
+### HTML Elements
+
+<CssElementsTable/>
+
+### CSS Classes
+
+<CssClassesTable/>
+
+### CSS Variables
+
+<CssVarsTable/>
+
 ## Introduction
 
 Imprint CSS blends old-school link styling with the current trend of making links look a little less shouty on the screen.
@@ -26,25 +47,24 @@ Use the standard `<a>` element to create a clickable hyperlink in your content.
 
 Link colors are controlled by these variables:
 
-<div>
-Variable | Changes Colour Of ...
----------|----------------------
-`--imprint-link-fg` | Text color of an `<a>` element.
-`--imprint-link-bg` | Background color of an `<a>` element.
-`--imprint-link-border` | Underline color of an `<a>` element.
-`--imprint-link-visited-fg` | Text color of an `<a>` element that has already been clicked on.
-`--imprint-link-visited-bg` | Background color of an `<a>` element that has already been clicked on.
-`--imprint-link-visited-border` | Underline color of an `<a>` element that has already been clicked.
-`--imprint-link-hover-fg` | Text color of an `<a>` element when the pointer hovers over it.
-`--imprint-link-hover-bg` | Background color of an `<a>` element when the pointer hovers over it.
-`--imprint-link-hover-border` | Underline color of an `<a>` element when the pointer hovers over it.
-`--imprint-link-active-fg` | Text color of an `<a>` element when it is being clicked.
-`--imprint-link-active-bg` | Background color of an `<a>` element when it is being clicked.
-`--imprint-link-active-border` | Underline color of an `<a>` element when it is being clicked.
-</div>
+<CssVarsTable/>
 
 ## Exceptions
 
 ### `<nav>` And Links
 
 Imprint CSS does not apply default styling to any `<a>` tags inside a `<nav>` element.
+
+## CSS Definitions
+
+### Elements
+
+<CssElementsSnippet/>
+
+### Classes
+
+<CssClassesSnippet/>
+
+### Variables
+
+<CssVarsSnippet/>

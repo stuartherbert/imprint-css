@@ -1,0 +1,26 @@
+{
+    "name": "--imprint-semantic-link-background-color",
+    "description": "background color for HTML links",
+    "type": "color",
+    "value": "inherit",
+    "resolvedValue": "inherit",
+    "order": 10,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "modern-typography/links"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-link"
+    ],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [
+        "a"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

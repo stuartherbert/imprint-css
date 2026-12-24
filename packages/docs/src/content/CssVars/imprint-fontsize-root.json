@@ -1,7 +1,21 @@
 {
     "name": "--imprint-fontsize-root",
-    "value": "calc(var(--imprint-fontsize-root-base) + var(--imprint-fontsize-root-zoom))",
-    "type": "size",
     "description": "computed value of default font size",
-    "valueDescription": ""
+    "type": "size",
+    "value": "calc(var(--imprint-fontsize-root-base) + var(--imprint-fontsize-root-zoom))",
+    "resolvedValue": "calc(16px + 0px)",
+    "order": 3,
+    "docsPage": "styling-the-page/default-font-size",
+    "usedOnPages": [],
+    "usesVars": [
+        "imprint-fontsize-root-base",
+        "imprint-fontsize-root-zoom"
+    ],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
 }

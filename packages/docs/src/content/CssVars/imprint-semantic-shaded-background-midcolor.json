@@ -1,0 +1,21 @@
+{
+    "name": "--imprint-semantic-shaded-background-midcolor",
+    "description": "mid-gradient (35%) background color for content blocks when --shaded applied",
+    "type": "color",
+    "value": "var(--color-imprint-lightshadedgray)",
+    "resolvedValue": "#efefef",
+    "color": "imprint-lightshadedgray",
+    "order": 4,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [
+        "--imprint-default"
+    ],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

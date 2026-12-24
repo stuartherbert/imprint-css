@@ -6,6 +6,21 @@ prev: modern-typography/headings
 next: modern-typography/blockquotes
 ---
 
+import CssClassesSnippet from "../../../components/CssClassesSnippet.astro";
+import CssClassesTable from "../../../components/CssClassesTable.astro";
+import CssElementsSnippet from "../../../components/CssElementsSnippet.astro";
+import CssElementsTable from "../../../components/CssElementsTable.astro";
+
+## Quick Reference
+
+### HTML Elements
+
+<CssElementsTable/>
+
+### CSS Classes
+
+<CssClassesTable/>
+
 ## Introduction
 
 The standard `<p>` element is sized for easy reading on each device group. Each device group has its own font sizes. The line height should accomodate inline `<code>`, <kbd>keyboard</kbd>, <mark>highlighted text</mark> and <samp>output samples</samp> comfortably, without forcing extra spacing just for the lines containing those inline elements.
@@ -28,3 +43,13 @@ This is a table of class properties.
 | Class  | Properties |
 | ------ | ---------- |
 | <code className="html-class">p--leader</code> | <code className="html">font-weight: semi-bold</code> |
+
+## CSS Definitions
+
+### Elements
+
+<CssElementsSnippet/>
+
+### Classes
+
+<CssClassesSnippet/>

@@ -1,0 +1,78 @@
+{
+    "name": "imprint-spacing-*",
+    "kind": "family",
+    "description": "Applies a type size's bottom margin.",
+    "order": 6,
+    "docsPage": "sizing/type-sizes",
+    "examples": [],
+    "modifiers": [],
+    "rules": [],
+    "members": [
+        {
+            "name": "imprint-spacing-canon",
+            "css": ".imprint-spacing-canon {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-trafalga",
+            "css": ".imprint-spacing-trafalga {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-paragon",
+            "css": ".imprint-spacing-paragon {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-doublepica",
+            "css": ".imprint-spacing-doublepica {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-greatprimer",
+            "css": ".imprint-spacing-greatprimer {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-bodycopy",
+            "css": ".imprint-spacing-bodycopy {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-pica",
+            "css": ".imprint-spacing-pica {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-longprimer",
+            "css": ".imprint-spacing-longprimer {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-brevier",
+            "css": ".imprint-spacing-brevier {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-minion",
+            "css": ".imprint-spacing-minion {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-atlas",
+            "css": ".imprint-spacing-atlas {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-elephant",
+            "css": ".imprint-spacing-elephant {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-imperial",
+            "css": ".imprint-spacing-imperial {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-royal",
+            "css": ".imprint-spacing-royal {\n    margin-bottom: 1rem;\n}"
+        },
+        {
+            "name": "imprint-spacing-foolscap",
+            "css": ".imprint-spacing-foolscap {\n    margin-bottom: 1rem;\n}"
+        }
+    ],
+    "usesVars": [],
+    "setsVars": [],
+    "appliesClasses": [],
+    "appliedByClasses": [],
+    "appliedByElements": [],
+    "usesTypeSizes": []
+}

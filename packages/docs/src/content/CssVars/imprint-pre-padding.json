@@ -1,0 +1,24 @@
+{
+    "name": "--imprint-pre-padding",
+    "description": "padding inside code blocks",
+    "type": "group",
+    "value": "0.5rem 1rem",
+    "resolvedValue": "0.5rem 1rem",
+    "order": 10,
+    "docsPage": "modern-typography/preformatted-styles",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "imprint-pre"
+    ],
+    "setByClasses": [],
+    "usedByElements": [
+        "pre"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

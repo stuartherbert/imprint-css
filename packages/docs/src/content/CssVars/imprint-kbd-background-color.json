@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-kbd-background-color",
+    "description": "background color for KBD elements",
+    "type": "color",
+    "value": "transparent",
+    "resolvedValue": "transparent",
+    "order": 1,
+    "docsPage": "modern-typography/preformatted-styles",
+    "usedOnPages": [
+        "modern-typography/preformatted-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [
+        "kbd"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

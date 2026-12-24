@@ -1,0 +1,23 @@
+---
+
+// shows the definition of every type size, as a code snippet
+
+import { getCollection } from "astro:content";
+import { Code } from "astro:components";
+import BasicExample from "./CodeExamples/BasicExample.astro";
+import PhixLight from "../../phix-light.json";
+
+const typeSizes = await getCollection("TypeSizes");
+typeSizes.sort((a, b) => a.data.order - b.data.order);
+
+const definitions = typeSizes.map(({ data }) => [
+    "    /* " + data.name + ": " + data.purpose + " */",
+    ...data.themeVars.map((themeVar) => "    " + themeVar.name + ": " + themeVar.value + ";"),
+].join("\n"));
+const css = "@theme {\n" + definitions.join("\n\n") + "\n}";
+
+---
+
+<BasicExample>
+    <Code code={css} lang="css" theme={PhixLight} wrap={true}/>
+</BasicExample>

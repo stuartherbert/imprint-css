@@ -1,6 +1,11 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss" source(none);
+@import "@imprintcss/tailwind-v4";
+
+/* only scan files that hold HTML: the JSON data is full of words that look like Tailwind classes */
+@source "../**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}";
+
+/* used by the headings that Astro generates for footnotes, which are not in any file that Tailwind scans */
+@source inline("sr-only");
 
 html {
     @apply imprint-font-sans-serif imprint-fontsize-root;
@@ -53,7 +58,7 @@ table pre, table code {
 }
 
 table .cssClassname code, table .cssVarname code {
-    @apply text-imprint-blue !important;
+    @apply text-imprint-blue!;
 }
 
 table pre {
@@ -68,7 +73,7 @@ li.pagetoc {
 }
 
 li.pagetoc a {
-    @apply leading-relaxed hover:text-[--imprint-semantic-link-hover-color] !important;
+    @apply leading-relaxed! hover:text-(--imprint-semantic-link-hover-color)!;
 }
 
 li.pagetoc a.active {
@@ -240,7 +245,7 @@ nav.pagetoc-ol {
     left: 0%;
     opacity: 0;
     transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
-    @apply w-16 px-1 py-2 font-bold text-white border rounded-md bg-imprint-primary --standout-lg imprint-fontsize-brevier border-imprint-valleyssun;
+    @apply w-16 px-1 py-2 font-bold text-white border rounded-md bg-imprint-primary shadow-lg shadow-(color:--imprint-semantic-box-shadow-color) imprint-fontsize-brevier border-imprint-valleyssun;
 }
 
 .docs-color-blocks, .docs-color-blocks-2, .docs-color-blocks-2wide {
