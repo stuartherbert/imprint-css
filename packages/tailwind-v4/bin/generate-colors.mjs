@@ -50,7 +50,6 @@ const FILES = {
     flat: "flat-ui-collection.css",
     ganbaro: "ganbaro-digital-collection.css",
     imprint: "imprint-css-collection.css",
-    mam: "mam-collection.css",
     material: "material-design-collection.css",
     matmet: "material-ui-metro-collection.css",
     metro: "metro-ui-collection.css",

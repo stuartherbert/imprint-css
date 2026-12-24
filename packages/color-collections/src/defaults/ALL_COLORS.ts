@@ -38,7 +38,6 @@ import { CSS_NAMED_COLORS } from "../colors/css";
 import { FLAT_COLORS } from "../colors/flat";
 import { GANBARO_COLORS } from "../colors/ganbaro";
 import { IMPRINT_COLORS } from "../colors/imprint";
-import { MAM_COLORS } from "../colors/mam";
 import { MATERIAL_COLORS } from "../colors/material-design";
 import { MATMET_COLORS } from "../colors/material-ui-metro";
 import { METRO_COLORS } from "../colors/metro";
@@ -58,7 +57,6 @@ export const ALL_COLORS: CssColorDefinitions = {
     ...FLAT_COLORS,
     ...collectionToDefinitions(GANBARO_COLORS),
     ...IMPRINT_COLORS,
-    ...MAM_COLORS,
     ...collectionToDefinitions(MATERIAL_COLORS),
     ...MATMET_COLORS,
     ...METRO_COLORS,

@@ -12,7 +12,7 @@ All of Imprint CSS, written as Tailwind v4 CSS, with the docs data extracted fro
 - the `block` component, `imprint-inline-*`, and the `text-overflow-*` utilities
 - `imprint-article`, and the `imprint-spacing-*` and `imprint-nestedSpacingTop-*` utilities
 - all six device groups (`a` to `f`), with their `-t` and `-d` variants, and their root font sizes
-- the full rpx scale, and all 16 colour collections (2137 colours)
+- the full rpx scale, and all 15 colour collections (2123 colours)
 
 The CSS in `src/css/` is the source of truth. `@imprintcss/dev-tools` reads it to check the doc comments and to write the docs site's data collections. Nothing in the pipeline needs an LLM.
 

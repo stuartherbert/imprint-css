@@ -168,7 +168,6 @@
     --color-imprint-red: #9b2423;
     --color-imprint-green: #237f52;
     --color-imprint-blue: #005387;
-    --color-mam-midblue: #1f609e;
     --color-material-amber-100: #ffecb3;
     --color-material-indigo-300: #7986cb;
     --color-matmet-amber: #f0a30a;
@@ -567,9 +566,6 @@
   }
   .bg-indigo {
     background-color: var(--color-indigo);
-  }
-  .bg-mam-midblue {
-    background-color: var(--color-mam-midblue);
   }
   .bg-material-amber-100 {
     background-color: var(--color-material-amber-100);
