@@ -32,7 +32,7 @@
 // POSSIBILITY OF SUCH DAMAGE.
 //
 
-import { DEFAULT_DATA_PATH, HashMap, UnsupportedTypeError, recast, validate, validateObject, type AnyHashMap, type AppErrorOr, type TypeValidatorOptions } from "@safelytyped/core-types";
+import { DEFAULT_DATA_PATH, HashMap, UnsupportedTypeError, recast, validate, validateObject, validateObjectNotEmpty, type AnyHashMap, type AppErrorOr, type TypeValidatorOptions } from "@safelytyped/core-types";
 import type { CssColorPalette } from "./CssColorPalette.type";
 import { isCssColorDefinition } from "../CssColorDefinition/isCssColorDefinition";
 
@@ -46,6 +46,7 @@ export function validateCssColorPalette
 {
     return validate(input)
         .next((x) => validateObject(x, { path }))
+        .next((x) => validateObjectNotEmpty(x, { path }))
         .next((x) => validateObjectContainsColors(x, { path }))
         .value();
 }
