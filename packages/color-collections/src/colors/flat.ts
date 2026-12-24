@@ -43,7 +43,7 @@ export const FLAT_COLORS: CssColorDefinitions = {
     "flat-carrot": makeCssHexColorDefinition("#e67e22"),
     "flat-clouds": makeCssHexColorDefinition("#ecf0f1"),
     "flat-concrete": makeCssHexColorDefinition("#95a5a6"),
-    "flat-emerland": makeCssHexColorDefinition("#2ecc71"),
+    "flat-emerald": makeCssHexColorDefinition("#2ecc71"),
     "flat-greensea": makeCssHexColorDefinition("#16a085"),
     "flat-midnightblue": makeCssHexColorDefinition("#2c3e50"),
     "flat-nephritis": makeCssHexColorDefinition("#27ae60"),

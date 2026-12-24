@@ -1,74 +1,75 @@
 {
-  "name": "crayola-bdazzedblue",
-  "jsName": "CRAYOLA_BDAZZEDBLUE",
-  "title": "crayola-bdazzedblue",
+  "name": "wiki-lapislazuli",
+  "jsName": "WIKI_LAPISLAZULI",
+  "title": "wiki-lapislazuli",
   "navSection": "Colors",
   "collection": "colors",
-  "description": "Analysis of the color 'crayola-bdazzedblue'.",
+  "description": "Analysis of the color 'wiki-lapislazuli'.",
   "oklch": {
     "colorModel": "oklch",
     "colorSpace": "OKLAB",
-    "lightness": 0.460866,
-    "chroma": 0.108797,
-    "hue": 257.498369,
+    "lightness": 0.484011,
+    "chroma": 0.113079,
+    "hue": 251.433706,
     "alpha": 1
   },
   "cmyk": {
     "colorModel": "cmyk",
     "colorSpace": "CMYK",
-    "cyan": 69,
-    "magenta": 41,
+    "cyan": 76,
+    "magenta": 38,
     "yellow": 0,
-    "key": 42
+    "key": 39
   },
   "hsl": {
     "colorModel": "hsl",
     "colorSpace": "sRGB",
-    "hue": 215,
-    "saturation": 53,
+    "hue": 210,
+    "saturation": 61,
     "luminosity": 38,
     "alpha": 1
   },
   "hsv": {
     "colorModel": "hsv",
     "colorSpace": "sRGB",
-    "hue": 215,
-    "saturation": 69,
-    "value": 58,
+    "hue": 210,
+    "saturation": 76,
+    "value": 61,
     "alpha": 1
   },
   "hwb": {
     "colorModel": "hwb",
     "colorSpace": "sRGB",
-    "hue": 215,
-    "whiteness": 18,
-    "blackness": 42,
+    "hue": 210,
+    "whiteness": 15,
+    "blackness": 39,
     "alpha": 1
   },
   "rgb": {
     "colorModel": "rgb",
     "colorSpace": "sRGB",
-    "red": 46,
-    "green": 88,
-    "blue": 148,
+    "red": 38,
+    "green": 97,
+    "blue": 156,
     "alpha": 1
   },
-  "definition": "#2e5894",
-  "hex": "#2e5894",
+  "definition": "#26619c",
+  "hex": "#26619c",
   "general": {
     "hues": [
+      "cyan",
       "azure"
     ],
     "tonality": "dark",
     "isDark": true,
     "isMidtone": false,
     "isLight": false,
-    "luma": 82.282,
-    "relativeLuminance": 0.096
+    "luma": 86.085,
+    "relativeLuminance": 0.113
   },
   "pairedWithLightColor": {
     "clearContrast": true,
-    "contrastRatio": 6.6,
+    "contrastRatio": 5.9,
     "wcagContrast": {
       "A_normal": true,
       "AA_normal": true,
@@ -88,7 +89,7 @@
   },
   "pairedWithDarkColor": {
     "clearContrast": false,
-    "contrastRatio": 2.2,
+    "contrastRatio": 2.4,
     "wcagContrast": {
       "A_normal": false,
       "AA_normal": false,

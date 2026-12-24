@@ -58,7 +58,7 @@ export const APPLE_COLORS: CssColorDefinitions = {
     "apple-lemon": makeCssHexColorDefinition("#ff0"),
     "apple-licorice": makeCssHexColorDefinition("#000"),
     "apple-lime": makeCssHexColorDefinition("#80ff00"),
-    "apple-magento": makeCssHexColorDefinition("#f0f"),
+    "apple-magenta": makeCssHexColorDefinition("#f0f"),
     "apple-magnesium": makeCssHexColorDefinition("#b3b3b3"),
     "apple-maraschino": makeCssHexColorDefinition("#f00"),
     "apple-maroon": makeCssHexColorDefinition("#800040"),

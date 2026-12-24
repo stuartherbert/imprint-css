@@ -1,75 +1,76 @@
 {
-  "name": "wiki-lapislazulu",
-  "jsName": "WIKI_LAPISLAZULU",
-  "title": "wiki-lapislazulu",
+  "name": "wiki-cobaltviolet",
+  "jsName": "WIKI_COBALTVIOLET",
+  "title": "wiki-cobaltviolet",
   "navSection": "Colors",
   "collection": "colors",
-  "description": "Analysis of the color 'wiki-lapislazulu'.",
+  "description": "Analysis of the color 'wiki-cobaltviolet'.",
   "oklch": {
     "colorModel": "oklch",
     "colorSpace": "OKLAB",
-    "lightness": 0.484011,
-    "chroma": 0.113079,
-    "hue": 251.433706,
+    "lightness": 0.521242,
+    "chroma": 0.136766,
+    "hue": 329.251305,
     "alpha": 1
   },
   "cmyk": {
     "colorModel": "cmyk",
     "colorSpace": "CMYK",
-    "cyan": 76,
-    "magenta": 38,
-    "yellow": 0,
-    "key": 39
+    "cyan": 0,
+    "magenta": 51,
+    "yellow": 3,
+    "key": 42
   },
   "hsl": {
     "colorModel": "hsl",
     "colorSpace": "sRGB",
-    "hue": 210,
-    "saturation": 61,
-    "luminosity": 38,
+    "hue": 303,
+    "saturation": 34,
+    "luminosity": 43,
     "alpha": 1
   },
   "hsv": {
     "colorModel": "hsv",
     "colorSpace": "sRGB",
-    "hue": 210,
-    "saturation": 76,
-    "value": 61,
+    "hue": 303,
+    "saturation": 51,
+    "value": 58,
     "alpha": 1
   },
   "hwb": {
     "colorModel": "hwb",
     "colorSpace": "sRGB",
-    "hue": 210,
-    "whiteness": 15,
-    "blackness": 39,
+    "hue": 303,
+    "whiteness": 28,
+    "blackness": 42,
     "alpha": 1
   },
   "rgb": {
     "colorModel": "rgb",
     "colorSpace": "sRGB",
-    "red": 38,
-    "green": 97,
-    "blue": 156,
+    "red": 147,
+    "green": 72,
+    "blue": 143,
     "alpha": 1
   },
-  "definition": "#26619c",
-  "hex": "#26619c",
+  "definition": "#93488f",
+  "hex": "#93488f",
   "general": {
     "hues": [
-      "cyan",
-      "azure"
+      "magenta",
+      "fuchsia",
+      "purple"
     ],
     "tonality": "dark",
     "isDark": true,
     "isMidtone": false,
     "isLight": false,
-    "luma": 86.085,
-    "relativeLuminance": 0.113
+    "luma": 102.519,
+    "relativeLuminance": 0.128
   },
   "pairedWithLightColor": {
     "clearContrast": true,
-    "contrastRatio": 5.9,
+    "contrastRatio": 5.4,
     "wcagContrast": {
       "A_normal": true,
       "AA_normal": true,
@@ -89,7 +90,7 @@
   },
   "pairedWithDarkColor": {
     "clearContrast": false,
-    "contrastRatio": 2.4,
+    "contrastRatio": 2.7,
     "wcagContrast": {
       "A_normal": false,
       "AA_normal": false,
