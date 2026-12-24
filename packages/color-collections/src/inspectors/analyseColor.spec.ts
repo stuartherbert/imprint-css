@@ -97,4 +97,150 @@ describe("analyseColor", () => {
             });
         });
     });
+
+    describe("recommendedForHeadings", () => {
+        it("recommends a color for headings if it is dark, and has a contrast ratio of at least 4.5:1", () => {
+            // ----------------------------------------------------------------
+            // explain your test
+
+            // this test proves that analyseColor() follows the rule for
+            // heading text in the footnotes of the docs' color pages
+
+            // ----------------------------------------------------------------
+            // setup your test
+
+            const analyses = Object.entries(ALL_COLORS).map(([ name, definition ]) => ({
+                name,
+                analysis: analyseColor(makeCssColor(definition)),
+            }));
+
+            // ----------------------------------------------------------------
+            // perform the change
+
+            const wrongColors = analyses
+                .filter(({ analysis }) => {
+                    const { contrastRatio, recommendedForHeadings } = analysis.pairedWithLightColor;
+                    return recommendedForHeadings !== (contrastRatio >= 4.5 && analysis.general.isDark);
+                })
+                .map(({ name }) => name);
+
+            // ----------------------------------------------------------------
+            // test the results
+
+            expect(wrongColors).eqls([]);
+        });
+
+        it("checks the color's own tone, whatever the default colors are", () => {
+            // ----------------------------------------------------------------
+            // explain your test
+
+            // this test proves that a light color is never recommended for
+            // headings, even if the caller swaps the default colors
+
+            // ----------------------------------------------------------------
+            // setup your test
+
+            const swappedDefaults = { defaultFg: DEFAULT_BG, defaultBg: DEFAULT_FG };
+
+            // ----------------------------------------------------------------
+            // perform the change
+
+            const actualValue = analyseColor(makeCssColor("#ffffff"), swappedDefaults);
+
+            // ----------------------------------------------------------------
+            // test the results
+
+            expect(actualValue.pairedWithLightColor.recommendedForHeadings).equals(false);
+        });
+    });
+
+    describe("recommendedForBodyContent", () => {
+        it("recommends a color for body text if it is dark, and has a contrast ratio of at least 7:1", () => {
+            // ----------------------------------------------------------------
+            // explain your test
+
+            // this test proves that analyseColor() follows the rule for
+            // body content text in the footnotes of the docs' color pages
+
+            // ----------------------------------------------------------------
+            // setup your test
+
+            const analyses = Object.entries(ALL_COLORS).map(([ name, definition ]) => ({
+                name,
+                analysis: analyseColor(makeCssColor(definition)),
+            }));
+
+            // ----------------------------------------------------------------
+            // perform the change
+
+            const wrongColors = analyses
+                .filter(({ analysis }) => {
+                    const { contrastRatio, recommendedForBodyContent } = analysis.pairedWithLightColor;
+                    return recommendedForBodyContent !== (contrastRatio >= 7 && analysis.general.isDark);
+                })
+                .map(({ name }) => name);
+
+            // ----------------------------------------------------------------
+            // test the results
+
+            expect(wrongColors).eqls([]);
+        });
+
+        it("recommends a color for page backgrounds if it is light, and has a contrast ratio of at least 7:1", () => {
+            // ----------------------------------------------------------------
+            // explain your test
+
+            // this test proves that analyseColor() follows the rule for
+            // page background colors in the footnotes of the docs' color pages
+
+            // ----------------------------------------------------------------
+            // setup your test
+
+            const analyses = Object.entries(ALL_COLORS).map(([ name, definition ]) => ({
+                name,
+                analysis: analyseColor(makeCssColor(definition)),
+            }));
+
+            // ----------------------------------------------------------------
+            // perform the change
+
+            const wrongColors = analyses
+                .filter(({ analysis }) => {
+                    const { contrastRatio, recommendedForBodyContent } = analysis.pairedWithDarkColor;
+                    return recommendedForBodyContent !== (contrastRatio >= 7 && analysis.general.isLight);
+                })
+                .map(({ name }) => name);
+
+            // ----------------------------------------------------------------
+            // test the results
+
+            expect(wrongColors).eqls([]);
+        });
+
+        it("checks the color's own tone, whatever the default colors are", () => {
+            // ----------------------------------------------------------------
+            // explain your test
+
+            // this test proves that a light color is never recommended for
+            // body text, and a dark color is never recommended for page
+            // backgrounds, even if the caller swaps the default colors
+
+            // ----------------------------------------------------------------
+            // setup your test
+
+            const swappedDefaults = { defaultFg: DEFAULT_BG, defaultBg: DEFAULT_FG };
+
+            // ----------------------------------------------------------------
+            // perform the change
+
+            const lightColor = analyseColor(makeCssColor("#ffffff"), swappedDefaults);
+            const darkColor = analyseColor(makeCssColor("#000000"), swappedDefaults);
+
+            // ----------------------------------------------------------------
+            // test the results
+
+            expect(lightColor.pairedWithLightColor.recommendedForBodyContent).equals(false);
+            expect(darkColor.pairedWithDarkColor.recommendedForBodyContent).equals(false);
+        });
+    });
 });
