@@ -107,7 +107,7 @@
     "passableForUi": false
   },
   "pairings": {
-    "background": "#222222",
-    "foreground": "#f6f6f6"
+    "background": "#f6f6f6",
+    "foreground": "#222222"
   }
 }

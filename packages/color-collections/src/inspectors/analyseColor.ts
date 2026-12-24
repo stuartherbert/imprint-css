@@ -100,7 +100,8 @@ export function analyseColor(
     retval.pairedWithDarkColor.passableForBodyContent = (retval.pairedWithDarkColor.wcagContrast.AA_normal && retval.pairedWithDarkColor.clearContrast && !retval.general.isMidtone);
     retval.pairedWithDarkColor.passableForUi = (retval.pairedWithDarkColor.wcagContrast.AA_ui && retval.pairedWithDarkColor.clearContrast && !retval.general.isMidtone);
 
-    if (retval.general.luma > (255/2)) {
+    // a light or midtone color needs a dark partner
+    if (!retval.general.isDark) {
         retval.pairings.background = defaultFg.hex;
         retval.pairings.foreground = defaultBg.hex;
     }
