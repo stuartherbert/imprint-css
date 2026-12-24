@@ -58,7 +58,7 @@ export function paletteToDefinitions(
 function buildColorName(prefix: string, suffix: string)
 {
     if (suffix === "DEFAULT") {
-        return prefix;
+        return prefix.toLowerCase();
     }
 
     return [prefix, suffix].join("-").toLowerCase();
