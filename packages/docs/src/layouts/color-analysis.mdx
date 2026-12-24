@@ -23,7 +23,7 @@ import PhixLight from "../../phix-light.json";
 <Callout icon="info">
     This page is auto-generated from the CSS definition of <code>{colorDetails.data.name}</code>.
 
-    If you're curious to learn more, the data comes from the <code>analyseColor()</code> function in our Javascript package <ExternalLink name="NPMJS @imprintcss/color-collections" text="@imprint-css/color-collections"/>.
+    If you're curious to learn more, the data comes from the <code>analyseColor()</code> function in our Javascript package <ExternalLink name="NPMJS @imprintcss/color-collections" text="@imprintcss/color-collections"/>.
 </Callout>
 
 ## At A Glance
@@ -186,7 +186,7 @@ Just remember to [install Imprint CSS](/getting-started) first!
 
 #### Import Directly Into Your Project
 
-Do you want to use this color, but you're not using Tailwind CSS? You can import it directly from our <ExternalLink name="NPMJS @imprintcss/color-collections" text="@imprint-css/color-collections"/> Javascript package:
+Do you want to use this color, but you're not using Tailwind CSS? You can import it directly from our <ExternalLink name="NPMJS @imprintcss/color-collections" text="@imprintcss/color-collections"/> Javascript package:
 
 <BasicExample>
     <ExpandVars $colorName={colorDetails.data.jsName} $colorValue={colorDetails.data.definition}>
@@ -203,7 +203,7 @@ If you need to pass colors around as input parameters or return values in Typesc
 
 <BasicExample>
     ```typescript
-    import type { `CssColorDefinition` } from "@imprintcss/color-collections";
+    import type { CssColorDefinition } from "@imprintcss/color-collections";
 
     function processColor(input: CssColorDefinition) {
         // ... do something here
@@ -225,11 +225,11 @@ If you wish to manipulate / transform this color, use our <ExternalLink name="NP
 
         // creates a `CssColor` object
         const colorObj = makeCssColor($colorName);
-        console.log(colorObj.hex());
+        console.log(colorObj.hex);
 
         // convert to HSL to get saturation value
-        const hslColor = colorObj.hsl();
-        console.log(hslColor.saturation());
+        const hslColor = colorObj.hsl;
+        console.log(hslColor.saturation);
         ```
     </ExpandVars>
 </BasicExample>
