@@ -2,7 +2,7 @@
 
 ## Copyright Notice
 
-Copyright (c) 2024-present, Ganbaro Digital Ltd.
+Copyright (c) 2023-present Ganbaro Digital Ltd
 All rights reserved.
 
 ## License Terms

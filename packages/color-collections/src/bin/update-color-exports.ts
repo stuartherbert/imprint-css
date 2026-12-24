@@ -1,5 +1,5 @@
 //
-// Copyright (c) 2025-present Ganbaro Digital Ltd
+// Copyright (c) 2023-present Ganbaro Digital Ltd
 // All rights reserved.
 //
 // Redistribution and use in source and binary forms, with or without
@@ -69,7 +69,7 @@ HashMap.keys(ALL_COLORS).forEach(
 writeFile(
     "./src/colors/exports.ts",
     `//
-// Copyright (c) 2025-present Ganbaro Digital Ltd
+// Copyright (c) 2023-present Ganbaro Digital Ltd
 // All rights reserved.
 //
 // Redistribution and use in source and binary forms, with or without

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
+/* Copyright (c) 2023-present Ganbaro Digital Ltd. BSD-3-Clause licensed: see LICENSE.md */
 
 /* There are no rules here: `table-unstyled` works by stopping the other table styles from applying. Their selectors, in
    modern-table.css and grid-table.css, skip:
