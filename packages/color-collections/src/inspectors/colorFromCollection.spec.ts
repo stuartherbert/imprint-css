@@ -34,7 +34,14 @@
 
 import { describe } from "mocha";
 import { ALL_COLORS } from "../defaults/ALL_COLORS";
-import { BOOTSTRAP_COLORS, colorFromCollection, GANBARO_COLORS } from "@imprintcss/color-collections";
+import {
+    ALL_COLOR_COLLECTIONS,
+    BOOTSTRAP_COLORS,
+    collectionToDefinitions,
+    colorFromCollection,
+    GANBARO_COLORS,
+    UnknownColorError,
+} from "@imprintcss/color-collections";
 import { expect } from "chai";
 import { mustBeCssColorPalette } from "../types/CssColorPalette/mustBeCssColorPalette";
 
@@ -139,5 +146,55 @@ describe("colorFromCollection", () => {
 
         expect(actualValue).is.not.undefined;
         expect(actualValue).eqls(expectedValue);
+    });
+
+    Object.entries(ALL_COLOR_COLLECTIONS).forEach(([ name, collection ]) => {
+        it("can retrieve every published color from the " + name + " collection", () => {
+            // ----------------------------------------------------------------
+            // explain your test
+
+            // this test proves that the collection's own keys match the
+            // published names of its colors, which are always in lower case
+
+            // ----------------------------------------------------------------
+            // setup your test
+
+            const expectedValue = collectionToDefinitions(collection);
+
+            // ----------------------------------------------------------------
+            // perform the change
+
+            const actualValue = Object.fromEntries(
+                Object.keys(expectedValue).map((colorName) => [
+                    colorName,
+                    colorFromCollection(colorName, { collection, onError: () => "not found" as never }),
+                ])
+            );
+
+            // ----------------------------------------------------------------
+            // test the results
+
+            expect(actualValue).eqls(expectedValue);
+        });
+    });
+
+    [ "ganbaro", "ganbaro-blue-101", "no-such-color" ].forEach((colorName) => {
+        it("rejects an unknown color: " + colorName, () => {
+            // ----------------------------------------------------------------
+            // explain your test
+
+            // this test proves that colorFromCollection() throws an error
+            // when the collection does not have the color
+
+            // ----------------------------------------------------------------
+            // perform the change
+
+            const perform = () => colorFromCollection(colorName, { collection: GANBARO_COLORS });
+
+            // ----------------------------------------------------------------
+            // test the results
+
+            expect(perform).to.throw(UnknownColorError);
+        });
     });
 });
