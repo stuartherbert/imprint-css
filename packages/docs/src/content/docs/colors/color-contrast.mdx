@@ -55,7 +55,7 @@ Most color pairs aren't total opposites though, and that's why we need a way of 
 
 Why do we need this accessibility data?
 
-### It's Obvious That Some Color Pairs Are Not Accessibile
+### It's Obvious That Some Color Pairs Are Not Accessible
 
 With some color pairs (such as <ColorLink colorName="imprint-valleyssun"/> and <ColorLink colorName="imprint-inversion"/>), we can immediately see that it's far too difficult for anyone to read text using those colors.
 
@@ -64,7 +64,7 @@ With some color pairs (such as <ColorLink colorName="imprint-valleyssun"/> and <
 
 It doesn't matter which one we use as the background and which one we use as the text color. Neither of them can stand out against the other. These two colors are simply too similar to each other.
 
-What about color pairs that fall somewhere inbetween total opposites and those that are very similar? That's where we need accessibility date the most, because it gets a lot more difficult to tell what's accessible and what is not just by looking.
+What about color pairs that fall somewhere in between total opposites and those that are very similar? That's where we need accessibility data the most, because it gets a lot more difficult to tell what's accessible and what is not just by looking.
 
 ### Some Color Pairs Look Accessible ... But Aren't
 
@@ -109,7 +109,7 @@ On top of that, we also need to consider other things like:
 
 and so on.
 
-There's also a range of issues that can affect the reader's vision. You might be aware of color-blindness (where people cannot tell colors apart). Another one is partial-sightedness (due to retinal tears, scaring, macular holes, macular degeneration, onset of cataracts, or simply getting older).
+There's also a range of issues that can affect the reader's vision. You might be aware of color-blindness (where people cannot tell colors apart). Another one is partial-sightedness (due to retinal tears, scarring, macular holes, macular degeneration, onset of cataracts, or simply getting older).
 
 But did you know that common conditions such as dyslexia also affect how accessible color pairs are?
 
@@ -146,7 +146,7 @@ The result is a _contrast ratio_. It can go from 1:1 (using the same color for f
 
 ### Compliance Levels
 
-To be accessible, color pairs must meet the success critera for either **level AA** or **level AAA**.
+To be accessible, color pairs must meet the success criteria for either **level AA** or **level AAA**.
 
 * **AA** is the minimum level where a pair of colors are considered accessible, and
 * **AAA** is the most accessible (aka enhanced contrast).
@@ -171,7 +171,7 @@ Why are there different standards for different elements? It's all down to chara
 
 Large text and bold text are both wider, giving the reader more of each letter to look at. With more pixels side-by-side, it's easier for the human eye to spot large / bold text against its background.
 
-Body text tends to be thinner, with a lot less solid pixels. A larger proportion of each letter is actually made of up the fuzzy anti-aliasing that's used to make characters appear smoother. As a result, letter edges on body text have to appear sharper if they are to stand out against the background color.
+Body text tends to be thinner, with a lot less solid pixels. A larger proportion of each letter is actually made up of the fuzzy anti-aliasing that's used to make characters appear smoother. As a result, letter edges on body text have to appear sharper if they are to stand out against the background color.
 
 ### Things That Fall Outside The Scope Of The WCAG On Color Contrast
 
@@ -215,7 +215,7 @@ But once you've got it, keep that attention by making it easy for all of your re
 
 Times have changed. What was once voluntary is becoming a legal requirement.
 
-* From 28th June 2025, if your website or web-based application is used by people in the European Union, your site has be WCAG 2.1 AA-compliant.
+* From 28th June 2025, if your website or web-based application is used by people in the European Union, your site has to be WCAG 2.1 AA-compliant.
 * If your website or web-based application is used by people in the USA, your site may need to be WCAG 2.1 AA-compliant. Federal law mandates this for local governments (plus their agencies and funded projects), along with "places of public accommodations" (retailers, doctors, malls, restaurants, hotels, and ski resorts). Some states (e.g. California and New York State) may have local laws that mandate this for a wider-range of commercial organisations.
 
 Web accessibility laws do not cover as many organisations as data privacy laws (such as GDPR) do. Even so, it makes sense to comply with these laws today, even if the laws don't apply to you and/or your work at the moment.
@@ -243,13 +243,13 @@ The WCAG _contrast ratio_ formula divides the _perceived brightness_ of a pair o
 
 _Perceived brightness_ uses the formula for _relative luminance_, originally published in <ExternalLink name="IEC 61966-2-1"/>. This formula determines the perceived brightness of an individual color in the sRGB color space.
 
-As long as the two colors have _relative luminance_ values that are sufficently different (i.e, they're above the contrast ratio threshold in the WCAG), they're considered to be accessible.
+As long as the two colors have _relative luminance_ values that are sufficiently different (i.e, they're above the contrast ratio threshold in the WCAG), they're considered to be accessible.
 
 ### What Is The Problem With The Contrast Ratio Formula?
 
 The fundamental problem with the WCAG _contrast ratio_ formula is that it only really describes color properties in ideal lab conditions.
 
-It doesn't take into account how colors appear under real-world conditions, and relies on the choice of contrast ratio thresholds to account for visual impariments.
+It doesn't take into account how colors appear under real-world conditions, and relies on the choice of contrast ratio thresholds to account for visual impairments.
 
 It also doesn't take into account modern understanding of human color perception.
 
@@ -298,7 +298,7 @@ There's a few options available to anyone who is selecting color pairs to use.
 
 We think there's an easier way.
 
-Remember Andrew Morton's criticism that the WCAG 2.2 _contrast ratio_ formula doesn't take midtone colors properly into account? (Btw, Andrew is also the author of APCA.)
+Remember Andrew Somers' criticism that the WCAG 2.2 _contrast ratio_ formula doesn't take midtone colors properly into account? (Btw, Andrew is also the author of APCA.)
 
 What if we identify those problematic midtone colors and simply don't use them in our color pairs?
 
@@ -339,7 +339,7 @@ The luma value is the Y component of the <ExternalLink name="YIQ Color Space" te
 
 Luma itself doesn't take human-perception of midtone colors into account, but it doesn't have to. That's the job of our classification.
 
-In general, humans perceive differences between two light colors apart a lot easier than the differences between two dark colors. To account for that, midtones don't fall bang in the middle on the luma range.
+In general, humans perceive differences between two light colors a lot easier than the differences between two dark colors. To account for that, midtones don't fall bang in the middle on the luma range.
 
 We may adjust the midtone range in future releases, based on feedback and once the W3C has published the research underpinning WCAG 3.0.
 
