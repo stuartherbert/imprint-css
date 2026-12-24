@@ -34,7 +34,7 @@
 
 /**
  * toExportName() transforms the given `colorName` (e.g. `imprint-blackgold`)
- * to its Javascript package export name (e.g. `imprint_nero`)
+ * to its Javascript package export name (e.g. `IMPRINT_BLACKGOLD`)
  *
  * @param colorName
  * @returns

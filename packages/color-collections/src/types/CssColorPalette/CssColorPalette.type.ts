@@ -46,7 +46,8 @@ import type { CssColorDefinition } from "../CssColorDefinition/CssColorDefinitio
  */
 export type CssColorPalette = HashMap<CssColorDefinition> & {
     /**
-     * SOMETHING HERE
+     * DEFAULT is the color you get when you use the palette's name
+     * without naming a shade.
      */
     DEFAULT?: CssColorDefinition;
 };

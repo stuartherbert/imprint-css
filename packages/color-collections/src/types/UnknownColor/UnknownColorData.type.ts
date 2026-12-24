@@ -39,7 +39,7 @@ export type UnknownColorData = ExtraPublicData & {
         /**
          * `dataPath` is your location in the data structure that you're
          * attempting to extract a shade from. Use {@link DEFAULT_DATA_PATH}
-         * if you are no inside a nested structure.
+         * if you are not inside a nested structure.
          */
         dataPath: DataPath;
 
