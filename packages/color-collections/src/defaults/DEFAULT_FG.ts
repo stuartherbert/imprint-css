@@ -42,4 +42,3 @@ export const DEFAULT_FG = makeCssColor(
         { collection: IMPRINT_COLORS }
     )
 );
-console.log(DEFAULT_FG);
