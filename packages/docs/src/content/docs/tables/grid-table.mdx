@@ -192,6 +192,42 @@ This is a basic table with minimal content.
     </tbody>
 </table>
 
+### Table With Row Headers (Striped)
+
+This table uses `<th>` for the first cell of every row, with the `table--striped-even` modifier class added:
+
+<table class="table-grid table--striped-even">
+    <thead>
+        <tr>
+            <th>Column 1</th>
+            <th>Column 2</th>
+            <th>Column 3</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Row 1</th>
+            <td>Row 1, column 2</td>
+            <td>Row 1, column 3</td>
+        </tr>
+        <tr>
+            <th>Row 2</th>
+            <td>Row 2, column 2</td>
+            <td>Row 2, column 3</td>
+        </tr>
+        <tr>
+            <th>Row 3</th>
+            <td>Row 3, column 2</td>
+            <td>Row 3, column 3</td>
+        </tr>
+        <tr>
+            <th>Row 4</th>
+            <td>Row 4, column 2</td>
+            <td>Row 4, column 3</td>
+        </tr>
+    </tbody>
+</table>
+
 ### Tables With Semantic Modifiers
 
 Table with `--imprint-primary` class applied.
@@ -732,6 +768,76 @@ Table with `--imprint-disabled table--striped-even` class applied.
         </tr>
         <tr>
             <td>Row 4, column 1</td>
+            <td>Row 4, column 2</td>
+            <td>Row 4, column 3</td>
+        </tr>
+    </tbody>
+</table>
+
+### Tables With Row Headers And Semantic Modifiers
+
+Table with row headers, and the `--imprint-faded` class applied.
+
+<table class="table-grid --imprint-faded">
+    <thead>
+        <tr>
+            <th>Column 1</th>
+            <th>Column 2</th>
+            <th>Column 3</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Row 1</th>
+            <td>Row 1, column 2</td>
+            <td>Row 1, column 3</td>
+        </tr>
+        <tr>
+            <th>Row 2</th>
+            <td>Row 2, column 2</td>
+            <td>Row 2, column 3</td>
+        </tr>
+        <tr>
+            <th>Row 3</th>
+            <td>Row 3, column 2</td>
+            <td>Row 3, column 3</td>
+        </tr>
+        <tr>
+            <th>Row 4</th>
+            <td>Row 4, column 2</td>
+            <td>Row 4, column 3</td>
+        </tr>
+    </tbody>
+</table>
+
+Table with row headers, and the `--imprint-disabled` class applied.
+
+<table class="table-grid --imprint-disabled">
+    <thead>
+        <tr>
+            <th>Column 1</th>
+            <th>Column 2</th>
+            <th>Column 3</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Row 1</th>
+            <td>Row 1, column 2</td>
+            <td>Row 1, column 3</td>
+        </tr>
+        <tr>
+            <th>Row 2</th>
+            <td>Row 2, column 2</td>
+            <td>Row 2, column 3</td>
+        </tr>
+        <tr>
+            <th>Row 3</th>
+            <td>Row 3, column 2</td>
+            <td>Row 3, column 3</td>
+        </tr>
+        <tr>
+            <th>Row 4</th>
             <td>Row 4, column 2</td>
             <td>Row 4, column 3</td>
         </tr>
