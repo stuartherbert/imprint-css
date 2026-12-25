@@ -30,9 +30,7 @@
             "value": "var(--spacing-40rpx)"
         }
     ],
-    "usedByClasses": [
-        "p--leader"
-    ],
+    "usedByClasses": [],
     "usedByElements": [
         "h4"
     ]

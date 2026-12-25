@@ -15,14 +15,14 @@
      * paragraph styles for introductions, abstracts and keyword lists
      *
      * @elements paragraph-styles
-     * @class p--leader Makes an opening paragraph larger, to lead the reader
-     * into your content.
+     * @class p--leader Makes an opening paragraph bold, to lead the reader into
+     * your content. Uses the `pica` type size.
      * @class p--abstract Styles a paragraph as the abstract of a paper: in
      * italics, with its first line indented.
      * @class p--keywords Styles a paragraph as a list of keywords, in italics.
      */
     :where(.imprint-modern) p.p--leader {
-        @apply imprint-block-greatprimer text-imprint-castiron;
+        @apply imprint-block-pica font-bold;
     }
 
     :where(.imprint-modern) p.p--abstract {

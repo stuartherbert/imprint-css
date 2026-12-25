@@ -1432,9 +1432,10 @@
     line-height: var(--text-bodycopy--line-height);
   }
   :where(.imprint-modern) p.p--leader {
-    font-size: var(--text-greatprimer);
-    line-height: var(--text-greatprimer--line-height);
-    color: var(--color-imprint-castiron);
+    font-size: var(--text-pica);
+    line-height: var(--text-pica--line-height);
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
   }
   :where(.imprint-modern) p.p--abstract {
     text-indent: 2em;
