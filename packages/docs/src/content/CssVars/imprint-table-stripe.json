@@ -1,6 +1,6 @@
 {
     "name": "--imprint-table-stripe",
-    "description": "backgroup color of striped elements",
+    "description": "background color of striped elements",
     "type": "color",
     "value": "var(--color-imprint-shadedgray)",
     "resolvedValue": "#ededed",

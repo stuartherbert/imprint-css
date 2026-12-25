@@ -5,14 +5,14 @@
 @layer base {
     :root {
         /**
-         * spacing between table cell contents and borders
+         * vertical whitespace above tables
          *
          * @type size
          */
         --imprint-prose-table-spacing: 1.5rem;
 
         /**
-         * backgroup color of striped elements
+         * background color of striped elements
          *
          * @type color
          */
