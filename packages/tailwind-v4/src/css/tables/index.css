@@ -12,6 +12,13 @@
         --imprint-prose-table-spacing: 1.5rem;
 
         /**
+         * spacing between table cell contents and borders
+         *
+         * @type size
+         */
+        --imprint-table-cell-padding: 0.5rem;
+
+        /**
          * background color of striped elements
          *
          * @type color

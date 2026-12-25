@@ -1717,6 +1717,7 @@
   }
   :root {
     --imprint-prose-table-spacing: 1.5rem;
+    --imprint-table-cell-padding: 0.5rem;
     --imprint-table-stripe: var(--color-imprint-shadedgray);
     --imprint-table-border-outer-width: var(--imprint-border-outer-width);
     --imprint-table-border-inner-width: var(--imprint-border-inner-width);
@@ -1736,7 +1737,7 @@
     thead {
       border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
       th {
-        padding: calc(var(--spacing) * 2);
+        padding: var(--imprint-table-cell-padding);
         text-align: left;
         vertical-align: bottom;
         font-weight: bold;
@@ -1748,7 +1749,7 @@
     }
     tbody {
       th {
-        padding: calc(var(--spacing) * 2);
+        padding: var(--imprint-table-cell-padding);
         text-align: left;
         vertical-align: top;
         font-weight: bold;
@@ -1762,7 +1763,7 @@
         border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
       }
       td {
-        padding: calc(var(--spacing) * 2);
+        padding: var(--imprint-table-cell-padding);
         border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
         vertical-align: top;
         background-color: var(--imprint-semantic-content-background-color);
@@ -1773,7 +1774,7 @@
       border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
     }
     tfoot td {
-      padding: calc(var(--spacing) * 2);
+      padding: var(--imprint-table-cell-padding);
       border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
       font-weight: bold;
     }
@@ -1807,7 +1808,7 @@
       text-align: start;
     }
     th, td {
-      padding: calc(var(--spacing) * 2);
+      padding: var(--imprint-table-cell-padding);
     }
     td {
       vertical-align: top;

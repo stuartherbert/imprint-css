@@ -53,7 +53,7 @@
         }
 
         th, td {
-            @apply p-2;
+            padding: var(--imprint-table-cell-padding);
         }
 
         td {

@@ -1,0 +1,26 @@
+{
+    "name": "--imprint-table-cell-padding",
+    "description": "spacing between table cell contents and borders",
+    "type": "size",
+    "value": "0.5rem",
+    "resolvedValue": "0.5rem",
+    "order": 2,
+    "docsPage": "tables",
+    "usedOnPages": [
+        "tables/grid-table",
+        "tables/modern-table"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "table-grid",
+        "table-modern"
+    ],
+    "setByClasses": [],
+    "usedByElements": [
+        "table"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

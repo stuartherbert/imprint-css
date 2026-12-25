@@ -27,7 +27,7 @@
             border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
 
             th {
-                @apply p-2;
+                padding: var(--imprint-table-cell-padding);
                 text-align: left;
                 vertical-align: bottom;
                 font-weight: bold;
@@ -40,7 +40,7 @@
 
         tbody {
             th {
-                @apply p-2;
+                padding: var(--imprint-table-cell-padding);
                 text-align: left;
                 vertical-align: top;
                 font-weight: bold;
@@ -57,7 +57,7 @@
             }
 
             td {
-                @apply p-2;
+                padding: var(--imprint-table-cell-padding);
                 border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
                 vertical-align: top;
                 background-color: var(--imprint-semantic-content-background-color);
@@ -70,7 +70,7 @@
         }
 
         tfoot td {
-            @apply p-2;
+            padding: var(--imprint-table-cell-padding);
             border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
             font-weight: bold;
         }
