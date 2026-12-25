@@ -8,7 +8,7 @@
     "modifiers": [],
     "rules": [
         {
-            "css": "table.table--striped-even tbody tr:nth-child(even) td,\n.table--striped-even table tbody tr:nth-child(even) td {\n    background-color: var(--imprint-semantic-stripe-background-color);\n    color: var(--imprint-semantic-stripe-color);\n}"
+            "css": "table.table--striped-even tbody tr:nth-child(even) :is(th, td),\n.table--striped-even table tbody tr:nth-child(even) :is(th, td) {\n    background-color: var(--imprint-semantic-stripe-background-color);\n    color: var(--imprint-semantic-stripe-color);\n}"
         }
     ],
     "members": [],

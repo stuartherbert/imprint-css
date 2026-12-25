@@ -8,7 +8,7 @@
     "modifiers": [],
     "rules": [
         {
-            "css": "table.table--striped-odd tbody tr:nth-child(odd) td,\n.table--striped-odd table tbody tr:nth-child(odd) td {\n    background-color: var(--imprint-semantic-stripe-background-color);\n    color: var(--imprint-semantic-stripe-color);\n}"
+            "css": "table.table--striped-odd tbody tr:nth-child(odd) :is(th, td),\n.table--striped-odd table tbody tr:nth-child(odd) :is(th, td) {\n    background-color: var(--imprint-semantic-stripe-background-color);\n    color: var(--imprint-semantic-stripe-color);\n}"
         }
     ],
     "members": [],
