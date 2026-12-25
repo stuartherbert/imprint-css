@@ -1726,7 +1726,7 @@
   table.table-grid, .table-grid table:not(:where(.table-unstyled, .table-grid .table-unstyled *)) {
     border-collapse: collapse;
     margin: 0;
-    margin-top: var(--imprint-prose-spacing);
+    margin-top: var(--imprint-prose-table-spacing);
     width: 100%;
     border: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
     thead {

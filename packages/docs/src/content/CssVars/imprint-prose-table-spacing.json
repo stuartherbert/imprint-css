@@ -7,11 +7,13 @@
     "order": 1,
     "docsPage": "tables",
     "usedOnPages": [
+        "tables/grid-table",
         "tables/modern-table"
     ],
     "usesVars": [],
     "usedByVars": [],
     "usedByClasses": [
+        "table-grid",
         "table-modern"
     ],
     "setByClasses": [],

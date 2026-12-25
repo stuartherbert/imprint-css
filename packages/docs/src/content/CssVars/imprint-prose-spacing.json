@@ -10,8 +10,7 @@
         "modern-typography/blockquotes",
         "modern-typography/lists",
         "modern-typography/text-flow",
-        "style-mods/block-styling",
-        "tables/grid-table"
+        "style-mods/block-styling"
     ],
     "usesVars": [],
     "usedByVars": [],
@@ -19,8 +18,7 @@
         "imprint-inner",
         "imprint-ol",
         "imprint-prose",
-        "imprint-ul",
-        "table-grid"
+        "imprint-ul"
     ],
     "setByClasses": [],
     "usedByElements": [
