@@ -1773,10 +1773,15 @@
     tbody + tfoot {
       border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
     }
-    tfoot td {
-      padding: var(--imprint-table-cell-padding);
-      border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
-      font-weight: bold;
+    tfoot {
+      th, td {
+        padding: var(--imprint-table-cell-padding);
+        border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
+        font-weight: bold;
+      }
+      th {
+        text-align: left;
+      }
     }
   }
   table.table-modern, .table-modern table:not(:where(.table-unstyled, .table-modern .table-unstyled *)), table:not([class], :where(.table-unstyled *)), table[class=""]:not(:where(.table-unstyled *)) {
