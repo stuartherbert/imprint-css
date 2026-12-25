@@ -5,7 +5,7 @@
 @layer base {
     :root {
         /**
-         * vertical whitespace above tables
+         * vertical whitespace above and below tables
          *
          * @type size
          */

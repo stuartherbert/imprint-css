@@ -1727,8 +1727,12 @@
     border-collapse: collapse;
     margin: 0;
     margin-top: var(--imprint-prose-table-spacing);
+    margin-bottom: var(--imprint-prose-table-spacing);
     width: 100%;
     border: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+    &:last-child {
+      margin-bottom: 0;
+    }
     thead {
       border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
       th {
@@ -1778,8 +1782,12 @@
     border-collapse: collapse;
     margin: 0;
     margin-top: var(--imprint-prose-table-spacing);
+    margin-bottom: var(--imprint-prose-table-spacing);
     width: 100%;
     border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+    &:last-child {
+      margin-bottom: 0;
+    }
     thead {
       border-bottom: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
     }
