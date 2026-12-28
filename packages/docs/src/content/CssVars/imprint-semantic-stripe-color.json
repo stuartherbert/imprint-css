@@ -5,7 +5,7 @@
     "value": "var(--color-imprint-blackgold)",
     "resolvedValue": "#222",
     "color": "imprint-blackgold",
-    "order": 34,
+    "order": 35,
     "docsPage": "style-mods/context-styling",
     "usedOnPages": [
         "style-mods/data-styling"

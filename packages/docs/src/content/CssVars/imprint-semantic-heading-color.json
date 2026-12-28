@@ -9,6 +9,7 @@
     "docsPage": "style-mods/context-styling",
     "usedOnPages": [
         "style-mods/block-styling",
+        "style-mods/context-styling",
         "tables/grid-table"
     ],
     "usesVars": [
@@ -16,6 +17,7 @@
     ],
     "usedByVars": [],
     "usedByClasses": [
+        "--imprint-disabled",
         "imprint-alert",
         "table-grid"
     ],

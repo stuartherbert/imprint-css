@@ -233,6 +233,13 @@
         --imprint-semantic-border-inner-color: var(--color-imprint-neutral);
 
         /**
+         * border color for lines between headings
+         *
+         * @type color
+         */
+        --imprint-semantic-heading-border-inner-color: var(--imprint-semantic-border-inner-color);
+
+        /**
          * background color for striped data blocks
          *
          * @type color
@@ -258,6 +265,7 @@
     :where(.--imprint-primary, .--imprint-secondary, .--imprint-info, .--imprint-success, .--imprint-warning, .--imprint-danger, .--imprint-faded, .--imprint-disabled) {
         --imprint-semantic-content-background-color: var(--imprint-background-color);
         --imprint-semantic-border-outer-color: var(--imprint-semantic-heading-background-color);
+        --imprint-semantic-heading-border-inner-color: var(--imprint-semantic-border-inner-color);
         --imprint-semantic-shaded-color: var(--imprint-semantic-content-color);
         --imprint-semantic-stripe-background-color: var(--imprint-semantic-shaded-background-color);
         --imprint-semantic-stripe-color: var(--imprint-semantic-shaded-color);
@@ -358,6 +366,7 @@
         --imprint-semantic-shaded-color: var(--color-imprint-neutral);
         --imprint-semantic-heading-background-color: var(--color-imprint-shadedgray);
         --imprint-semantic-heading-color: var(--color-imprint-neutral);
+        --imprint-semantic-heading-border-inner-color: var(--imprint-background-color);
         --imprint-semantic-border-inner-color: var(--color-imprint-shadedgray);
         --imprint-semantic-box-shadow-color: var(--color-imprint-tin);
     }
@@ -373,6 +382,7 @@
         --imprint-semantic-shaded-color: var(--color-imprint-neutral);
         --imprint-semantic-heading-background-color: var(--color-imprint-neutral);
         --imprint-semantic-heading-color: var(--color-imprint-shadedgray);
+        --imprint-semantic-heading-border-inner-color: var(--imprint-semantic-heading-color);
         --imprint-semantic-border-inner-color: var(--color-imprint-neutral);
     }
 }

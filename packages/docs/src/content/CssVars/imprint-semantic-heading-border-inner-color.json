@@ -1,0 +1,35 @@
+{
+    "name": "--imprint-semantic-heading-border-inner-color",
+    "description": "border color for lines between headings",
+    "type": "color",
+    "value": "var(--imprint-semantic-border-inner-color)",
+    "resolvedValue": "#a8a8a8",
+    "color": "imprint-neutral",
+    "order": 33,
+    "docsPage": "style-mods/context-styling",
+    "usedOnPages": [
+        "tables/grid-table"
+    ],
+    "usesVars": [
+        "imprint-semantic-border-inner-color"
+    ],
+    "usedByVars": [],
+    "usedByClasses": [
+        "table-grid"
+    ],
+    "setByClasses": [
+        "--imprint-danger",
+        "--imprint-default",
+        "--imprint-disabled",
+        "--imprint-faded",
+        "--imprint-info",
+        "--imprint-primary",
+        "--imprint-secondary",
+        "--imprint-success",
+        "--imprint-warning"
+    ],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}
