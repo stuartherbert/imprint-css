@@ -1718,7 +1718,6 @@
   :root {
     --imprint-prose-table-spacing: 1.5rem;
     --imprint-table-cell-padding: 0.5rem;
-    --imprint-table-stripe: var(--color-imprint-shadedgray);
     --imprint-table-border-outer-width: var(--imprint-border-outer-width);
     --imprint-table-border-inner-width: var(--imprint-border-inner-width);
   }

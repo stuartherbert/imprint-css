@@ -19,13 +19,6 @@
         --imprint-table-cell-padding: 0.5rem;
 
         /**
-         * background color of striped elements
-         *
-         * @type color
-         */
-        --imprint-table-stripe: var(--color-imprint-shadedgray);
-
-        /**
          * width of outer border on tables
          *
          * @type size

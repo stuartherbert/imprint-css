@@ -4,7 +4,7 @@
     "type": "size",
     "value": "var(--imprint-border-inner-width)",
     "resolvedValue": "1px",
-    "order": 5,
+    "order": 4,
     "docsPage": "tables",
     "usedOnPages": [
         "tables/grid-table",
