@@ -11,7 +11,7 @@
             "css": ":where(.--imprint-primary, .--imprint-secondary, .--imprint-info, .--imprint-success, .--imprint-warning, .--imprint-danger, .--imprint-faded, .--imprint-disabled) {\n    --imprint-semantic-content-background-color: var(--imprint-background-color);\n    --imprint-semantic-border-outer-color: var(--imprint-semantic-heading-background-color);\n    --imprint-semantic-shaded-color: var(--imprint-semantic-content-color);\n    --imprint-semantic-stripe-background-color: var(--imprint-semantic-shaded-background-color);\n    --imprint-semantic-stripe-color: var(--imprint-semantic-shaded-color);\n}"
         },
         {
-            "css": ".--imprint-disabled {\n    --imprint-semantic-content-color: var(--color-imprint-neutral);\n    --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.40);\n    --imprint-semantic-shaded-color: var(--color-imprint-neutral);\n    --imprint-semantic-heading-background-color: var(--color-imprint-neutral);\n    --imprint-semantic-heading-color: var(--color-imprint-shadedgray);\n}"
+            "css": ".--imprint-disabled {\n    --imprint-semantic-content-color: var(--color-imprint-neutral);\n    --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.40);\n    --imprint-semantic-shaded-color: var(--color-imprint-neutral);\n    --imprint-semantic-heading-background-color: var(--color-imprint-neutral);\n    --imprint-semantic-heading-color: var(--color-imprint-shadedgray);\n    --imprint-semantic-border-inner-color: var(--color-imprint-neutral);\n}"
         }
     ],
     "members": [],
@@ -23,6 +23,7 @@
         "imprint-semantic-shaded-color"
     ],
     "setsVars": [
+        "imprint-semantic-border-inner-color",
         "imprint-semantic-border-outer-color",
         "imprint-semantic-content-background-color",
         "imprint-semantic-content-color",

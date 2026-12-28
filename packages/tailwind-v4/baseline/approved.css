@@ -1947,6 +1947,7 @@
     --imprint-semantic-shaded-color: var(--color-imprint-neutral);
     --imprint-semantic-heading-background-color: var(--color-imprint-neutral);
     --imprint-semantic-heading-color: var(--color-imprint-shadedgray);
+    --imprint-semantic-border-inner-color: var(--color-imprint-neutral);
   }
 }
 @layer components {

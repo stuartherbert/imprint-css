@@ -1427,6 +1427,44 @@ Table with the `--imprint-disabled table--striped-even` classes applied.
     </tbody>
 </table>
 
+### Tables Inside Another Semantic Modifier
+
+A table's own semantic modifier replaces the one on its parent. This table has the `--imprint-disabled` class, and is inside a `<div>` with the `--imprint-info` class.
+
+<div class="--imprint-info">
+    <table class="table-modern --imprint-disabled">
+        <thead>
+            <tr>
+                <th>Column 1</th>
+                <th>Column 2</th>
+                <th>Column 3</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Row 1, column 1</td>
+                <td>Row 1, column 2</td>
+                <td>Row 1, column 3</td>
+            </tr>
+            <tr>
+                <td>Row 2, column 1</td>
+                <td>Row 2, column 2</td>
+                <td>Row 2, column 3</td>
+            </tr>
+            <tr>
+                <td>Row 3, column 1</td>
+                <td>Row 3, column 2</td>
+                <td>Row 3, column 3</td>
+            </tr>
+            <tr>
+                <td>Row 4, column 1</td>
+                <td>Row 4, column 2</td>
+                <td>Row 4, column 3</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
 ## CSS Definitions
 
 ### Elements

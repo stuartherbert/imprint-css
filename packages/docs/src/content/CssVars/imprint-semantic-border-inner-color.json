@@ -20,6 +20,7 @@
     "setByClasses": [
         "--imprint-danger",
         "--imprint-default",
+        "--imprint-disabled",
         "--imprint-faded",
         "--imprint-info",
         "--imprint-primary",
