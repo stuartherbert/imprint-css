@@ -67,6 +67,13 @@
             }
         }
 
+        /* With no `thead`, these are the table's only headings. The :nth-child(n) matches every row: it makes this rule more specific than the striping rules in data-styling.css. */
+        &:not(:has(> thead)) tbody tr:nth-child(n) th {
+            border-bottom-color: var(--imprint-semantic-border-inner-color);
+            background-color: var(--imprint-semantic-heading-background-color);
+            color: var(--imprint-semantic-heading-color);
+        }
+
         tbody + tfoot {
             border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
         }

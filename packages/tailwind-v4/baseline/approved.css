@@ -1772,6 +1772,11 @@
         color: var(--imprint-semantic-content-color);
       }
     }
+    &:not(:has(> thead)) tbody tr:nth-child(n) th {
+      border-bottom-color: var(--imprint-semantic-border-inner-color);
+      background-color: var(--imprint-semantic-heading-background-color);
+      color: var(--imprint-semantic-heading-color);
+    }
     tbody + tfoot {
       border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
     }
