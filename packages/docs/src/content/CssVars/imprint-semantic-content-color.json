@@ -10,7 +10,8 @@
     "usedOnPages": [
         "style-mods/block-styling",
         "style-mods/context-styling",
-        "tables/grid-table"
+        "tables/grid-table",
+        "tables/modern-table"
     ],
     "usesVars": [
         "imprint-color"
@@ -26,7 +27,8 @@
         "--imprint-success",
         "--imprint-warning",
         "imprint-panel",
-        "table-grid"
+        "table-grid",
+        "table-modern"
     ],
     "setByClasses": [
         "--imprint-danger",
@@ -39,7 +41,9 @@
         "--imprint-success",
         "--imprint-warning"
     ],
-    "usedByElements": [],
+    "usedByElements": [
+        "table"
+    ],
     "setByElements": [],
     "usedByDevices": [],
     "setByDevices": []

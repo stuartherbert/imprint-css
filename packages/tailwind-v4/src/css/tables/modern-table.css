@@ -23,6 +23,7 @@
         margin-bottom: var(--imprint-prose-table-spacing);
         width: 100%;
         border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+        color: var(--imprint-semantic-content-color);
 
         &:last-child {
             margin-bottom: 0;

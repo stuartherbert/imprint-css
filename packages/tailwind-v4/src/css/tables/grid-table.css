@@ -76,6 +76,8 @@
                 padding: var(--imprint-table-cell-padding);
                 border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
                 font-weight: bold;
+                background-color: var(--imprint-semantic-content-background-color);
+                color: var(--imprint-semantic-content-color);
             }
 
             th {

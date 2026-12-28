@@ -1780,6 +1780,8 @@
         padding: var(--imprint-table-cell-padding);
         border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
         font-weight: bold;
+        background-color: var(--imprint-semantic-content-background-color);
+        color: var(--imprint-semantic-content-color);
       }
       th {
         text-align: left;
@@ -1793,6 +1795,7 @@
     margin-bottom: var(--imprint-prose-table-spacing);
     width: 100%;
     border-top: var(--imprint-table-border-outer-width) solid var(--imprint-semantic-border-outer-color);
+    color: var(--imprint-semantic-content-color);
     &:last-child {
       margin-bottom: 0;
     }
