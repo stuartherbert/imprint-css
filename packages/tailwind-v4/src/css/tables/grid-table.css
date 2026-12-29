@@ -28,10 +28,10 @@
 
             th {
                 padding: var(--imprint-table-cell-padding);
-                text-align: left;
+                text-align: start;
                 vertical-align: bottom;
                 font-weight: bold;
-                border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-heading-border-inner-color);
+                border-inline-start: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-heading-border-inner-color);
                 border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-outer-color);
                 background-color: var(--imprint-semantic-heading-background-color);
                 color: var(--imprint-semantic-heading-color);
@@ -41,10 +41,10 @@
         tbody {
             th {
                 padding: var(--imprint-table-cell-padding);
-                text-align: left;
+                text-align: start;
                 vertical-align: top;
                 font-weight: bold;
-                border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
+                border-inline-start: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
                 border-bottom: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-outer-color);
                 background-color: var(--imprint-semantic-content-background-color);
                 color: var(--imprint-semantic-content-color);
@@ -60,7 +60,7 @@
 
             td {
                 padding: var(--imprint-table-cell-padding);
-                border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
+                border-inline-start: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
                 vertical-align: top;
                 background-color: var(--imprint-semantic-content-background-color);
                 color: var(--imprint-semantic-content-color);
@@ -81,14 +81,14 @@
         tfoot {
             th, td {
                 padding: var(--imprint-table-cell-padding);
-                border-left: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
+                border-inline-start: var(--imprint-table-border-inner-width) solid var(--imprint-semantic-border-inner-color);
                 font-weight: bold;
                 background-color: var(--imprint-semantic-content-background-color);
                 color: var(--imprint-semantic-content-color);
             }
 
             th {
-                text-align: left;
+                text-align: start;
             }
         }
     }

@@ -1465,6 +1465,44 @@ A table's own semantic modifier replaces the one on its parent. This table has t
     </table>
 </div>
 
+### Right-To-Left Tables
+
+Some languages, such as Arabic and Hebrew, are written from right to left. This table is in Arabic, and has the `dir="rtl"` attribute. It lists the quantity and price of some apples, oranges and bananas, with a total in the footer.
+
+<table class="table-modern" lang="ar" dir="rtl">
+    <thead>
+        <tr>
+            <th>المنتج</th>
+            <th>الكمية</th>
+            <th>السعر</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>تفاح</th>
+            <td>4</td>
+            <td>8</td>
+        </tr>
+        <tr>
+            <th>برتقال</th>
+            <td>6</td>
+            <td>12</td>
+        </tr>
+        <tr>
+            <th>موز</th>
+            <td>5</td>
+            <td>5</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <th>المجموع</th>
+            <td>15</td>
+            <td>25</td>
+        </tr>
+    </tfoot>
+</table>
+
 ## CSS Definitions
 
 ### Elements
