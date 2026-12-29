@@ -46,8 +46,7 @@ typeSizes.sort((a, b) => a.data.order - b.data.order);
     <thead>
         <tr>
             <th>Type Size</th>
-            <th>Font Size</th>
-            <th>Line Height</th>
+            <th>Font Size / Line Height</th>
             <th>Weight</th>
         </tr>
     </thead>
@@ -55,8 +54,7 @@ typeSizes.sort((a, b) => a.data.order - b.data.order);
         {typeSizes.map(({ data }) => (
             <tr>
                 <td><code>{data.name}</code><br/>{data.purpose}</td>
-                <td><code>{data.fontSize}</code></td>
-                <td><code>{data.lineHeight}</code></td>
+                <td><code>{data.fontSize}</code> / <code>{data.lineHeight}</code></td>
                 <td><code>{data.fontWeight}</code></td>
             </tr>
         ))}
