@@ -16,7 +16,7 @@
  */
 @utility imprint-ul {
     list-style-type: disc;
-    padding-left: var(--imprint-list-indent);
+    padding-inline-start: var(--imprint-list-indent);
 
     & li {
         display: list-item;
@@ -38,7 +38,7 @@
  */
 @utility imprint-ol {
     list-style-type: decimal;
-    padding-left: var(--imprint-list-indent);
+    padding-inline-start: var(--imprint-list-indent);
 
     & li {
         display: list-item;
@@ -87,7 +87,7 @@
         }
 
         & dd {
-            padding-left: var(--imprint-list-indent);
+            padding-inline-start: var(--imprint-list-indent);
         }
     }
 }

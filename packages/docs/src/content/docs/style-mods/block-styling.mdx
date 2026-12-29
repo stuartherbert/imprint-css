@@ -29,7 +29,7 @@ CSS Class         | Description
 ------------------|------------
 `imprint-alert`   | Applies a background to any contained header inside your `div`.
 `imprint-block`   | Applies a square border to your `div`.
-`imprint-callout` | Apples a border to just the left side of your `div`.
+`imprint-callout` | Applies a border to just the side of your `div` where the text starts.
 `imprint-panel`   | Applies a rounded border to your `div`.
 
 Each of these can be combined with the [context classes](./context-styling) to style the border to suit.
@@ -118,6 +118,17 @@ Here is an example of a paragraph before the example, to show how the flow spaci
 
 And here is a paragraph after the example, to show how the flow spacing works.
 
+### Right-To-Left Callouts
+
+Some languages, such as Arabic and Hebrew, are written from right to left. This callout has the `dir="rtl"` attribute. It says "Note: Arabic is written from right to left" in Arabic.
+
+<div class="imprint-callout" lang="ar" dir="rtl">
+    <div class="imprint-inner">
+        <h4>ملاحظة</h4>
+        <p>تُكتب اللغة العربية من اليمين إلى اليسار.</p>
+    </div>
+</div>
+
 ## Tailwind Utility Overrides
 
 Use Tailwind's border classes to override the `imprint-block` block's default border color.
@@ -140,7 +151,7 @@ Use the Tailwind class `py-0` to remove the vertical whitespace inside an `impri
     </div>
 </div>
 
-Use Tailwind's border classes to override the `imprint-callout` block's left-hand border color.
+Use Tailwind's border classes to override the `imprint-callout` block's border color.
 
 <div class="imprint-callout border-indigo">
     <div class="imprint-inner">

@@ -1,7 +1,7 @@
 {
     "name": "imprint-callout",
     "kind": "component",
-    "description": "Applies a border to just the left side of your `div`.",
+    "description": "Applies a border to just the side of your `div` where the text starts.",
     "order": 2,
     "docsPage": "style-mods/block-styling",
     "examples": [
@@ -15,7 +15,7 @@
     ],
     "rules": [
         {
-            "css": ".imprint-callout {\n    background-color: var(--imprint-callout-background-color);\n    color: var(--imprint-callout-color);\n    border-left: var(--imprint-callout-border-width) solid var(--imprint-semantic-border-outer-color);\n}"
+            "css": ".imprint-callout {\n    background-color: var(--imprint-callout-background-color);\n    color: var(--imprint-callout-color);\n    border-inline-start: var(--imprint-callout-border-width) solid var(--imprint-semantic-border-outer-color);\n}"
         },
         {
             "css": ".imprint-callout.--subtle {\n    --imprint-callout-border-width: 2px;\n}"

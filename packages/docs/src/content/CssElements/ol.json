@@ -7,7 +7,7 @@
     "rules": [
         {
             "css": ":where(.imprint-modern) ol:not(nav ol) {\n    @apply imprint-ol;\n}",
-            "expandedCss": ":where(.imprint-modern) ol:not(nav ol) {\n    list-style-type: decimal;\n    padding-left: var(--imprint-list-indent);\n\n    & li {\n        display: list-item;\n        list-style-position: outside;\n\n        & p + p {\n            margin-top: var(--imprint-prose-spacing);\n        }\n\n        & ol {\n            list-style-type: lower-alpha;\n\n            & ol {\n                list-style-type: lower-roman;\n            }\n        }\n    }\n\n    & li:has(p) {\n        margin-bottom: var(--imprint-prose-spacing);\n    }\n}"
+            "expandedCss": ":where(.imprint-modern) ol:not(nav ol) {\n    list-style-type: decimal;\n    padding-inline-start: var(--imprint-list-indent);\n\n    & li {\n        display: list-item;\n        list-style-position: outside;\n\n        & p + p {\n            margin-top: var(--imprint-prose-spacing);\n        }\n\n        & ol {\n            list-style-type: lower-alpha;\n\n            & ol {\n                list-style-type: lower-roman;\n            }\n        }\n    }\n\n    & li:has(p) {\n        margin-bottom: var(--imprint-prose-spacing);\n    }\n}"
         }
     ],
     "usesVars": [],

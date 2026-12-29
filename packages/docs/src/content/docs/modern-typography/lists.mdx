@@ -135,6 +135,32 @@ Imprint CSS styles the list to look like classic dictionaries from the printed a
     <dd markdown="1">How often do you use `<dl>` elements in your content? They're handy to include in technical #longform content.</dd>
 </dl>
 
+## Right-To-Left Lists
+
+Some languages, such as Arabic and Hebrew, are written from right to left. These lists are in Arabic, and have the `dir="rtl"` attribute.
+
+This is an unordered list of fruit and vegetables, with a nested list for each:
+
+<ul lang="ar" dir="rtl">
+    <li>فواكه<ul><li>تفاح</li><li>برتقال</li></ul></li>
+    <li>خضروات<ul><li>جزر</li><li>بطاطس</li></ul></li>
+</ul>
+
+This is an ordered list of the steps for making tea, with a nested list of what to put in the cup:
+
+<ol lang="ar" dir="rtl">
+    <li>اغلِ الماء</li>
+    <li>حضّر الكوب<ol><li>أضف الشاي</li><li>أضف السكر</li></ol></li>
+    <li>انتظر ثلاث دقائق</li>
+</ol>
+
+This is a definition list, with a definition of tea:
+
+<dl lang="ar" dir="rtl">
+    <dt>شاي</dt>
+    <dd>مشروب ساخن يُصنع من أوراق نبات الشاي.</dd>
+</dl>
+
 ## CSS Definitions
 
 ### Elements

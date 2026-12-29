@@ -6,20 +6,20 @@
      * `footer` for the attribution
      *
      * @elements blockquote
-     * @element blockquote Adds a line down the left side. Use a `footer` inside
-     * it for the attribution.
+     * @element blockquote Adds a line down the side where the text starts. Use
+     * a `footer` inside it for the attribution.
      */
     :where(.imprint-modern) blockquote {
         background-color: var(--imprint-callout-background-color);
         color: var(--color-imprint-castiron);
-        border-left: var(--imprint-callout-border-width) solid var(--imprint-semantic-border-outer-color);
+        border-inline-start: var(--imprint-callout-border-width) solid var(--imprint-semantic-border-outer-color);
 
         &.--subtle {
             --imprint-callout-border-width: 2px;
         }
 
         & > * {
-            @apply pl-4;
+            @apply ps-4;
         }
 
         & > * + * {

@@ -73,7 +73,7 @@
 
 @layer components {
     /**
-     * Applies a border to just the left side of your `div`.
+     * Applies a border to just the side of your `div` where the text starts.
      *
      * @component callout
      * @modifier --subtle Uses a thinner border.
@@ -88,7 +88,7 @@
     .imprint-callout {
         background-color: var(--imprint-callout-background-color);
         color: var(--imprint-callout-color);
-        border-left: var(--imprint-callout-border-width) solid var(--imprint-semantic-border-outer-color);
+        border-inline-start: var(--imprint-callout-border-width) solid var(--imprint-semantic-border-outer-color);
     }
 
     .imprint-callout.--subtle {
