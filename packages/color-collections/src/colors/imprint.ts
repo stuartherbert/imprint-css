@@ -47,6 +47,8 @@ export const IMPRINT_COLORS: CssColorDefinitions = {
     "imprint-activered": makeCssHexColorDefinition("#810f13"),
     "imprint-activeblue": makeCssHexColorDefinition("#132b47"),
 
+    "imprint-fadedgray": makeCssHexColorDefinition("#e4e4e4"),
+
     "imprint-shadedprimary": makeCssHexColorDefinition("#e8eff9"),
     "imprint-shadedsecondary": makeCssHexColorDefinition("#e6f4db"),
     "imprint-shadedred": makeCssHexColorDefinition("#f9f2f4"),

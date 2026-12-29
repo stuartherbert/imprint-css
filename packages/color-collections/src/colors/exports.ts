@@ -495,6 +495,7 @@ export const IMPRINT_VALLEYSSUN = ALL_COLORS["imprint-valleyssun"];
 export const IMPRINT_INVERSION = ALL_COLORS["imprint-inversion"];
 export const IMPRINT_ACTIVERED = ALL_COLORS["imprint-activered"];
 export const IMPRINT_ACTIVEBLUE = ALL_COLORS["imprint-activeblue"];
+export const IMPRINT_FADEDGRAY = ALL_COLORS["imprint-fadedgray"];
 export const IMPRINT_SHADEDPRIMARY = ALL_COLORS["imprint-shadedprimary"];
 export const IMPRINT_SHADEDSECONDARY = ALL_COLORS["imprint-shadedsecondary"];
 export const IMPRINT_SHADEDRED = ALL_COLORS["imprint-shadedred"];

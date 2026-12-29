@@ -147,6 +147,7 @@
     --color-imprint-inversion: #f6f6f6;
     --color-imprint-activered: #810f13;
     --color-imprint-activeblue: #132b47;
+    --color-imprint-fadedgray: #e4e4e4;
     --color-imprint-shadedprimary: #e8eff9;
     --color-imprint-shadedsecondary: #e6f4db;
     --color-imprint-shadedred: #f9f2f4;
@@ -1936,17 +1937,17 @@
   }
   .--imprint-faded {
     --imprint-semantic-content-color: var(--color-imprint-neutral);
-    --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.20);
+    --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.75);
     --imprint-semantic-shaded-color: var(--color-imprint-neutral);
-    --imprint-semantic-heading-background-color: var(--color-imprint-shadedgray);
+    --imprint-semantic-heading-background-color: var(--color-imprint-fadedgray);
     --imprint-semantic-heading-color: var(--color-imprint-neutral);
     --imprint-semantic-heading-border-inner-color: var(--imprint-background-color);
-    --imprint-semantic-border-inner-color: var(--color-imprint-shadedgray);
+    --imprint-semantic-border-inner-color: var(--color-imprint-fadedgray);
     --imprint-semantic-box-shadow-color: var(--color-imprint-tin);
   }
   .--imprint-disabled {
     --imprint-semantic-content-color: var(--color-imprint-neutral);
-    --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.40);
+    --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.75);
     --imprint-semantic-shaded-color: var(--color-imprint-neutral);
     --imprint-semantic-heading-background-color: var(--color-imprint-neutral);
     --imprint-semantic-heading-color: var(--color-imprint-shadedgray);

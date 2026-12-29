@@ -362,12 +362,12 @@
      */
     .--imprint-faded {
         --imprint-semantic-content-color: var(--color-imprint-neutral);
-        --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.20);
+        --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.75);
         --imprint-semantic-shaded-color: var(--color-imprint-neutral);
-        --imprint-semantic-heading-background-color: var(--color-imprint-shadedgray);
+        --imprint-semantic-heading-background-color: var(--color-imprint-fadedgray);
         --imprint-semantic-heading-color: var(--color-imprint-neutral);
         --imprint-semantic-heading-border-inner-color: var(--imprint-background-color);
-        --imprint-semantic-border-inner-color: var(--color-imprint-shadedgray);
+        --imprint-semantic-border-inner-color: var(--color-imprint-fadedgray);
         --imprint-semantic-box-shadow-color: var(--color-imprint-tin);
     }
 
@@ -378,7 +378,7 @@
      */
     .--imprint-disabled {
         --imprint-semantic-content-color: var(--color-imprint-neutral);
-        --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.40);
+        --imprint-semantic-shaded-background-color: rgb(from var(--color-imprint-shadedgray) r g b / 0.75);
         --imprint-semantic-shaded-color: var(--color-imprint-neutral);
         --imprint-semantic-heading-background-color: var(--color-imprint-neutral);
         --imprint-semantic-heading-color: var(--color-imprint-shadedgray);
