@@ -1498,6 +1498,7 @@
     --imprint-del-background-color: var(--color-imprint-shadedred);
     --imprint-ins-background-color: var(--color-imprint-shadedgreen);
     --imprint-mark-background-color: yellow;
+    --imprint-mark-color: var(--color-imprint-blackgold);
     --imprint-mark-size: 0.95em;
     --imprint-inline-text-padding: 0.1rem 0.2rem;
   }
@@ -1506,6 +1507,7 @@
   }
   :where(.imprint-modern) mark {
     background-color: var(--imprint-mark-background-color);
+    color: var(--imprint-mark-color);
     font-size: var(--imprint-mark-size);
     padding: var(--imprint-inline-text-padding);
   }

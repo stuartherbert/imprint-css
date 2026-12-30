@@ -1,0 +1,23 @@
+{
+    "name": "--imprint-mark-color",
+    "description": "text color for MARK elements",
+    "type": "color",
+    "value": "var(--color-imprint-blackgold)",
+    "resolvedValue": "#222",
+    "color": "imprint-blackgold",
+    "order": 4,
+    "docsPage": "modern-typography/inline-styles",
+    "usedOnPages": [
+        "modern-typography/inline-styles"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [],
+    "setByClasses": [],
+    "usedByElements": [
+        "mark"
+    ],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

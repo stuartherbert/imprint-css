@@ -4,7 +4,7 @@
     "type": "group",
     "value": "0.1rem 0.2rem",
     "resolvedValue": "0.1rem 0.2rem",
-    "order": 5,
+    "order": 6,
     "docsPage": "modern-typography/inline-styles",
     "usedOnPages": [
         "modern-typography/inline-styles"

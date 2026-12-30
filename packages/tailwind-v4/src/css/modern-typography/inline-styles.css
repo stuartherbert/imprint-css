@@ -24,6 +24,13 @@
         --imprint-mark-background-color: yellow;
 
         /**
+         * text color for MARK elements
+         *
+         * @type color
+         */
+        --imprint-mark-color: var(--color-imprint-blackgold);
+
+        /**
          * text size for MARK elements
          *
          * @type size
@@ -54,6 +61,7 @@
 
     :where(.imprint-modern) mark {
         background-color: var(--imprint-mark-background-color);
+        color: var(--imprint-mark-color);
         font-size: var(--imprint-mark-size);
         padding: var(--imprint-inline-text-padding);
     }

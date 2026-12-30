@@ -6,7 +6,7 @@
     "onlyInside": "imprint-modern",
     "rules": [
         {
-            "css": ":where(.imprint-modern) mark {\n    background-color: var(--imprint-mark-background-color);\n    font-size: var(--imprint-mark-size);\n    padding: var(--imprint-inline-text-padding);\n}"
+            "css": ":where(.imprint-modern) mark {\n    background-color: var(--imprint-mark-background-color);\n    color: var(--imprint-mark-color);\n    font-size: var(--imprint-mark-size);\n    padding: var(--imprint-inline-text-padding);\n}"
         },
         {
             "css": ":where(.imprint-modern) a mark {\n    padding-bottom: 0;\n}"
@@ -15,6 +15,7 @@
     "usesVars": [
         "imprint-inline-text-padding",
         "imprint-mark-background-color",
+        "imprint-mark-color",
         "imprint-mark-size"
     ],
     "setsVars": [],
