@@ -70,7 +70,8 @@
      * @element ul Adds bullets and an indent. Lists inside a `nav` are left alone.
      * @element ol Adds numbers and an indent. Lists inside a `nav` are left alone.
      * @element dl Styles the list like a dictionary, with each term in bold
-     * italics and its definition indented below it.
+     * italics and its definition indented below it. The terms aren't in italics
+     * in right-to-left text.
      */
     :where(.imprint-modern) ul:not(nav ul) {
         @apply imprint-ul;
@@ -84,6 +85,11 @@
         & dt {
             font-weight: 700;
             font-style: italic;
+
+            /* right-to-left scripts don't use italics */
+            &:dir(rtl) {
+                font-style: normal;
+            }
         }
 
         & dd {

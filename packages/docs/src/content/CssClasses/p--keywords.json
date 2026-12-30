@@ -1,7 +1,7 @@
 {
     "name": "p--keywords",
     "kind": "style",
-    "description": "Styles a paragraph as a list of keywords, in italics.",
+    "description": "Styles a paragraph as a list of keywords, in italics. Right-to-left text isn't in italics.",
     "order": 3,
     "docsPage": "modern-typography/paragraph-styles",
     "onlyInside": "imprint-modern",
@@ -9,7 +9,7 @@
     "modifiers": [],
     "rules": [
         {
-            "css": ":where(.imprint-modern) p.p--keywords {\n    font-style: italic;\n}"
+            "css": ":where(.imprint-modern) p.p--keywords {\n    font-style: italic;\n\n    &:dir(rtl) {\n        font-style: normal;\n    }\n}"
         }
     ],
     "members": [],

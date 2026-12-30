@@ -18,8 +18,10 @@
      * @class p--leader Makes an opening paragraph bold, to lead the reader into
      * your content. Uses the `pica` type size.
      * @class p--abstract Styles a paragraph as the abstract of a paper: in
-     * italics, with its first line indented.
+     * italics, with its first line indented. Right-to-left text isn't in
+     * italics.
      * @class p--keywords Styles a paragraph as a list of keywords, in italics.
+     * Right-to-left text isn't in italics.
      */
     :where(.imprint-modern) p.p--leader {
         @apply imprint-block-pica font-bold;
@@ -28,9 +30,19 @@
     :where(.imprint-modern) p.p--abstract {
         text-indent: 2em;
         font-style: italic;
+
+        /* right-to-left scripts don't use italics */
+        &:dir(rtl) {
+            font-style: normal;
+        }
     }
 
     :where(.imprint-modern) p.p--keywords {
         font-style: italic;
+
+        /* right-to-left scripts don't use italics */
+        &:dir(rtl) {
+            font-style: normal;
+        }
     }
 }

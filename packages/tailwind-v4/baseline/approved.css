@@ -1441,9 +1441,15 @@
   :where(.imprint-modern) p.p--abstract {
     text-indent: 2em;
     font-style: italic;
+    &:dir(rtl) {
+      font-style: normal;
+    }
   }
   :where(.imprint-modern) p.p--keywords {
     font-style: italic;
+    &:dir(rtl) {
+      font-style: normal;
+    }
   }
   :root {
     --imprint-h1-underline-width: 1px;
@@ -1625,6 +1631,9 @@
   :where(.imprint-modern) dl dt {
     font-weight: 700;
     font-style: italic;
+    &:dir(rtl) {
+      font-style: normal;
+    }
   }
   :where(.imprint-modern) dl dd {
     padding-inline-start: var(--imprint-list-indent);
