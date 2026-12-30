@@ -10,7 +10,7 @@
     "modifiers": [],
     "rules": [
         {
-            "css": ".imprint-link {\n    color: var(--imprint-semantic-link-color);\n    background-color: var(--imprint-semantic-link-background-color);\n    text-decoration: none;\n    font-weight: 500;\n    border-bottom: 1px solid var(--imprint-semantic-link-underline-color);\n}"
+            "css": ".imprint-link {\n    color: var(--imprint-semantic-link-color);\n    background-color: var(--imprint-semantic-link-background-color);\n    text-decoration: none;\n    font-weight: inherit;\n    border-bottom: 1px solid var(--imprint-semantic-link-underline-color);\n}"
         },
         {
             "css": ".imprint-link:visited,\n.imprint-link-visited {\n    color: var(--imprint-semantic-link-visited-color);\n    background-color: var(--imprint-semantic-link-visited-background-color);\n    text-decoration: none;\n    border-bottom: 1px solid var(--imprint-semantic-link-visited-underline-color);\n}"
