@@ -1,6 +1,6 @@
 {
-    "name": "--imprint-semantic-link-active-border-color",
-    "description": "border / underline color for HTML links when clicking on them",
+    "name": "--imprint-semantic-link-active-underline-color",
+    "description": "underline color for HTML links when clicking on them",
     "type": "color",
     "value": "var(--color-imprint-accentred)",
     "resolvedValue": "#bb0039",

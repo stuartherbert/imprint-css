@@ -13,7 +13,7 @@
     ],
     "usesVars": [],
     "usedByVars": [
-        "imprint-semantic-link-visited-border-color"
+        "imprint-semantic-link-visited-underline-color"
     ],
     "usedByClasses": [
         "--imprint-default",

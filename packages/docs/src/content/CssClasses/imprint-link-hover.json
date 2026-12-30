@@ -8,14 +8,14 @@
     "modifiers": [],
     "rules": [
         {
-            "css": ".imprint-link:hover,\n.imprint-link-hover {\n    color: var(--imprint-semantic-link-hover-color);\n    background-color: var(--imprint-semantic-link-hover-background-color);\n    border-bottom: 2px solid var(--imprint-semantic-link-hover-border-color);\n}"
+            "css": ".imprint-link:hover,\n.imprint-link-hover {\n    color: var(--imprint-semantic-link-hover-color);\n    background-color: var(--imprint-semantic-link-hover-background-color);\n    border-bottom: 2px solid var(--imprint-semantic-link-hover-underline-color);\n}"
         }
     ],
     "members": [],
     "usesVars": [
         "imprint-semantic-link-hover-background-color",
-        "imprint-semantic-link-hover-border-color",
-        "imprint-semantic-link-hover-color"
+        "imprint-semantic-link-hover-color",
+        "imprint-semantic-link-hover-underline-color"
     ],
     "setsVars": [],
     "appliesClasses": [],

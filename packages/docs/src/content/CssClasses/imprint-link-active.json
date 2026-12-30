@@ -8,14 +8,14 @@
     "modifiers": [],
     "rules": [
         {
-            "css": ".imprint-link:active,\n.imprint-link:focus,\n.imprint-link-active {\n    color: var(--imprint-semantic-link-active-color);\n    background-color: var(--imprint-semantic-link-active-background-color);\n    border-bottom: 2px solid var(--imprint-semantic-link-active-border-color);\n}"
+            "css": ".imprint-link:active,\n.imprint-link:focus,\n.imprint-link-active {\n    color: var(--imprint-semantic-link-active-color);\n    background-color: var(--imprint-semantic-link-active-background-color);\n    border-bottom: 2px solid var(--imprint-semantic-link-active-underline-color);\n}"
         }
     ],
     "members": [],
     "usesVars": [
         "imprint-semantic-link-active-background-color",
-        "imprint-semantic-link-active-border-color",
-        "imprint-semantic-link-active-color"
+        "imprint-semantic-link-active-color",
+        "imprint-semantic-link-active-underline-color"
     ],
     "setsVars": [],
     "appliesClasses": [],

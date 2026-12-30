@@ -1,6 +1,6 @@
 {
-    "name": "--imprint-semantic-link-visited-border-color",
-    "description": "border / underline color for visited HTML links",
+    "name": "--imprint-semantic-link-visited-underline-color",
+    "description": "underline color for visited HTML links",
     "type": "color",
     "value": "var(--imprint-semantic-link-visited-color)",
     "resolvedValue": "#132b47",

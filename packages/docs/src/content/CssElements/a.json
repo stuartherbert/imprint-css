@@ -6,22 +6,22 @@
     "onlyInside": "imprint-modern",
     "rules": [
         {
-            "css": ":where(.imprint-modern) a:not(nav a, [data-clipboard], [not-prose]) {\n    color: var(--imprint-semantic-link-color);\n    background-color: var(--imprint-semantic-link-background-color);\n    text-decoration: none;\n    font-weight: 500;\n    border-bottom: 1px solid var(--imprint-semantic-link-border-color);\n\n    &:visited {\n        color: var(--imprint-semantic-link-visited-color);\n        background-color: var(--imprint-semantic-link-visited-background-color);\n        text-decoration: none;\n        border-bottom: 1px solid var(--imprint-semantic-link-visited-border-color);\n    }\n\n    &:hover {\n        color: var(--imprint-semantic-link-hover-color);\n        background-color: var(--imprint-semantic-link-hover-background-color);\n        border-bottom: 2px solid var(--imprint-semantic-link-hover-border-color);\n    }\n\n    &:active,\n    &:focus {\n        color: var(--imprint-semantic-link-active-color);\n        background-color: var(--imprint-semantic-link-active-background-color);\n        border-bottom: 2px solid var(--imprint-semantic-link-active-border-color);\n    }\n}"
+            "css": ":where(.imprint-modern) a:not(nav a, [data-clipboard], [not-prose]) {\n    color: var(--imprint-semantic-link-color);\n    background-color: var(--imprint-semantic-link-background-color);\n    text-decoration: none;\n    font-weight: 500;\n    border-bottom: 1px solid var(--imprint-semantic-link-underline-color);\n\n    &:visited {\n        color: var(--imprint-semantic-link-visited-color);\n        background-color: var(--imprint-semantic-link-visited-background-color);\n        text-decoration: none;\n        border-bottom: 1px solid var(--imprint-semantic-link-visited-underline-color);\n    }\n\n    &:hover {\n        color: var(--imprint-semantic-link-hover-color);\n        background-color: var(--imprint-semantic-link-hover-background-color);\n        border-bottom: 2px solid var(--imprint-semantic-link-hover-underline-color);\n    }\n\n    &:active,\n    &:focus {\n        color: var(--imprint-semantic-link-active-color);\n        background-color: var(--imprint-semantic-link-active-background-color);\n        border-bottom: 2px solid var(--imprint-semantic-link-active-underline-color);\n    }\n}"
         }
     ],
     "usesVars": [
         "imprint-semantic-link-active-background-color",
-        "imprint-semantic-link-active-border-color",
         "imprint-semantic-link-active-color",
+        "imprint-semantic-link-active-underline-color",
         "imprint-semantic-link-background-color",
-        "imprint-semantic-link-border-color",
         "imprint-semantic-link-color",
         "imprint-semantic-link-hover-background-color",
-        "imprint-semantic-link-hover-border-color",
         "imprint-semantic-link-hover-color",
+        "imprint-semantic-link-hover-underline-color",
+        "imprint-semantic-link-underline-color",
         "imprint-semantic-link-visited-background-color",
-        "imprint-semantic-link-visited-border-color",
-        "imprint-semantic-link-visited-color"
+        "imprint-semantic-link-visited-color",
+        "imprint-semantic-link-visited-underline-color"
     ],
     "setsVars": [],
     "appliesClasses": [],

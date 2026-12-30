@@ -13,25 +13,25 @@
         background-color: var(--imprint-semantic-link-background-color);
         text-decoration: none;
         font-weight: 500;
-        border-bottom: 1px solid var(--imprint-semantic-link-border-color);
+        border-bottom: 1px solid var(--imprint-semantic-link-underline-color);
 
         &:visited {
             color: var(--imprint-semantic-link-visited-color);
             background-color: var(--imprint-semantic-link-visited-background-color);
             text-decoration: none;
-            border-bottom: 1px solid var(--imprint-semantic-link-visited-border-color);
+            border-bottom: 1px solid var(--imprint-semantic-link-visited-underline-color);
         }
 
         &:hover {
             color: var(--imprint-semantic-link-hover-color);
             background-color: var(--imprint-semantic-link-hover-background-color);
-            border-bottom: 2px solid var(--imprint-semantic-link-hover-border-color);
+            border-bottom: 2px solid var(--imprint-semantic-link-hover-underline-color);
         }
 
         &:active, &:focus {
             color: var(--imprint-semantic-link-active-color);
             background-color: var(--imprint-semantic-link-active-background-color);
-            border-bottom: 2px solid var(--imprint-semantic-link-active-border-color);
+            border-bottom: 2px solid var(--imprint-semantic-link-active-underline-color);
         }
     }
 }
@@ -52,25 +52,25 @@
         background-color: var(--imprint-semantic-link-background-color);
         text-decoration: none;
         font-weight: 500;
-        border-bottom: 1px solid var(--imprint-semantic-link-border-color);
+        border-bottom: 1px solid var(--imprint-semantic-link-underline-color);
     }
 
     .imprint-link:visited, .imprint-link-visited {
         color: var(--imprint-semantic-link-visited-color);
         background-color: var(--imprint-semantic-link-visited-background-color);
         text-decoration: none;
-        border-bottom: 1px solid var(--imprint-semantic-link-visited-border-color);
+        border-bottom: 1px solid var(--imprint-semantic-link-visited-underline-color);
     }
 
     .imprint-link:hover, .imprint-link-hover {
         color: var(--imprint-semantic-link-hover-color);
         background-color: var(--imprint-semantic-link-hover-background-color);
-        border-bottom: 2px solid var(--imprint-semantic-link-hover-border-color);
+        border-bottom: 2px solid var(--imprint-semantic-link-hover-underline-color);
     }
 
     .imprint-link:active, .imprint-link:focus, .imprint-link-active {
         color: var(--imprint-semantic-link-active-color);
         background-color: var(--imprint-semantic-link-active-background-color);
-        border-bottom: 2px solid var(--imprint-semantic-link-active-border-color);
+        border-bottom: 2px solid var(--imprint-semantic-link-active-underline-color);
     }
 }

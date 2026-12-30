@@ -8,14 +8,14 @@
     "modifiers": [],
     "rules": [
         {
-            "css": ".imprint-link:visited,\n.imprint-link-visited {\n    color: var(--imprint-semantic-link-visited-color);\n    background-color: var(--imprint-semantic-link-visited-background-color);\n    text-decoration: none;\n    border-bottom: 1px solid var(--imprint-semantic-link-visited-border-color);\n}"
+            "css": ".imprint-link:visited,\n.imprint-link-visited {\n    color: var(--imprint-semantic-link-visited-color);\n    background-color: var(--imprint-semantic-link-visited-background-color);\n    text-decoration: none;\n    border-bottom: 1px solid var(--imprint-semantic-link-visited-underline-color);\n}"
         }
     ],
     "members": [],
     "usesVars": [
         "imprint-semantic-link-visited-background-color",
-        "imprint-semantic-link-visited-border-color",
-        "imprint-semantic-link-visited-color"
+        "imprint-semantic-link-visited-color",
+        "imprint-semantic-link-visited-underline-color"
     ],
     "setsVars": [],
     "appliesClasses": [],

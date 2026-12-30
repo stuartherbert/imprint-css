@@ -1546,22 +1546,22 @@
     background-color: var(--imprint-semantic-link-background-color);
     text-decoration: none;
     font-weight: 500;
-    border-bottom: 1px solid var(--imprint-semantic-link-border-color);
+    border-bottom: 1px solid var(--imprint-semantic-link-underline-color);
     &:visited {
       color: var(--imprint-semantic-link-visited-color);
       background-color: var(--imprint-semantic-link-visited-background-color);
       text-decoration: none;
-      border-bottom: 1px solid var(--imprint-semantic-link-visited-border-color);
+      border-bottom: 1px solid var(--imprint-semantic-link-visited-underline-color);
     }
     &:hover {
       color: var(--imprint-semantic-link-hover-color);
       background-color: var(--imprint-semantic-link-hover-background-color);
-      border-bottom: 2px solid var(--imprint-semantic-link-hover-border-color);
+      border-bottom: 2px solid var(--imprint-semantic-link-hover-underline-color);
     }
     &:active, &:focus {
       color: var(--imprint-semantic-link-active-color);
       background-color: var(--imprint-semantic-link-active-background-color);
-      border-bottom: 2px solid var(--imprint-semantic-link-active-border-color);
+      border-bottom: 2px solid var(--imprint-semantic-link-active-underline-color);
     }
   }
 }
@@ -1571,23 +1571,23 @@
     background-color: var(--imprint-semantic-link-background-color);
     text-decoration: none;
     font-weight: 500;
-    border-bottom: 1px solid var(--imprint-semantic-link-border-color);
+    border-bottom: 1px solid var(--imprint-semantic-link-underline-color);
   }
   .imprint-link:visited, .imprint-link-visited {
     color: var(--imprint-semantic-link-visited-color);
     background-color: var(--imprint-semantic-link-visited-background-color);
     text-decoration: none;
-    border-bottom: 1px solid var(--imprint-semantic-link-visited-border-color);
+    border-bottom: 1px solid var(--imprint-semantic-link-visited-underline-color);
   }
   .imprint-link:hover, .imprint-link-hover {
     color: var(--imprint-semantic-link-hover-color);
     background-color: var(--imprint-semantic-link-hover-background-color);
-    border-bottom: 2px solid var(--imprint-semantic-link-hover-border-color);
+    border-bottom: 2px solid var(--imprint-semantic-link-hover-underline-color);
   }
   .imprint-link:active, .imprint-link:focus, .imprint-link-active {
     color: var(--imprint-semantic-link-active-color);
     background-color: var(--imprint-semantic-link-active-background-color);
-    border-bottom: 2px solid var(--imprint-semantic-link-active-border-color);
+    border-bottom: 2px solid var(--imprint-semantic-link-active-underline-color);
   }
 }
 @layer base {
@@ -1860,16 +1860,16 @@
     --imprint-semantic-heading-color: var(--imprint-background-color);
     --imprint-semantic-link-color: var(--color-imprint-blue);
     --imprint-semantic-link-background-color: inherit;
-    --imprint-semantic-link-border-color: var(--color-imprint-pigiron);
+    --imprint-semantic-link-underline-color: var(--color-imprint-pigiron);
     --imprint-semantic-link-visited-color: var(--color-imprint-activeblue);
     --imprint-semantic-link-visited-background-color: inherit;
-    --imprint-semantic-link-visited-border-color: var(--imprint-semantic-link-visited-color);
+    --imprint-semantic-link-visited-underline-color: var(--imprint-semantic-link-visited-color);
     --imprint-semantic-link-hover-color: var(--color-imprint-activered);
     --imprint-semantic-link-hover-background-color: inherit;
-    --imprint-semantic-link-hover-border-color: var(--color-imprint-activered);
+    --imprint-semantic-link-hover-underline-color: var(--color-imprint-activered);
     --imprint-semantic-link-active-color: var(--color-imprint-accentred);
     --imprint-semantic-link-active-background-color: inherit;
-    --imprint-semantic-link-active-border-color: var(--color-imprint-accentred);
+    --imprint-semantic-link-active-underline-color: var(--color-imprint-accentred);
     --imprint-semantic-code-background-color: var(--color-imprint-shadedred);
     --imprint-semantic-code-color: var(--color-imprint-red);
     --imprint-semantic-code-border-color: var(--color-imprint-valleyssun);

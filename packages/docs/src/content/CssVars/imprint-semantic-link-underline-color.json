@@ -1,11 +1,11 @@
 {
-    "name": "--imprint-semantic-link-hover-border-color",
-    "description": "border / underline color for HTML links when hovering over them",
+    "name": "--imprint-semantic-link-underline-color",
+    "description": "underline color for HTML links",
     "type": "color",
-    "value": "var(--color-imprint-activered)",
-    "resolvedValue": "#810f13",
-    "color": "imprint-activered",
-    "order": 17,
+    "value": "var(--color-imprint-pigiron)",
+    "resolvedValue": "#404040",
+    "color": "imprint-pigiron",
+    "order": 11,
     "docsPage": "style-mods/context-styling",
     "usedOnPages": [
         "modern-typography/links"
@@ -13,8 +13,7 @@
     "usesVars": [],
     "usedByVars": [],
     "usedByClasses": [
-        "imprint-link",
-        "imprint-link-hover"
+        "imprint-link"
     ],
     "setByClasses": [
         "--imprint-default"

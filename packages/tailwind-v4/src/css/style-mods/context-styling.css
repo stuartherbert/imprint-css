@@ -79,11 +79,11 @@
         --imprint-semantic-link-background-color: inherit;
 
         /**
-         * border / underline color for HTML links
+         * underline color for HTML links
          *
          * @type color
          */
-        --imprint-semantic-link-border-color: var(--color-imprint-pigiron);
+        --imprint-semantic-link-underline-color: var(--color-imprint-pigiron);
 
         /**
          * text color for visited HTML links
@@ -100,11 +100,11 @@
         --imprint-semantic-link-visited-background-color: inherit;
 
         /**
-         * border / underline color for visited HTML links
+         * underline color for visited HTML links
          *
          * @type color
          */
-        --imprint-semantic-link-visited-border-color: var(--imprint-semantic-link-visited-color);
+        --imprint-semantic-link-visited-underline-color: var(--imprint-semantic-link-visited-color);
 
         /**
          * text color for HTML links when hovering over them
@@ -121,11 +121,11 @@
         --imprint-semantic-link-hover-background-color: inherit;
 
         /**
-         * border / underline color for HTML links when hovering over them
+         * underline color for HTML links when hovering over them
          *
          * @type color
          */
-        --imprint-semantic-link-hover-border-color: var(--color-imprint-activered);
+        --imprint-semantic-link-hover-underline-color: var(--color-imprint-activered);
 
         /**
          * text color for HTML links when clicking on them
@@ -142,11 +142,11 @@
         --imprint-semantic-link-active-background-color: inherit;
 
         /**
-         * border / underline color for HTML links when clicking on them
+         * underline color for HTML links when clicking on them
          *
          * @type color
          */
-        --imprint-semantic-link-active-border-color: var(--color-imprint-accentred);
+        --imprint-semantic-link-active-underline-color: var(--color-imprint-accentred);
 
         /**
          * background color for code elements
