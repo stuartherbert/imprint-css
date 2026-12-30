@@ -55,7 +55,7 @@ const vars = await getCssVarsForPage(Astro.url);
     <tbody>
         {vars.map((cssVar) => (
             <tr>
-                <td><span class="cssVarname"><a href={getReferenceUrl(cssVar)}><code>{cssVar.data.name}</code></a></span></td>
+                <td><a href={getReferenceUrl(cssVar)}><code>{cssVar.data.name}</code></a></td>
                 <td><InlineDescription text={cssVar.data.description}/></td>
                 <td><InlineCssVarValue name={cssVar.id} breakBetween={true}/></td>
             </tr>
@@ -68,7 +68,7 @@ const vars = await getCssVarsForPage(Astro.url);
         {vars.map((cssVar) => (
             <tr>
                 <th>Variable</th>
-                <td><span class="cssVarname"><a href={getReferenceUrl(cssVar)}><code>{cssVar.data.name}</code></a></span></td>
+                <td><a href={getReferenceUrl(cssVar)}><code>{cssVar.data.name}</code></a></td>
             </tr>
             <tr>
                 <th>Description</th>

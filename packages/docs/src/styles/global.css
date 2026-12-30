@@ -59,10 +59,6 @@ table pre, table code {
     background-color: inherit !important;
 }
 
-table .cssClassname code, table .cssVarname code {
-    @apply text-imprint-blue!;
-}
-
 table pre {
     border: 0 !important;
     color: var(--imprint-semantic-code-color) !important;

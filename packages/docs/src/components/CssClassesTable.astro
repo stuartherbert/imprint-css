@@ -60,7 +60,7 @@ function getWrapping(name: string): string {
     <tbody>
         {classes.map((cssClass) => (
             <tr>
-                <td><span class="cssClassname"><a href={getReferenceUrl(cssClass)}><code class={getWrapping(cssClass.data.name)}>{cssClass.data.name}</code></a></span></td>
+                <td><a href={getReferenceUrl(cssClass)}><code class={getWrapping(cssClass.data.name)}>{cssClass.data.name}</code></a></td>
                 <td><InlineDescription text={cssClass.data.description}/>{cssClass.data.onlyInside && <span> Only works inside <code>{cssClass.data.onlyInside.id}</code>.</span>}</td>
             </tr>
         ))}
