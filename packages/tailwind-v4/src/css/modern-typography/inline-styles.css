@@ -58,6 +58,10 @@
         padding: var(--imprint-inline-text-padding);
     }
 
+    :where(.imprint-modern) a mark {
+        padding-bottom: 0;
+    }
+
     :where(.imprint-modern) abbr,
     :where(.imprint-modern) abbr[title] {
         text-decoration: none;

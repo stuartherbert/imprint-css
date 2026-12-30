@@ -6,6 +6,7 @@ prev: modern-typography/lists
 next: modern-typography/preformatted-styles
 ---
 
+import Callout from "../../../components/Callouts/Callout.astro"
 import CssVarsTable from "../../../components/CssVarsTable.astro";
 import CssClassesSnippet from "../../../components/CssClassesSnippet.astro";
 import CssClassesTable from "../../../components/CssClassesTable.astro";
@@ -65,6 +66,17 @@ The same goes for the `<tt>` element:
 
 * <a href="links">use the <tt>imprint-link</tt> class to style a link</a>
 * <a href="links"><tt>imprint-link</tt></a>
+
+### Highlighted Text Inside Links
+
+Text inside a `<mark>` element keeps its own colors, but uses the link's underline:
+
+* <a href="links">use the <mark>imprint-link</mark> class to style a link</a>
+* <a href="links"><mark>imprint-link</mark></a>
+
+<Callout icon="info">
+`<mark>` elements inside links keep their own colors so that your highlights can safely use whatever color pair you want.
+</Callout>
 
 ### Customize Colors
 
