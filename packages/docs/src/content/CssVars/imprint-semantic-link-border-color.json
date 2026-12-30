@@ -13,8 +13,7 @@
     "usesVars": [],
     "usedByVars": [],
     "usedByClasses": [
-        "imprint-link",
-        "imprint-link-visited"
+        "imprint-link"
     ],
     "setByClasses": [
         "--imprint-default"

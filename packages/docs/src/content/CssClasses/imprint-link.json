@@ -13,7 +13,7 @@
             "css": ".imprint-link {\n    color: var(--imprint-semantic-link-color);\n    background-color: var(--imprint-semantic-link-background-color);\n    text-decoration: none;\n    font-weight: 500;\n    border-bottom: 1px solid var(--imprint-semantic-link-border-color);\n}"
         },
         {
-            "css": ".imprint-link:visited,\n.imprint-link-visited {\n    color: var(--imprint-semantic-link-visited-color);\n    background-color: var(--imprint-semantic-link-visited-background-color);\n    text-decoration: none;\n    border-bottom: 1px solid var(--imprint-semantic-link-border-color);\n}"
+            "css": ".imprint-link:visited,\n.imprint-link-visited {\n    color: var(--imprint-semantic-link-visited-color);\n    background-color: var(--imprint-semantic-link-visited-background-color);\n    text-decoration: none;\n    border-bottom: 1px solid var(--imprint-semantic-link-visited-border-color);\n}"
         },
         {
             "css": ".imprint-link:hover,\n.imprint-link-hover {\n    color: var(--imprint-semantic-link-hover-color);\n    background-color: var(--imprint-semantic-link-hover-background-color);\n    border-bottom: 2px solid var(--imprint-semantic-link-hover-border-color);\n}"
@@ -34,6 +34,7 @@
         "imprint-semantic-link-hover-border-color",
         "imprint-semantic-link-hover-color",
         "imprint-semantic-link-visited-background-color",
+        "imprint-semantic-link-visited-border-color",
         "imprint-semantic-link-visited-color"
     ],
     "setsVars": [],

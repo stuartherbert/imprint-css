@@ -7,16 +7,23 @@
     "color": "imprint-activeblue",
     "order": 14,
     "docsPage": "style-mods/context-styling",
-    "usedOnPages": [],
+    "usedOnPages": [
+        "modern-typography/links"
+    ],
     "usesVars": [
         "imprint-semantic-link-visited-color"
     ],
     "usedByVars": [],
-    "usedByClasses": [],
+    "usedByClasses": [
+        "imprint-link",
+        "imprint-link-visited"
+    ],
     "setByClasses": [
         "--imprint-default"
     ],
-    "usedByElements": [],
+    "usedByElements": [
+        "a"
+    ],
     "setByElements": [],
     "usedByDevices": [],
     "setByDevices": []
