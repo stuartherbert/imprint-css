@@ -12,7 +12,7 @@
             "css": ":not(pre) > code:where(.imprint-modern *),\n:where(.imprint-modern) tt {\n    font-size: var(--imprint-inline-mono-size);\n    padding: var(--imprint-code-padding);\n    background-color: var(--imprint-semantic-code-background-color);\n    color: var(--imprint-semantic-code-color);\n    border-radius: var(--imprint-code-border-radius);\n    overflow-wrap: break-word;\n    white-space: pre-wrap;\n    hyphens: none;\n}"
         },
         {
-            "css": ":where(.imprint-modern) a code {\n    color: inherit;\n    border-bottom: inherit;\n    padding-bottom: 0;\n    border-radius: 0;\n}"
+            "css": ":where(.imprint-modern) a code {\n    color: inherit;\n    padding-bottom: 0;\n    border-radius: 0;\n}"
         }
     ],
     "usesVars": [

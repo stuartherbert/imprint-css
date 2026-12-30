@@ -1702,7 +1702,6 @@
   }
   :where(.imprint-modern) a code {
     color: inherit;
-    border-bottom: inherit;
     padding-bottom: 0;
     border-radius: 0;
   }
