@@ -203,7 +203,8 @@
         font-size: var(--imprint-inline-mono-size);
     }
 
-    :where(.imprint-modern) a code {
+    :where(.imprint-modern) a code,
+    :where(.imprint-modern) a tt {
         color: inherit;
         padding-bottom: 0;
         border-radius: 0;
