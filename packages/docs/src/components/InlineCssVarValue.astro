@@ -52,6 +52,6 @@ const { color, value, resolvedValue } = entry.data;
 ---
 
 {
-    color ? <span><code>{resolvedValue}</code>{breakBetween && <br/>}<a href={"/colors/" + color.id}>(<var class="cssVar">{color.id}</var>)</a></span>
+    color ? <span><code>{resolvedValue}</code>{breakBetween && <br/>}(<a href={"/colors/" + color.id}><var class="cssVar">{color.id}</var></a>)</span>
     : <code>{value}</code>
 }
