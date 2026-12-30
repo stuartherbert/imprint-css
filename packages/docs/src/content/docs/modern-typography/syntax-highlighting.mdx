@@ -122,7 +122,7 @@ There are workarounds available in pure CSS:
 1. make Shiki's output act like a HTML ordered list, or
 2. use CSS counters to add numbers to the `::before` pseudo element of every line.
 
-We've gone with the first option. It has a big advantage: when readers copy and paste examples, the line numbers don't get copied across. (HTML ordered list numbers cannot be selected by dragging the mouse.)
+We've gone with the second option, as it appears to be the most reliable solution for all modern browsers.
 
 Imprint CSS comes with a `--shiki-numbered` [style mod](/style-mods/), so that you don't have to write this CSS yourself.
 
