@@ -12,6 +12,7 @@ import CssClassesSnippet from "../../../components/CssClassesSnippet.astro"
 import CssClassesTable from "../../../components/CssClassesTable.astro"
 import CssVarsSnippet from "../../../components/CssVarsSnippet.astro"
 import CssVarsTable from "../../../components/CssVarsTable.astro"
+import InlineCssVarExplainedValue from "../../../components/InlineCssVarExplainedValue.astro";
 
 ## Quick Reference
 
@@ -128,7 +129,7 @@ Imprint CSS comes with a `--shiki-numbered` [style mod](/style-mods/), so that y
 
 Wrap your syntax-highlighted code in a `<div class="--shiki-numbered">` outer `<div>`.
 
-<div class="imprint-callout --imprint-primary --shiki-numbered --standout" style="--imprint-code-example-line-no-start: 1000; --imprint-code-example-line-no-width: 3rem">
+<div class="imprint-callout --imprint-primary --shiki-numbered --standout">
 ```html
 <div class="imprint-callout --imprint-primary --shiki-numbered">
 <!-- start your ``` code fence if using Markdown / MDX -->
@@ -140,11 +141,60 @@ Wrap your syntax-highlighted code in a `<div class="--shiki-numbered">` outer `<
 ```
 </div>
 
-You can customise `--shiki-numbered` by overriding the following CSS variables in your Tailwind config file, or in your own CSS styles.
+### Choosing The First Line Number
 
-CSS Variables | Description
---------------|------------
-`--imprint-code-example-line-no-color` | Sets the color of line numbers added to syntax-highlighted code examples
+By default, `--shiki-numbered` shows line numbers starting at <InlineCssVarExplainedValue name="imprint-code-example-line-no-start"/>.
+
+Use `--imprint-code-example-line-no-start` to start from a different number:
+
+<div class="imprint-callout --imprint-primary --shiki-numbered --standout" style="--imprint-code-example-line-no-start: 995; --imprint-code-example-line-no-width: 3rem">
+```html
+<div
+    class="--shiki-numbered"
+    style="--imprint-code-example-line-no-start: 995;
+           --imprint-code-example-line-no-width: 3rem"
+>
+<!-- your code example goes here -->
+</div>
+```
+</div>
+
+### Controlling The Margin Width For Line Numbers
+
+By default, `--shiki-numbered` allows <InlineCssVarExplainedValue name="imprint-code-example-line-no-width"/> of space for line numbers.
+
+Use `--imprint-code-example-line-no-width` to create more space when required:
+
+<div class="imprint-callout --imprint-primary --shiki-numbered --standout" style="--imprint-code-example-line-no-start: 995; --imprint-code-example-line-no-width: 3rem">
+```html
+<div
+    class="--shiki-numbered"
+    style="--imprint-code-example-line-no-start: 995;
+           --imprint-code-example-line-no-width: 3rem"
+>
+<!-- your code example goes here -->
+</div>
+```
+</div>
+
+### Setting The Line Number Color
+
+By default, `--shiki-numbered` shows line numbers using the color <InlineCssVarExplainedValue name="imprint-code-example-line-no-color"/>.
+
+Use `--imprint-code-example-line-no-color` to change the color of the line numbers:
+
+<div class="imprint-callout --imprint-primary --shiki-numbered --standout" style="--imprint-code-example-line-no-start: 995; --imprint-code-example-line-no-width: 3rem; --imprint-code-example-line-no-color: var(--color-imprint-accentred)">
+```html
+<div
+    class="--shiki-numbered"
+    style="--imprint-code-example-line-no-start: 995;
+           --imprint-code-example-line-no-width: 3rem;
+           --imprint-code-example-line-no-color: var(--color-imprint-accentred)"
+>
+<!-- your code example goes here -->
+</div>
+```
+</div>
 
 ## CSS Definitions
 

@@ -7,7 +7,7 @@
          *
          * @type integer
          */
-        --imprint-code-example-line-no-start: 0;
+        --imprint-code-example-line-no-start: 1;
 
         /**
          * width of the line number for an embedded code example
@@ -32,7 +32,8 @@
      * inside the element you add it to.
      */
     .--shiki-numbered pre > code {
-        counter-reset: code-example var(--imprint-code-example-line-no-start);
+        /* start one lower, as each line adds one before it shows its number */
+        counter-reset: code-example calc(var(--imprint-code-example-line-no-start) - 1);
         counter-increment: code-example 0;
 
         & .line:last-child:empty {
