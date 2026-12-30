@@ -5,7 +5,7 @@
     "value": "var(--imprint-semantic-border-inner-color)",
     "resolvedValue": "#a8a8a8",
     "color": "imprint-neutral",
-    "order": 33,
+    "order": 32,
     "docsPage": "style-mods/context-styling",
     "usedOnPages": [
         "tables/grid-table"

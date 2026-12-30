@@ -5,7 +5,7 @@
     "value": "var(--color-imprint-shadedgray)",
     "resolvedValue": "#ededed",
     "color": "imprint-shadedgray",
-    "order": 34,
+    "order": 33,
     "docsPage": "style-mods/context-styling",
     "usedOnPages": [
         "style-mods/data-styling"

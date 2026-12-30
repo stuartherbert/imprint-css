@@ -205,13 +205,6 @@
         --imprint-semantic-samp-background-color: var(--color-imprint-shadedred);
 
         /**
-         * text color for line numbers in code example blocks
-         *
-         * @type color
-         */
-        --imprint-semantic-code-example-line-no-color: var(--color-imprint-pigiron);
-
-        /**
          * color for box shadow effects
          *
          * @type color

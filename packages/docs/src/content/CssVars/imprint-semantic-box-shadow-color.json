@@ -5,7 +5,7 @@
     "value": "var(--color-imprint-tin)",
     "resolvedValue": "#999",
     "color": "imprint-tin",
-    "order": 30,
+    "order": 29,
     "docsPage": "style-mods/context-styling",
     "usedOnPages": [
         "style-mods/block-styling"

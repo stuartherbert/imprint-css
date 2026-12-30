@@ -1713,6 +1713,7 @@
   :root {
     --imprint-code-example-line-no-start: 0;
     --imprint-code-example-line-no-width: 1rem;
+    --imprint-code-example-line-no-color: var(--color-imprint-pigiron);
   }
   .--shiki-numbered pre > code {
     counter-reset: code-example var(--imprint-code-example-line-no-start);
@@ -1727,6 +1728,7 @@
       margin-right: 1.5rem;
       display: inline-block;
       text-align: right;
+      color: var(--imprint-code-example-line-no-color);
     }
   }
   :root {
@@ -1882,7 +1884,6 @@
     --imprint-semantic-pre-border-color: var(--color-imprint-valleyssun);
     --imprint-semantic-samp-color: inherit;
     --imprint-semantic-samp-background-color: var(--color-imprint-shadedred);
-    --imprint-semantic-code-example-line-no-color: var(--color-imprint-pigiron);
     --imprint-semantic-box-shadow-color: var(--color-imprint-tin);
     --imprint-semantic-border-outer-color: var(--color-imprint-blackgold);
     --imprint-semantic-border-inner-color: var(--color-imprint-neutral);
