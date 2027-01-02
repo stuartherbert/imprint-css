@@ -137,66 +137,24 @@ const pageTitle = `${frontmatter.title}: ${trimEnd(frontmatter.description, '.')
             </div>
         </div>
 
-        <script is:inline>
-            document.addEventListener("DOMContentLoaded", () => {
-                function showCopiedTooltip(target, copyText) {
-                    let tooltipElement = target.querySelector('.copied-tooltip');
+        <script>
+            import { copyToClipboard } from "../helpers/copyToClipboard";
+            import { showCopyTooltip } from "../helpers/showCopyTooltip";
 
-                    if (!tooltipElement) {
-                        tooltipElement = document.createElement("span");
-                        tooltipElement.className = "copied-tooltip";
-                        target.appendChild(tooltipElement);
-                    }
-
-                    // make all other visible tooltips hidden
-                    document.querySelectorAll('.copied-tooltip').forEach((el) => {
-                        el.style.visibility = "hidden";
-                        el.style.opacity = "0";
-                    });
-
-                    tooltipElement.textContent ="Copied";
-                    tooltipElement.style.visibility = "visible";
-                    tooltipElement.style.opacity = "1";
-
-                    setTimeout(function() {
-                        tooltipElement.style.visibility = "hidden";
-                        tooltipElement.style.opacity = "0";
-                    }, 2000);
-                }
-
-                function copyToClipboard(event) {
+            document.querySelectorAll<HTMLAnchorElement>("a[data-clipboard]").forEach((link) => {
+                link.addEventListener("click", async (event) => {
                     event.preventDefault();
-                    var target = event.currentTarget;
-                    var copyText = target.dataset.clipboard;
 
-                    if (navigator.clipboard?.writeText) {
-                        navigator.clipboard.writeText(copyText);
+                    try {
+                        await copyToClipboard(link.dataset.clipboard ?? "");
+                        showCopyTooltip(link, "Copied");
                     }
-                    else {
-                        // Fallback for browsers that do not support the
-                        // Clipboard API
-                        const tempInput = document.createElement('input');
-                        tempInput.style.position = 'fixed';
-                        tempInput.style.left = '-9999px';
-                        tempInput.value = copyText;
-                        document.body.appendChild(tempInput);
-                        tempInput.select();
-                        tempInput.setSelectionRange(0, 99999);
-                        document.execCommand('copy');
-                        document.body.removeChild(tempInput);
+                    catch (error) {
+                        console.error(error);
+                        showCopyTooltip(link, "Copy failed");
                     }
-
-                    // all done
-                    showCopiedTooltip(target, copyText);
-                }
-
-                document.querySelectorAll("a[data-clipboard]").forEach(
-                    el => {
-                        console.log(el);
-                        el.addEventListener("click", copyToClipboard);
-                    }
-                );
+                });
             });
-            </script>
+        </script>
     </body>
 </html>
