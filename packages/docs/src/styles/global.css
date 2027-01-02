@@ -243,7 +243,12 @@ nav.pagetoc-ol {
     left: 0%;
     opacity: 0;
     transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
-    @apply w-16 px-1 py-2 font-bold text-white border rounded-md bg-imprint-primary shadow-lg shadow-(color:--imprint-semantic-box-shadow-color) imprint-fontsize-brevier border-imprint-valleyssun;
+    @apply w-16 px-1 py-2;
+}
+
+/* shared by the tooltip for copied colors, and the Copy button on code blocks */
+.copied-tooltip, .copy-button--message {
+    @apply font-bold text-white border rounded-md bg-imprint-primary shadow-lg shadow-(color:--imprint-semantic-box-shadow-color) imprint-fontsize-brevier border-imprint-valleyssun;
 }
 
 .docs-color-blocks, .docs-color-blocks-2, .docs-color-blocks-2wide {

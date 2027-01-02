@@ -5,6 +5,7 @@ import bars3 from 'heroicons/24/solid/bars-3.svg?raw';
 import xCircle from 'heroicons/24/outline/x-circle.svg?raw';
 
 import Breadcrumb from "../components/Breadcrumb.astro";
+import CopyButtons from "../components/CopyButtons.astro";
 import DebugCssBreakpoints from "../components/DebugCssBreakpoints.astro";
 import SectionNavigation from "../components/SectionNavigation.astro";
 import SiteNavigation from "../components/SiteNavigation.astro";
@@ -136,6 +137,8 @@ const pageTitle = `${frontmatter.title}: ${trimEnd(frontmatter.description, '.')
             <p>Copyright (c) 2023-present Ganbaro Digital Ltd</p>
             </div>
         </div>
+
+        <CopyButtons/>
 
         <script>
             import { copyToClipboard } from "../helpers/copyToClipboard";

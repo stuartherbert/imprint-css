@@ -1,0 +1,112 @@
+---
+//
+// Copyright (c) 2023-present Ganbaro Digital Ltd
+// All rights reserved.
+//
+// Redistribution and use in source and binary forms, with or without
+// modification, are permitted provided that the following conditions
+// are met:
+//
+//   * Re-distributions of source code must retain the above copyright
+//     notice, this list of conditions and the following disclaimer.
+//
+//   * Redistributions in binary form must reproduce the above copyright
+//     notice, this list of conditions and the following disclaimer in
+//     the documentation and/or other materials provided with the
+//     distribution.
+//
+//   * Neither the names of the copyright holders nor the names of his
+//     contributors may be used to endorse or promote products derived
+//     from this software without specific prior written permission.
+//
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+// "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+// LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+// FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+// COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+// INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+// BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+// LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+// CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+// LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+// ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+// POSSIBILITY OF SUCH DAMAGE.
+//
+
+/**
+ * adds a Copy button to every code block on the page
+ */
+
+import clipboardDocument from "heroicons/24/outline/clipboard-document.svg?raw";
+
+import InlineSvg from "./InlineSvg.astro";
+---
+
+<template id="copy-button-template">
+    <!-- keeps the same space for the button, as its message is wider than its icon -->
+    <div class="relative float-right -mt-2 -mr-2 ml-2 size-7 select-none print:hidden">
+        <button
+            type="button"
+            title="Copy code"
+            aria-label="Copy code"
+            class="absolute top-0 right-0 flex items-center justify-center h-7 min-w-7 px-1 whitespace-nowrap cursor-pointer rounded-md border border-imprint-valleyssun bg-white hover:bg-imprint-shadedgray text-imprint-blackgold font-sans"
+        ><InlineSvg svg={clipboardDocument} class="size-4"/><span></span></button>
+    </div>
+</template>
+
+<!-- tells screen readers what happened, as they don't announce a change to a button's text -->
+<div id="copy-button-status" role="status" class="sr-only"></div>
+
+<script>
+    import { copyToClipboard } from "../helpers/copyToClipboard";
+
+    const MESSAGE_DURATION_MS = 2000;
+
+    const template = document.querySelector<HTMLTemplateElement>("#copy-button-template")!;
+    const status = document.querySelector<HTMLElement>("#copy-button-status")!;
+
+    document.querySelectorAll<HTMLPreElement>("pre.astro-code").forEach(addCopyButton);
+
+    function addCopyButton(pre: HTMLPreElement): void {
+        // shorthand
+        const code = pre.querySelector("code")!;
+        const wrapper = template.content.firstElementChild!.cloneNode(true) as HTMLElement;
+        const button = wrapper.querySelector("button")!;
+        const icon = button.querySelector("svg")!;
+        const label = button.querySelector("span")!;
+        let timer: number | undefined;
+
+        // an empty message brings back the icon
+        const setMessage = (message: string) => {
+            label.textContent = message;
+            status.textContent = message;
+            icon.classList.toggle("hidden", message !== "");
+            button.classList.toggle("copy-button--message", message !== "");
+        };
+
+        const showMessage = (message: string) => {
+            setMessage(message);
+
+            // bring back the icon later
+            clearTimeout(timer);
+            timer = window.setTimeout(() => setMessage(""), MESSAGE_DURATION_MS);
+        };
+
+        button.addEventListener("click", async () => {
+            try {
+                // line numbers are drawn by CSS, so they are not part of the text
+                await copyToClipboard(code.textContent);
+                showMessage("Copied");
+            }
+            catch (error) {
+                console.error(error);
+                showMessage("Copy failed");
+            }
+        });
+
+        // the button comes before the code, to let the first line wrap around it
+        pre.prepend(wrapper);
+
+        // all done
+    }
+</script>
