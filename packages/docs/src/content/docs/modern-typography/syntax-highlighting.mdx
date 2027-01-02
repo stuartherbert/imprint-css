@@ -177,6 +177,23 @@ Use `--imprint-code-example-line-no-width` to create more space when required:
 ```
 </div>
 
+### Controlling The Space After Line Numbers
+
+By default, `--shiki-numbered` leaves <InlineCssVarExplainedValue name="imprint-code-example-line-no-spacing"/> of space between the line numbers and the code.
+
+Use `--imprint-code-example-line-no-spacing` to change it:
+
+<div class="imprint-callout --imprint-primary --shiki-numbered --standout" style="--imprint-code-example-line-no-spacing: 4rem">
+```html
+<div
+    class="--shiki-numbered"
+    style="--imprint-code-example-line-no-spacing: 4rem"
+>
+<!-- your code example goes here -->
+</div>
+```
+</div>
+
 ### Setting The Line Number Color
 
 By default, `--shiki-numbered` shows line numbers using the color <InlineCssVarExplainedValue name="imprint-code-example-line-no-color"/>.
@@ -193,6 +210,20 @@ Use `--imprint-code-example-line-no-color` to change the color of the line numbe
 >
 <!-- your code example goes here -->
 </div>
+```
+</div>
+
+### Wrapping Long Lines
+
+This website sets `wrap: true` in Astro's `shikiConfig`, so that long lines of code wrap instead of scrolling sideways.
+
+`--shiki-numbered` makes sure that they wrap underneath the code, not underneath the line number:
+
+<div class="imprint-callout --imprint-primary --shiki-numbered --standout">
+```js
+const shortLine = "this line fits";
+const longLine = "this line is much too long to fit, even on a large screen, so the rest of it has to wrap onto the next line, where it should line up with the start of the code and leave the line numbers in a column of their own";
+const anotherShortLine = "this line fits too";
 ```
 </div>
 

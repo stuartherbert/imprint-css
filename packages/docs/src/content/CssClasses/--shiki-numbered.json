@@ -8,12 +8,13 @@
     "modifiers": [],
     "rules": [
         {
-            "css": ".--shiki-numbered pre > code {\n    counter-reset: code-example calc(var(--imprint-code-example-line-no-start) - 1);\n    counter-increment: code-example 0;\n\n    & .line:last-child:empty {\n        display: none;\n    }\n\n    & .line::before {\n        content: counter(code-example);\n        counter-increment: code-example;\n        width: var(--imprint-code-example-line-no-width);\n        margin-right: 1.5rem;\n        display: inline-block;\n        text-align: right;\n        color: var(--imprint-code-example-line-no-color);\n    }\n}"
+            "css": ".--shiki-numbered pre > code {\n    counter-reset: code-example calc(var(--imprint-code-example-line-no-start) - 1);\n    counter-increment: code-example 0;\n    display: block;\n    padding-left: calc(var(--imprint-code-example-line-no-width) + var(--imprint-code-example-line-no-spacing));\n\n    & .line:last-child:empty {\n        display: none;\n    }\n\n    & .line::before {\n        content: counter(code-example);\n        counter-increment: code-example;\n        width: var(--imprint-code-example-line-no-width);\n        margin-left: calc(-1 * (var(--imprint-code-example-line-no-width) + var(--imprint-code-example-line-no-spacing)));\n        margin-right: var(--imprint-code-example-line-no-spacing);\n        display: inline-block;\n        text-align: right;\n        color: var(--imprint-code-example-line-no-color);\n    }\n}"
         }
     ],
     "members": [],
     "usesVars": [
         "imprint-code-example-line-no-color",
+        "imprint-code-example-line-no-spacing",
         "imprint-code-example-line-no-start",
         "imprint-code-example-line-no-width"
     ],

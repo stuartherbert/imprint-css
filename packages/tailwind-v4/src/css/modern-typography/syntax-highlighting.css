@@ -17,6 +17,13 @@
         --imprint-code-example-line-no-width: 1rem;
 
         /**
+         * space between the line numbers and the code in an embedded code example
+         *
+         * @type size
+         */
+        --imprint-code-example-line-no-spacing: 1.5rem;
+
+        /**
          * text color for line numbers in code example blocks
          *
          * @type color
@@ -36,6 +43,10 @@
         counter-reset: code-example calc(var(--imprint-code-example-line-no-start) - 1);
         counter-increment: code-example 0;
 
+        /* leave space for the line numbers, so that long lines wrap underneath the code */
+        display: block;
+        padding-left: calc(var(--imprint-code-example-line-no-width) + var(--imprint-code-example-line-no-spacing));
+
         & .line:last-child:empty {
             display: none;
         }
@@ -44,7 +55,8 @@
             content: counter(code-example);
             counter-increment: code-example;
             width: var(--imprint-code-example-line-no-width);
-            margin-right: 1.5rem;
+            margin-left: calc(-1 * (var(--imprint-code-example-line-no-width) + var(--imprint-code-example-line-no-spacing)));
+            margin-right: var(--imprint-code-example-line-no-spacing);
             display: inline-block;
             text-align: right;
             color: var(--imprint-code-example-line-no-color);

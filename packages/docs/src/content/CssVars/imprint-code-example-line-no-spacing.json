@@ -1,0 +1,22 @@
+{
+    "name": "--imprint-code-example-line-no-spacing",
+    "description": "space between the line numbers and the code in an embedded code example",
+    "type": "size",
+    "value": "1.5rem",
+    "resolvedValue": "1.5rem",
+    "order": 3,
+    "docsPage": "modern-typography/syntax-highlighting",
+    "usedOnPages": [
+        "modern-typography/syntax-highlighting"
+    ],
+    "usesVars": [],
+    "usedByVars": [],
+    "usedByClasses": [
+        "--shiki-numbered"
+    ],
+    "setByClasses": [],
+    "usedByElements": [],
+    "setByElements": [],
+    "usedByDevices": [],
+    "setByDevices": []
+}

@@ -5,7 +5,7 @@
     "value": "var(--color-imprint-pigiron)",
     "resolvedValue": "#404040",
     "color": "imprint-pigiron",
-    "order": 3,
+    "order": 4,
     "docsPage": "modern-typography/syntax-highlighting",
     "usedOnPages": [
         "modern-typography/syntax-highlighting"
